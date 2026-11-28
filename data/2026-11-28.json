@@ -1,0 +1,179 @@
+{
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-28T15:13:57.607Z",
+  "count": 4,
+  "cards": [
+    {
+      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
+      "headlineEs": "ACTB, gen relacionado con NETs, promueve la agresividad del cáncer de páncreas",
+      "headlineEn": "NET-related gene ACTB promotes pancreatic cancer aggressiveness in PDAC",
+      "studyType": "Estudio Preclínico/Translacional",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Identificados 16 genes relacionados con NETs diferencialmente expresados en cáncer de páncreas.",
+          "en": "16 NET-related differentially expressed genes identified in pancreatic cancer."
+        },
+        {
+          "icon": "target",
+          "es": "ACTB es un gen central con mayor expresión proteica en tejido tumoral pancreático (P=1.3x10⁻⁹).",
+          "en": "ACTB is a hub gene with higher protein expression in pancreatic cancer tissue (P=1.3x10⁻⁹)."
+        },
+        {
+          "icon": "pill",
+          "es": "La sobreexpresión de ACTB potencia la proliferación, migración, invasión y crecimiento de xenoinjertos.",
+          "en": "ACTB overexpression promotes proliferation, migration, invasion, and xenograft growth."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "La sobreexpresión de ACTB se asocia con un aumento de marcadores de NETs (dsDNA, NE/MPO mRNA).",
+          "en": "ACTB overexpression associated with increased NET-associated markers (dsDNA, NE/MPO mRNA)."
+        }
+      ],
+      "bottomLineEs": "ACTB es un gen candidato relacionado con NETs que promueve la agresividad del cáncer de páncreas. Su asociación con marcadores de NETs requiere más investigación para confirmar una regulación directa.",
+      "bottomLineEn": "ACTB is a NET-related candidate gene promoting pancreatic cancer aggressiveness. Its association with NET-associated markers warrants further investigation to confirm direct regulation.",
+      "relevance": "Preclínico",
+      "pmid": "43105162",
+      "url": "https://doi.org/10.3389/fimmu.2026.1999604",
+      "source": "Front Immunol",
+      "date": "2026",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Páncreas · otros tumores",
+      "headlineEs": "Pérdida de Rnf43 o CDX2 con KRAS/GNAS activa induce NPIPM intestinal vía Wnt/PI3K",
+      "headlineEn": "Rnf43 Loss or CDX2 with Active KRAS/GNAS Induces Intestinal-Type IPMN via Wnt/PI3K",
+      "studyType": "Preclínico",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": "Supervivencia y desarrollo tumoral",
+      "primaryMetricLabelEn": "Survival and tumor development",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Modelos murinos con Kras/GNAS activa y deficiencia de Rnf43 o expresión forzada de CDX2.",
+          "en": "Mouse models with active Kras/GNAS and Rnf43 deficiency or forced CDX2 expression."
+        },
+        {
+          "icon": "target",
+          "es": "Induce neoplasia papilar mucinosa intraductal (NPMI) tipo intestinal.",
+          "en": "Induces intestinal-type intraductal papillary mucinous neoplasm (IPMN)."
+        },
+        {
+          "icon": "dna",
+          "es": "Activación de vías Wnt y PI3K/AKT; disminución de PKA.",
+          "en": "Activation of Wnt and PI3K/AKT pathways; decreased PKA."
+        },
+        {
+          "icon": "pill",
+          "es": "La inhibición de Wnt suprime la proliferación tumoral y prolonga la supervivencia in vivo.",
+          "en": "Wnt inhibition suppresses tumor proliferation and prolongs survival in vivo."
+        }
+      ],
+      "bottomLineEs": "La deficiencia de Rnf43 o la expresión de CDX2 junto con Kras/GNAS activa impulsan la NPMI tipo intestinal a través de Wnt y PI3K, sugiriendo la inhibición de Wnt como estrategia terapéutica.",
+      "bottomLineEn": "Rnf43 deficiency or CDX2 expression alongside active Kras/GNAS drives intestinal-type IPMN via Wnt and PI3K, suggesting Wnt inhibition as a therapeutic strategy.",
+      "relevance": "Preclínico",
+      "pmid": "43104132",
+      "url": "https://doi.org/10.1007/s00535-026-02545-8",
+      "source": "J Gastroenterol",
+      "date": "2026-Nov-27",
+      "topicId": "panc_other"
+    },
+    {
+      "tumorType": "Vía biliar (BTC)",
+      "headlineEs": "Nomograma preoperatorio exploratorio para invasión perineural en colangiocarcinoma distal",
+      "headlineEn": "Exploratory preoperative nomogram for perineural invasion in distal cholangiocarcinoma",
+      "studyType": "Estudio exploratorio retrospectivo",
+      "trialName": null,
+      "n": "233 pacientes",
+      "primaryMetricLabelEs": "Capacidad discriminativa (AUC)",
+      "primaryMetricLabelEn": "Discriminative capacity (AUC)",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "233 pacientes con colangiocarcinoma distal (dCCA) sometidos a resección curativa.",
+          "en": "233 patients with distal cholangiocarcinoma (dCCA) undergoing curative resection."
+        },
+        {
+          "icon": "dna",
+          "es": "Modelo de 5 variables de laboratorio: fibrinógeno, MPV, MCHC, log(CEA+1), log(CA19-9+1).",
+          "en": "5-variable laboratory model: fibrinogen, MPV, MCHC, log(CEA+1), log(CA19-9+1)."
+        },
+        {
+          "icon": "target",
+          "es": "El AUC corregido por optimismo fue 0.718 (IC95% 0.662-0.781).",
+          "en": "Optimism-corrected AUC was 0.718 (95% CI 0.662-0.781)."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "Solo 27 pacientes (11.6%) fueron PNI-negativos, con un tamaño muestral insuficiente.",
+          "en": "Only 27 patients (11.6%) were PNI-negative, with insufficient sample size."
+        }
+      ],
+      "bottomLineEs": "Este modelo exploratorio de 5 variables de laboratorio mostró una capacidad predictiva modesta para la invasión perineural en dCCA. Los resultados son preliminares debido al tamaño muestral limitado y el desequilibrio de casos PNI-negativos, y no deben guiar decisiones clínicas sin validación en cohortes independientes y más grandes.",
+      "bottomLineEn": "This exploratory 5-variable laboratory model showed modest predictive ability for perineural invasion in dCCA. Results are preliminary due to limited sample size and imbalance of PNI-negative cases, and should not guide clinical decisions without validation in substantially larger, independent cohorts.",
+      "relevance": "Emergente",
+      "pmid": "43100984",
+      "url": "https://doi.org/10.3389/fmed.2026.1970156",
+      "source": "Front Med (Lausanne)",
+      "date": "2026",
+      "topicId": "biliary"
+    },
+    {
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Invasión Perineural en Hepatocarcinoma (HCC): Evidencia Clínica y Mecanismos",
+      "headlineEn": "Perineural Invasion in HCC: Clinical Evidence and Mechanisms",
+      "studyType": "Revisión narrativa y propuesta de hipótesis",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "alert-triangle",
+          "es": "La invasión perineural (PNI) es un marcador de tumores agresivos en HCC, asociada a recurrencia, metástasis y muerte específica por enfermedad.",
+          "en": "Perineural invasion (PNI) is a hallmark of aggressive HCC, linked to recurrence, metastasis, and disease-specific death."
+        },
+        {
+          "icon": "users",
+          "es": "La prevalencia y relevancia pronóstica de PNI en HCC primario están inconsistente y limitadamente definidas en la evidencia clínica actual.",
+          "en": "Prevalence and prognostic relevance of PNI in primary HCC are inconsistently and limitedly defined in current clinical evidence."
+        },
+        {
+          "icon": "dna",
+          "es": "Se proponen hipótesis mecanísticas en cinco dominios: factores neurotróficos, moléculas de guía axonal, señalización de neurotransmisores, moléculas de adhesión celular y microambiente tumoral.",
+          "en": "Mechanistic hypotheses are proposed across five domains: neurotrophic factors, axon guidance molecules, neurotransmitter signaling, cell adhesion molecules, and tumor microenvironment."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Se requiere evaluación patológica estandarizada y modelos específicos de PNI en HCC para validar mecanismos y permitir avances clínicos significativos.",
+          "en": "Standardized pathological assessment and dedicated HCC-focused PNI models are needed to validate mechanisms and enable meaningful clinical advances."
+        }
+      ],
+      "bottomLineEs": "La modulación de la interacción nervio-tumor ofrece oportunidades traslacionales en HCC, pero requiere mayor rigor clínico y experimental para establecer la causalidad e identificar dianas accionables.",
+      "bottomLineEn": "Targeting neural-tumor interactions offers translational opportunities in HCC, but requires improved clinical and experimental rigor to establish causality and actionable targets.",
+      "relevance": "Emergente",
+      "pmid": "43104450",
+      "url": "https://doi.org/10.1186/s12967-026-08910-8",
+      "source": "J Transl Med",
+      "date": "2026-Sep-6",
+      "topicId": "hcc"
+    }
+  ]
+}
