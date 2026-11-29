@@ -1,0 +1,235 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T15:16:27.275Z",
+  "count": 5,
+  "cards": [
+    {
+      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
+      "headlineEs": "ECOG PS ≥2, predictor independiente de progresión temprana en PDAC metastásico de novo",
+      "headlineEn": "ECOG PS ≥2, independent predictor of early progression in de novo metastatic PDAC",
+      "studyType": "Estudio de cohorte retrospectivo",
+      "trialName": null,
+      "n": "69",
+      "primaryMetricLabelEs": "Supervivencia Global (SG)",
+      "primaryMetricLabelEn": "Overall Survival (OS)",
+      "arms": [
+        {
+          "name": "Progresión Temprana (EP)",
+          "value": "4.33 meses",
+          "months": 4.33,
+          "highlight": false
+        },
+        {
+          "name": "Progresión Tardía (LP)",
+          "value": "12.8 meses",
+          "months": 12.8,
+          "highlight": true
+        }
+      ],
+      "hr": null,
+      "pfs": "6.7 meses",
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Estudio en 69 pacientes con adenocarcinoma de páncreas (PDAC) metastásico de novo.",
+          "en": "Study in 69 patients with de novo metastatic pancreatic ductal adenocarcinoma (PDAC)."
+        },
+        {
+          "icon": "clock",
+          "es": "La progresión temprana (EP) se definió como progresión en los primeros 6.7 meses de quimioterapia de primera línea.",
+          "en": "Early progression (EP) was defined as progression within 6.7 months of first-line chemotherapy."
+        },
+        {
+          "icon": "target",
+          "es": "ECOG Performance Status ≥2 fue el predictor independiente más fuerte de EP (OR: 30.40, IC95% 6.46-143.02).",
+          "en": "ECOG Performance Status ≥2 was the strongest independent predictor of EP (OR: 30.40, 95% CI: 6.46-143.02)."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "Otros factores asociados a EP incluyeron edad ≥65 años y niveles elevados de CA19-9 al inicio.",
+          "en": "Other factors associated with EP included age ≥65 years and elevated baseline CA19-9 levels."
+        }
+      ],
+      "bottomLineEs": "El estado funcional ECOG ≥2 al inicio es un fuerte predictor de progresión temprana y peor supervivencia en PDAC metastásico. Podría ayudar a estratificar el riesgo, pero requiere validación externa.",
+      "bottomLineEn": "Baseline ECOG PS ≥2 is a strong predictor of early progression and worse survival in metastatic PDAC. It may help risk stratification but requires external validation.",
+      "relevance": "Emergente",
+      "pmid": "43107164",
+      "url": "https://doi.org/10.1177/11795549261499918",
+      "source": "Clin Med Insights Oncol",
+      "date": "2026",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Páncreas · otros tumores",
+      "headlineEs": "Calidad de vida estable en vigilancia de lesiones quísticas pancreáticas",
+      "headlineEn": "Stable Quality of Life in Pancreatic Cystic Lesion Surveillance",
+      "studyType": "Estudio prospectivo",
+      "trialName": "METAPAC",
+      "n": "375 pacientes",
+      "primaryMetricLabelEs": "Calidad de vida global",
+      "primaryMetricLabelEn": "Global quality of life",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "375 pacientes con lesiones quísticas pancreáticas de nuevo diagnóstico (66% mujeres).",
+          "en": "375 patients with newly diagnosed pancreatic cystic lesions (66% female)."
+        },
+        {
+          "icon": "clock",
+          "es": "La calidad de vida se mantuvo estable durante 24 meses de seguimiento.",
+          "en": "Quality of life remained stable over 24 months of follow-up."
+        },
+        {
+          "icon": "shield-check",
+          "es": "El miedo a la salud futura disminuyó significativamente (p < 0.001).",
+          "en": "Fear of future health significantly decreased (p < 0.001)."
+        },
+        {
+          "icon": "target",
+          "es": "La satisfacción con la atención sanitaria se mantuvo alta consistentemente.",
+          "en": "Healthcare satisfaction remained consistently high."
+        }
+      ],
+      "bottomLineEs": "La vigilancia de lesiones quísticas pancreáticas no impacta negativamente la calidad de vida a largo plazo, y el miedo disminuye con el tiempo, reflejando la efectividad de los programas de seguimiento.",
+      "bottomLineEn": "Surveillance of pancreatic cystic lesions does not negatively impact long-term quality of life, and fear decreases over time, reflecting the effectiveness of structured surveillance programs.",
+      "relevance": "Práctica clínica",
+      "pmid": "43103908",
+      "url": "https://doi.org/10.1016/j.pan.2026.11.007",
+      "source": "Pancreatology",
+      "date": "2026-Nov-23",
+      "topicId": "panc_other"
+    },
+    {
+      "tumorType": "Vía biliar (BTC)",
+      "headlineEs": "Recomendaciones para la Biopsia Líquida en Oncología de Precisión",
+      "headlineEn": "Recommendations for Liquid Biopsy in Precision Oncology",
+      "studyType": "Documento de posición",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Colaboración multidisciplinar de sociedades científicas italianas (AIOM, SIAPEC-IAP, SIBioC, SIC, SIF).",
+          "en": "Multidisciplinary collaboration of Italian Scientific Societies (AIOM, SIAPEC-IAP, SIBioC, SIC, SIF)."
+        },
+        {
+          "icon": "dna",
+          "es": "Proporciona recomendaciones actualizadas para la ejecución, interpretación e integración clínica de pruebas moleculares basadas en ctDNA.",
+          "en": "Provides updated recommendations for execution, interpretation, and clinical integration of ctDNA-based molecular testing."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "Aborda desafíos técnicos y clínicos: baja liberación de ctDNA, hematopoyesis clonal, variantes germinales y sensibilidad del ensayo.",
+          "en": "Addresses technical and clinical challenges: low ctDNA shedding, clonal hematopoiesis, germline variants, and assay sensitivity."
+        },
+        {
+          "icon": "target",
+          "es": "Resume aplicaciones actuales (alteraciones accionables, resistencia) y emergentes (ERM, monitorización dinámica) en tumores sólidos, incluyendo Cáncer de Vía Biliar.",
+          "en": "Summarizes current (actionable alterations, resistance) and emerging (MRD, dynamic monitoring) applications in solid tumors, including Biliary Tract Cancer."
+        }
+      ],
+      "bottomLineEs": "Este documento de consenso busca estandarizar la implementación de la biopsia líquida en la práctica clínica, promoviendo la interpretación multidisciplinar y la integración en la oncología de precisión basada en la evidencia.",
+      "bottomLineEn": "This consensus paper aims to standardize liquid biopsy implementation in clinical practice, promoting multidisciplinary interpretation and integration into evidence-based precision oncology.",
+      "relevance": "Práctica clínica",
+      "pmid": "43106883",
+      "url": "https://doi.org/10.1016/j.jlb.2026.100670",
+      "source": "J Liq Biopsy",
+      "date": "2026-Dec",
+      "topicId": "biliary"
+    },
+    {
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Nomograma Pronóstico de Supervivencia en HCC con Diabetes Tipo 2 tras TACE",
+      "headlineEn": "Prognostic Nomogram for OS in T2DM-HCC Patients Post-TACE",
+      "studyType": "Retrospectivo",
+      "trialName": null,
+      "n": "373",
+      "primaryMetricLabelEs": "Supervivencia Global (SG)",
+      "primaryMetricLabelEn": "Overall Survival (OS)",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Población: Pacientes con Hepatocarcinoma (HCC) y Diabetes Mellitus Tipo 2 (T2DM) tratados con Quimioembolización Arterial Transcatéter (TACE).",
+          "en": "Population: Hepatocellular Carcinoma (HCC) patients with Type 2 Diabetes Mellitus (T2DM) undergoing Transcatheter Arterial Chemoembolization (TACE)."
+        },
+        {
+          "icon": "dna",
+          "es": "Factores pronósticos clave: Área de grasa visceral (VFA), AFP, LDL-C, índice de masa muscular esquelética (SMI), estadio BCLC y Child-Pugh.",
+          "en": "Key prognostic factors: Visceral fat area (VFA), AFP, LDL-C, skeletal muscle index (SMI), BCLC stage, and Child-Pugh grade."
+        },
+        {
+          "icon": "target",
+          "es": "El nomograma HCC-LMI-BC predice la SG, con mejor rendimiento para la supervivencia a 1 año.",
+          "en": "The HCC-LMI-BC nomogram predicts OS, showing promising performance for 1-year survival."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "Limitación: Estudio retrospectivo; requiere validación externa prospectiva antes de la implementación clínica.",
+          "en": "Limitation: Retrospective study; requires prospective external validation before clinical implementation."
+        }
+      ],
+      "bottomLineEs": "El nomograma HCC-LMI-BC, basado en metabolismo lipídico y composición corporal, es una herramienta pronóstica prometedora para la SG a corto plazo en pacientes con HCC y T2DM tratados con TACE, pero necesita validación prospectiva.",
+      "bottomLineEn": "The HCC-LMI-BC nomogram, based on lipid metabolism and body composition, shows promising short-term OS predictive performance in T2DM-HCC patients treated with TACE, but requires prospective validation.",
+      "relevance": "Emergente",
+      "pmid": "43107428",
+      "url": "https://doi.org/10.2147/JHC.S640661",
+      "source": "J Hepatocell Carcinoma",
+      "date": "2026",
+      "topicId": "hcc"
+    },
+    {
+      "tumorType": "Vías moleculares · KRAS",
+      "headlineEs": "Cáncer de páncreas de inicio temprano: subtipo distinto con características moleculares y clínicas",
+      "headlineEn": "Early-onset pancreatic cancer: distinct subtype with molecular and clinical features",
+      "studyType": "Revisión sistemática y metaanálisis",
+      "trialName": null,
+      "n": "18.366 EOPC / 295.317 AOPC",
+      "primaryMetricLabelEs": "Características clínicas y moleculares",
+      "primaryMetricLabelEn": "Clinical and molecular characteristics",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Metaanálisis de 18.366 pacientes con cáncer de páncreas de inicio temprano (EOPC) vs. 295.317 con inicio promedio (AOPC).",
+          "en": "Meta-analysis of 18,366 early-onset pancreatic cancer (EOPC) vs. 295,317 average-onset (AOPC) patients."
+        },
+        {
+          "icon": "dna",
+          "es": "Menor prevalencia de mutaciones KRAS en EOPC (OR=0.54, IC95% 0.46-0.65) comparado con AOPC.",
+          "en": "Lower prevalence of KRAS mutations in EOPC (OR=0.54, 95% CI 0.46-0.65) compared to AOPC."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "EOPC más común en hombres (OR=1.38, IC95% 1.20-1.58) y fumadores (OR=1.52, IC95% 1.23-1.89).",
+          "en": "EOPC more common in males (OR=1.38, 95% CI 1.20-1.58) and smokers (OR=1.52, 95% CI 1.23-1.89)."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Heterogeneidad sustancial en definiciones; se requiere estandarización internacional para futuras investigaciones.",
+          "en": "Substantial heterogeneity in definitions; international standardization urgently required for future research."
+        }
+      ],
+      "bottomLineEs": "El cáncer de páncreas de inicio temprano es un subtipo distinto asociado con sexo masculino, tabaquismo y menor prevalencia de mutaciones KRAS. Se necesita estandarización en las definiciones para futuras investigaciones.",
+      "bottomLineEn": "Early-onset pancreatic cancer is a distinct subtype associated with male sex, smoking, and lower KRAS mutation prevalence. Standardization in definitions is needed for future research.",
+      "relevance": "Emergente",
+      "pmid": "43105805",
+      "url": "https://doi.org/10.1016/j.esmogo.2026.100432",
+      "source": "ESMO Gastrointest Oncol",
+      "date": "2026-Dec",
+      "topicId": "kras"
+    }
+  ]
+}
