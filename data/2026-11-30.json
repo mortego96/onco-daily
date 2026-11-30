@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T18:40:28.801Z",
+  "count": 2,
+  "cards": [
+    {
+      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
+      "headlineEs": "Señales tumorales amplifican inflamación muscular en caquexia, afectando miofibras indirectamente",
+      "headlineEn": "Tumour signals amplify muscle inflammation in cachexia, indirectly targeting myofibres",
+      "studyType": "Análisis de secuenciación de ARN de célula única y núcleo único",
+      "trialName": null,
+      "n": "Más de 190,000 células de músculo y tumor",
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Análisis de modelos murinos de caquexia y pacientes humanos con PDAC.",
+          "en": "Analysis of mouse cachexia models and human PDAC patients."
+        },
+        {
+          "icon": "dna",
+          "es": "Señales tumorales (TNF, CCL2/12, CXCL12, OSM) inician cascada inflamatoria en el músculo.",
+          "en": "Tumour signals (TNF, CCL2/12, CXCL12, OSM) initiate an inflammatory cascade in muscle."
+        },
+        {
+          "icon": "target",
+          "es": "Las miofibras no son objetivo directo; el cambio se debe a la pérdida de señales de mantenimiento y neurales.",
+          "en": "Myofibres are not directly targeted; changes are due to loss of maintenance and neural signals."
+        },
+        {
+          "icon": "clock",
+          "es": "Introducción de MyInCAT, una plataforma de acceso abierto para datos de secuenciación de ARN.",
+          "en": "Introduction of MyInCAT, an open-source platform for RNA-sequencing data."
+        }
+      ],
+      "bottomLineEs": "Este estudio revela que la caquexia tumoral implica una compleja red de señalización inflamatoria indirecta en el músculo, sugiriendo nuevas dianas terapéuticas más allá del ataque directo a las miofibras.",
+      "bottomLineEn": "This study reveals that tumour cachexia involves a complex network of indirect inflammatory signaling in muscle, suggesting new therapeutic targets beyond direct myofibre attack.",
+      "relevance": "Preclínico",
+      "pmid": "43108905",
+      "url": "https://doi.org/10.1002/jcsm.70441",
+      "source": "J Cachexia Sarcopenia Muscle",
+      "date": "2026-Dec",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Vías moleculares · KRAS",
+      "headlineEs": "AMG 410: Inhibidor Pan-KRAS que suprime señalización y crecimiento tumoral",
+      "headlineEn": "AMG 410: Pan-KRAS Inhibitor Suppressing Oncogenic Signaling and Tumor Growth",
+      "studyType": "Estudio preclínico",
+      "trialName": "NCT07094113",
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "AMG 410 es un inhibidor pan-KRAS reversible y oralmente biodisponible, selectivo para KRAS (formas OFF/ON), sin afectar HRAS/NRAS.",
+          "en": "AMG 410 is an orally bioavailable, reversible pan-KRAS inhibitor, selective for KRAS (OFF/ON forms), sparing HRAS/NRAS."
+        },
+        {
+          "icon": "target",
+          "es": "Activo contra un amplio espectro de mutaciones KRAS (G12D, G12V) y amplificación de KRAS wild-type, más allá de G12C.",
+          "en": "Active against a broad spectrum of KRAS mutations (G12D, G12V) and wild-type KRAS amplification, beyond G12C."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Inhibió la señalización MAPK y el crecimiento selectivo de células KRAS-alteradas; suprimió el crecimiento tumoral en modelos murinos.",
+          "en": "Inhibited MAPK signaling and selective growth of KRAS-altered cells; suppressed tumor growth in mouse models."
+        },
+        {
+          "icon": "pill",
+          "es": "Mejoró la eficacia antitumoral de quimioterapia y agentes dirigidos (p. ej., panitumumab) en modelos preclínicos.",
+          "en": "Improved antitumor efficacy of chemotherapy and targeted agents (e.g., panitumumab) in preclinical models."
+        }
+      ],
+      "bottomLineEs": "AMG 410 es un prometedor inhibidor pan-KRAS con actividad preclínica como monoterapia o en combinación, extendiendo el beneficio a pacientes con tumores KRAS-mutantes.",
+      "bottomLineEn": "AMG 410 is a promising pan-KRAS inhibitor with preclinical activity as monotherapy or in combination, extending benefit to patients with KRAS-mutant tumors.",
+      "relevance": "Emergente",
+      "pmid": "43109609",
+      "url": "https://doi.org/10.1158/0008-5472.CAN-26-3067",
+      "source": "Cancer Res",
+      "date": "2026-Nov-30",
+      "topicId": "kras"
+    }
+  ]
+}
