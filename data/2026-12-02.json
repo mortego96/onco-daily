@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T01:34:01.779Z",
+  "count": 4,
+  "cards": [
+    {
+      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
+      "headlineEs": "MicroRNAs de Vesículas Extracelulares en PDAC: Resistencia Terapéutica y Potencial Traslacional",
+      "headlineEn": "Extracellular Vesicle-Associated miRNAs in PDAC: Therapeutic Resistance and Translational Prospects",
+      "studyType": "Revisión",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Los miRNAs asociados a vesículas extracelulares (VE) median la comunicación entre células de PDAC, estroma y poblaciones inmunes.",
+          "en": "Extracellular vesicle (EV)-associated miRNAs mediate communication between PDAC cells, stroma, and immune populations."
+        },
+        {
+          "icon": "target",
+          "es": "miR-21, miR-155, miR-301a, entre otros, están implicados en interacciones tumor-microambiente y fenotipos de resistencia.",
+          "en": "miR-21, miR-155, miR-301a, among others, are implicated in tumor-microenvironment interactions and resistance phenotypes."
+        },
+        {
+          "icon": "vial",
+          "es": "Las firmas de EV-miRNA en biopsia líquida (plasma, suero, saliva) están en exploración para biomarcadores, pero requieren validación prospectiva.",
+          "en": "EV-miRNA signatures in liquid biopsy (plasma, serum, salivary) are being explored for biomarkers, but require prospective validation."
+        },
+        {
+          "icon": "pill",
+          "es": "La entrega de siRNA mediada por VE ingenierizadas ha alcanzado la evaluación clínica temprana en PDAC.",
+          "en": "Engineered EV-mediated siRNA delivery has reached early clinical evaluation in PDAC."
+        }
+      ],
+      "bottomLineEs": "Esta revisión destaca el papel crucial de los miRNAs asociados a VE en la resistencia del PDAC y su potencial como biomarcadores y dianas terapéuticas, enfatizando la necesidad de validación rigurosa.",
+      "bottomLineEn": "This review highlights the critical role of EV-associated miRNAs in PDAC resistance and their potential as biomarkers and therapeutic targets, emphasizing the need for rigorous validation.",
+      "relevance": "Emergente",
+      "pmid": "43115846",
+      "url": "https://doi.org/10.3389/fonc.2026.1969651",
+      "source": "Front Oncol",
+      "date": "2026",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Páncreas · otros tumores",
+      "headlineEs": "Características clínicas y manejo de la Neoplasia Pseudopapilar Sólida (SPN) en niños",
+      "headlineEn": "Clinical Features and Management of Pediatric Solid Pseudopapillary Neoplasm (SPN)",
+      "studyType": "Revisión retrospectiva de casos",
+      "trialName": null,
+      "n": "5",
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Afecta principalmente a niñas jóvenes (9-13 años), pero también a varones.",
+          "en": "Primarily affects young females (9-13 years), also occurs in males."
+        },
+        {
+          "icon": "dna",
+          "es": "La Neoplasia Pseudopapilar Sólida (SPN) es un tumor maligno de bajo grado.",
+          "en": "Solid Pseudopapillary Neoplasm (SPN) is a low-grade malignant tumor."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Estrategia quirúrgica conservadora priorizando la preservación de la función pancreática.",
+          "en": "Conservative surgical strategy prioritizing pancreatic function preservation."
+        },
+        {
+          "icon": "clock",
+          "es": "Resultados postoperatorios favorables y recuperación satisfactoria a largo plazo.",
+          "en": "Favorable postoperative outcomes and satisfactory long-term recovery."
+        }
+      ],
+      "bottomLineEs": "La SPN pediátrica es un tumor de bajo grado con buen pronóstico. La cirugía conservadora que preserva la función pancreática es clave para resultados favorables en niños.",
+      "bottomLineEn": "Pediatric SPN is a low-grade tumor with good prognosis. Conservative surgery preserving pancreatic function is key for favorable outcomes in children.",
+      "relevance": "Práctica clínica",
+      "pmid": "43114431",
+      "url": "https://doi.org/10.1186/s12957-026-04573-3",
+      "source": "World J Surg Oncol",
+      "date": "2026-Sep-9",
+      "topicId": "panc_other"
+    },
+    {
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Nanopartículas de Icaritin mejoran la inmunidad antitumoral en HCC mediante disfunción lisosomal",
+      "headlineEn": "Icaritin Nanoparticles Enhance Antitumor Immunity in HCC via Lysosomal Dysfunction",
+      "studyType": "Preclínico",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": "Actividad antitumoral e inmunomodulación",
+      "primaryMetricLabelEn": "Antitumor activity and immunomodulation",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "pill",
+          "es": "Icaritin (ICT), un monómero bioactivo, muestra eficacia en HCC avanzado pero con baja solubilidad y biodisponibilidad.",
+          "en": "Icaritin (ICT), a bioactive monomer, shows efficacy in advanced HCC but has low aqueous solubility and bioavailability."
+        },
+        {
+          "icon": "dna",
+          "es": "Una nueva arquitectura de nanopartículas lipídicas (LNP) mejora la entrega de ICT, con alta encapsulación y liberación ácida.",
+          "en": "A novel lipid nanoparticle (LNP) architecture improves ICT delivery, achieving high encapsulation and acid-responsive release."
+        },
+        {
+          "icon": "target",
+          "es": "Las LNP de Icaritin (IL) inducen disfunción lisosomal, ROS, despolarización mitocondrial y respuestas asociadas a autofagia.",
+          "en": "Icaritin-loaded LNPs (IL) induce lysosomal dysfunction, ROS, mitochondrial depolarization, and autophagy-associated responses."
+        },
+        {
+          "icon": "shield-check",
+          "es": "In vivo, las IL inhiben significativamente el crecimiento tumoral y aumentan la infiltración de linfocitos T CD8+.",
+          "en": "In vivo, IL significantly inhibit tumor growth and increase CD8+ T-cell infiltration."
+        }
+      ],
+      "bottomLineEs": "La formulación de Icaritin en nanopartículas lipídicas representa una estrategia prometedora para potenciar la actividad antitumoral e inmunomoduladora en el hepatocarcinoma, superando limitaciones de biodisponibilidad.",
+      "bottomLineEn": "Icaritin formulated in lipid nanoparticles is a promising strategy to enhance antitumor and immunomodulatory activity in hepatocellular carcinoma, overcoming bioavailability limitations.",
+      "relevance": "Preclínico",
+      "pmid": "43118247",
+      "url": "https://doi.org/10.1021/acs.molpharmaceut.6c01528",
+      "source": "Mol Pharm",
+      "date": "2026-Dec-1",
+      "topicId": "hcc"
+    },
+    {
+      "tumorType": "Tumores neuroendocrinos (NET)",
+      "headlineEs": "Avances en el Manejo de pNETs Asociados a MEN1",
+      "headlineEn": "Advances in MEN1-Associated pNET Management",
+      "studyType": "Revisión",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "alert-triangle",
+          "es": "Los pNETs asociados a MEN1 son una causa dominante de mortalidad relacionada con la enfermedad.",
+          "en": "MEN1-associated pNETs are a dominant determinant of disease-related mortality."
+        },
+        {
+          "icon": "target",
+          "es": "El manejo ha evolucionado de un enfoque quirúrgico basado en el tamaño a un cuidado individualizado y adaptado al riesgo.",
+          "en": "Management has shifted from size-based surgery to individualized, risk-adapted care."
+        },
+        {
+          "icon": "dna",
+          "es": "El diagnóstico contemporáneo integra genética, imagen de alta resolución (PET/CT), EUS y biopsia selectiva.",
+          "en": "Contemporary diagnosis integrates genetics, high-resolution imaging (PET/CT), EUS, and selective tissue acquisition."
+        },
+        {
+          "icon": "pill",
+          "es": "Para enfermedad avanzada, las opciones incluyen análogos de somatostatina, terapias dirigidas, PRRT y quimioterapia.",
+          "en": "For advanced disease, options include somatostatin analogues, targeted agents, PRRT, and chemotherapy."
+        }
+      ],
+      "bottomLineEs": "El manejo de pNETs asociados a MEN1 debe ser realizado por equipos multidisciplinares expertos, equilibrando la prevención del cáncer, el control endocrino, la preservación pancreática y la calidad de vida con un enfoque individualizado.",
+      "bottomLineEn": "MEN1-associated pNET management requires expert multidisciplinary teams, balancing cancer prevention, endocrine control, pancreatic preservation, and quality of life with an individualized approach.",
+      "relevance": "Práctica clínica",
+      "pmid": "43117073",
+      "url": "https://doi.org/10.1530/ERC-26-0287",
+      "source": "Endocr Relat Cancer",
+      "date": "2026-Dec-1",
+      "topicId": "net"
+    }
+  ]
+}
