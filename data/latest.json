@@ -1,13 +1,111 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T01:34:01.779Z",
-  "count": 4,
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T06:32:50.718Z",
+  "count": 5,
   "cards": [
     {
       "tumorType": "Páncreas · adenocarcinoma (PDAC)",
-      "headlineEs": "MicroRNAs de Vesículas Extracelulares en PDAC: Resistencia Terapéutica y Potencial Traslacional",
-      "headlineEn": "Extracellular Vesicle-Associated miRNAs in PDAC: Therapeutic Resistance and Translational Prospects",
-      "studyType": "Revisión",
+      "headlineEs": "Inteligencia artificial multimodal para la detección precoz de displasia de alto grado o cáncer en individuos de alto riesgo",
+      "headlineEn": "Multimodal artificial intelligence for early detection of high-grade dysplasia or cancer in high-risk individuals",
+      "studyType": "Estudio prospectivo de diagnóstico por imagen / Inteligencia artificial",
+      "trialName": null,
+      "n": "56",
+      "primaryMetricLabelEs": "Área bajo la curva (AUC)",
+      "primaryMetricLabelEn": "Area Under the Curve (AUC)",
+      "arms": [
+        {
+          "name": "Modelo clínico aislado",
+          "nameEn": "Clinical-only model",
+          "value": "AUC 0.70",
+          "months": null,
+          "highlight": false
+        },
+        {
+          "name": "Modelo multimodal integrado (EUS + MRI + clínico)",
+          "nameEn": "Integrated multimodal model (EUS + MRI + clinical)",
+          "value": "AUC 0.92",
+          "months": null,
+          "highlight": true
+        }
+      ],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "56 individuos de alto riesgo (HRI) con predisposición hereditaria sometidos a resección o biopsia.",
+          "en": "56 high-risk individuals (HRI) with inherited predisposition undergoing resection or biopsy."
+        },
+        {
+          "icon": "target",
+          "es": "El modelo multimodal combinó características clínicas, ecografía endoscópica (EUS) y resonancia magnética (MRI).",
+          "en": "The multimodal model combined clinical features, endoscopic ultrasound (EUS), and magnetic resonance imaging (MRI)."
+        },
+        {
+          "icon": "shield-check",
+          "es": "El modelo integrado alcanzó una sensibilidad del 86%, especificidad del 89% y un AUC de 0.92.",
+          "en": "The integrated model achieved 86% sensitivity, 89% specificity, and an AUC of 0.92."
+        }
+      ],
+      "bottomLineEs": "La integración de inteligencia artificial multimodal con datos clínicos, EUS y MRI mejora significativamente la detección de displasia de alto grado y cáncer en pacientes de alto riesgo.",
+      "bottomLineEn": "Integration of multimodal artificial intelligence with clinical data, EUS, and MRI significantly improves detection of high-grade dysplasia and cancer in high-risk patients.",
+      "relevance": "Emergente",
+      "pmid": "43126790",
+      "url": "https://doi.org/10.1016/j.pan.2026.11.010",
+      "source": "Pancreatology",
+      "date": "2026-Nov-27",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Vía biliar (BTC)",
+      "headlineEs": "Neoplasias papilares intraductales de la vía biliar (IPNB): características clinicopatológicas y resultados tras resección quirúrgica",
+      "headlineEn": "Clinico-pathological features and outcomes of surgically resected intra-ductal papillary neoplasms of bile duct",
+      "studyType": "Análisis retrospectivo",
+      "trialName": null,
+      "n": "28",
+      "primaryMetricLabelEs": "Supervivencia libre de recaída (SLR) mediana",
+      "primaryMetricLabelEn": "Median Recurrence-Free Survival (RFS)",
+      "arms": [
+        {
+          "name": "Resección quirúrgica IPNB",
+          "value": "SLR 48 meses",
+          "months": 48,
+          "highlight": true
+        }
+      ],
+      "hr": null,
+      "pfs": "48 meses",
+      "facts": [
+        {
+          "icon": "users",
+          "es": "28 pacientes con IPNB resecados quirúrgicamente (61% varones, edad media 57 años).",
+          "en": "28 patients with surgically resected IPNB (61% male, mean age 57 years)."
+        },
+        {
+          "icon": "target",
+          "es": "Se logró resección con márgenes negativos (R0) en el 93% de los casos.",
+          "en": "Negative resection margins (R0) achieved in 93% of patients."
+        },
+        {
+          "icon": "dna",
+          "es": "El adenocarcinoma fue la histología más frecuente (89%).",
+          "en": "Adenocarcinoma was the most common histology (89%)."
+        }
+      ],
+      "bottomLineEs": "La resección quirúrgica con márgenes negativos (R0) es el tratamiento fundamental para las IPNB, logrando una supervivencia global prolongada a pesar de las diferencias anatómicas.",
+      "bottomLineEn": "Complete margin-negative resection remains the mainstay of treatment for IPNB, achieving favorable long-term outcomes despite anatomical differences.",
+      "relevance": "Práctica clínica",
+      "pmid": "43123458",
+      "url": "https://doi.org/10.1007/s12664-026-02064-7",
+      "source": "Indian J Gastroenterol",
+      "date": "2026-Dec-2",
+      "topicId": "biliary"
+    },
+    {
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Sonda de infrarrojo cercano activada por NTR y dirigida al hígado para imagen precisa de HCC",
+      "headlineEn": "Liver-Targeted NTR-Activatable Probe for Precise Imaging of Hepatocellular Carcinoma",
+      "studyType": "Estudio preclínico",
       "trialName": null,
       "n": null,
       "primaryMetricLabelEs": null,
@@ -17,126 +115,78 @@
       "pfs": null,
       "facts": [
         {
-          "icon": "dna",
-          "es": "Los miRNAs asociados a vesículas extracelulares (VE) median la comunicación entre células de PDAC, estroma y poblaciones inmunes.",
-          "en": "Extracellular vesicle (EV)-associated miRNAs mediate communication between PDAC cells, stroma, and immune populations."
-        },
-        {
           "icon": "target",
-          "es": "miR-21, miR-155, miR-301a, entre otros, están implicados en interacciones tumor-microambiente y fenotipos de resistencia.",
-          "en": "miR-21, miR-155, miR-301a, among others, are implicated in tumor-microenvironment interactions and resistance phenotypes."
+          "es": "Diseño con GalNAc para direcionamiento hepático mediado por ASGPR.",
+          "en": "GalNAc-modified design for ASGPR-mediated hepatocyte targeting."
         },
         {
-          "icon": "vial",
-          "es": "Las firmas de EV-miRNA en biopsia líquida (plasma, suero, saliva) están en exploración para biomarcadores, pero requieren validación prospectiva.",
-          "en": "EV-miRNA signatures in liquid biopsy (plasma, serum, salivary) are being explored for biomarkers, but require prospective validation."
+          "icon": "dna",
+          "es": "Activación específica por nitroreductasa (NTR) en el microambiente hipóxico del tumor.",
+          "en": "NTR-specific activation within the tumor hypoxic microenvironment."
         },
         {
-          "icon": "pill",
-          "es": "La entrega de siRNA mediada por VE ingenierizadas ha alcanzado la evaluación clínica temprana en PDAC.",
-          "en": "Engineered EV-mediated siRNA delivery has reached early clinical evaluation in PDAC."
+          "icon": "shield-check",
+          "es": "Permite la monitorización efectiva de la hipoxia tumoral y la progresión del HCC.",
+          "en": "Allows effective monitoring of tumor hypoxia and HCC progression."
         }
       ],
-      "bottomLineEs": "Esta revisión destaca el papel crucial de los miRNAs asociados a VE en la resistencia del PDAC y su potencial como biomarcadores y dianas terapéuticas, enfatizando la necesidad de validación rigurosa.",
-      "bottomLineEn": "This review highlights the critical role of EV-associated miRNAs in PDAC resistance and their potential as biomarkers and therapeutic targets, emphasizing the need for rigorous validation.",
-      "relevance": "Emergente",
-      "pmid": "43115846",
-      "url": "https://doi.org/10.3389/fonc.2026.1969651",
-      "source": "Front Oncol",
-      "date": "2026",
-      "topicId": "pdac"
+      "bottomLineEs": "La sonda Cy-NO2-GalNAc ofrece una herramienta robusta para la imagenología de alta sensibilidad del hepatocarcinoma mediante el marcaje de hipoxia.",
+      "bottomLineEn": "The Cy-NO2-GalNAc probe offers a robust tool for high-sensitivity imaging of hepatocellular carcinoma via hypoxia labeling.",
+      "relevance": "Preclínico",
+      "pmid": "43124976",
+      "url": "https://doi.org/10.1021/acs.analchem.6c06190",
+      "source": "Anal Chem",
+      "date": "2026-Nov-26",
+      "topicId": "hcc"
     },
     {
-      "tumorType": "Páncreas · otros tumores",
-      "headlineEs": "Características clínicas y manejo de la Neoplasia Pseudopapilar Sólida (SPN) en niños",
-      "headlineEn": "Clinical Features and Management of Pediatric Solid Pseudopapillary Neoplasm (SPN)",
-      "studyType": "Revisión retrospectiva de casos",
+      "tumorType": "Tumores neuroendocrinos (NET)",
+      "headlineEs": "Revisión sistemática de tumores neuroendocrinos de la cauda equina: manejo quirúrgico y resultados",
+      "headlineEn": "Cauda equina neuroendocrine tumor: systematic review on surgical management and outcomes",
+      "studyType": "Revisión sistemática y caso clínico",
       "trialName": null,
-      "n": "5",
-      "primaryMetricLabelEs": null,
-      "primaryMetricLabelEn": null,
+      "n": "264",
+      "primaryMetricLabelEs": "Tasa de mejoría neurológica",
+      "primaryMetricLabelEn": "Neurological improvement rate",
       "arms": [],
       "hr": null,
       "pfs": null,
       "facts": [
         {
           "icon": "users",
-          "es": "Afecta principalmente a niñas jóvenes (9-13 años), pero también a varones.",
-          "en": "Primarily affects young females (9-13 years), also occurs in males."
-        },
-        {
-          "icon": "dna",
-          "es": "La Neoplasia Pseudopapilar Sólida (SPN) es un tumor maligno de bajo grado.",
-          "en": "Solid Pseudopapillary Neoplasm (SPN) is a low-grade malignant tumor."
-        },
-        {
-          "icon": "shield-check",
-          "es": "Estrategia quirúrgica conservadora priorizando la preservación de la función pancreática.",
-          "en": "Conservative surgical strategy prioritizing pancreatic function preservation."
-        },
-        {
-          "icon": "clock",
-          "es": "Resultados postoperatorios favorables y recuperación satisfactoria a largo plazo.",
-          "en": "Favorable postoperative outcomes and satisfactory long-term recovery."
-        }
-      ],
-      "bottomLineEs": "La SPN pediátrica es un tumor de bajo grado con buen pronóstico. La cirugía conservadora que preserva la función pancreática es clave para resultados favorables en niños.",
-      "bottomLineEn": "Pediatric SPN is a low-grade tumor with good prognosis. Conservative surgery preserving pancreatic function is key for favorable outcomes in children.",
-      "relevance": "Práctica clínica",
-      "pmid": "43114431",
-      "url": "https://doi.org/10.1186/s12957-026-04573-3",
-      "source": "World J Surg Oncol",
-      "date": "2026-Sep-9",
-      "topicId": "panc_other"
-    },
-    {
-      "tumorType": "Hepatocarcinoma (HCC)",
-      "headlineEs": "Nanopartículas de Icaritin mejoran la inmunidad antitumoral en HCC mediante disfunción lisosomal",
-      "headlineEn": "Icaritin Nanoparticles Enhance Antitumor Immunity in HCC via Lysosomal Dysfunction",
-      "studyType": "Preclínico",
-      "trialName": null,
-      "n": null,
-      "primaryMetricLabelEs": "Actividad antitumoral e inmunomodulación",
-      "primaryMetricLabelEn": "Antitumor activity and immunomodulation",
-      "arms": [],
-      "hr": null,
-      "pfs": null,
-      "facts": [
-        {
-          "icon": "pill",
-          "es": "Icaritin (ICT), un monómero bioactivo, muestra eficacia en HCC avanzado pero con baja solubilidad y biodisponibilidad.",
-          "en": "Icaritin (ICT), a bioactive monomer, shows efficacy in advanced HCC but has low aqueous solubility and bioavailability."
-        },
-        {
-          "icon": "dna",
-          "es": "Una nueva arquitectura de nanopartículas lipídicas (LNP) mejora la entrega de ICT, con alta encapsulación y liberación ácida.",
-          "en": "A novel lipid nanoparticle (LNP) architecture improves ICT delivery, achieving high encapsulation and acid-responsive release."
+          "es": "Edad media de 48.6 años con predominio masculino (1.76:1).",
+          "en": "Mean age of 48.6 years with male predominance (1.76:1)."
         },
         {
           "icon": "target",
-          "es": "Las LNP de Icaritin (IL) inducen disfunción lisosomal, ROS, despolarización mitocondrial y respuestas asociadas a autofagia.",
-          "en": "Icaritin-loaded LNPs (IL) induce lysosomal dysfunction, ROS, mitochondrial depolarization, and autophagy-associated responses."
+          "es": "Resección macroscópica total lograda en el 87.0% de los casos.",
+          "en": "Gross total resection achieved in 87.0% of cases."
         },
         {
           "icon": "shield-check",
-          "es": "In vivo, las IL inhiben significativamente el crecimiento tumoral y aumentan la infiltración de linfocitos T CD8+.",
-          "en": "In vivo, IL significantly inhibit tumor growth and increase CD8+ T-cell infiltration."
+          "es": "Baja tasa de recurrencia global (5.7%) con mejoría neurológica en el 93.7% de los pacientes.",
+          "en": "Low overall recurrence rate (5.7%) with neurological improvement in 93.7% of patients."
+        },
+        {
+          "icon": "dna",
+          "es": "Diagnóstico confirmado por positividad para sinaptofisina, cromogranina y S-100.",
+          "en": "Diagnosis confirmed by synaptophysin, chromogranin, and S-100 positivity."
         }
       ],
-      "bottomLineEs": "La formulación de Icaritin en nanopartículas lipídicas representa una estrategia prometedora para potenciar la actividad antitumoral e inmunomoduladora en el hepatocarcinoma, superando limitaciones de biodisponibilidad.",
-      "bottomLineEn": "Icaritin formulated in lipid nanoparticles is a promising strategy to enhance antitumor and immunomodulatory activity in hepatocellular carcinoma, overcoming bioavailability limitations.",
-      "relevance": "Preclínico",
-      "pmid": "43118247",
-      "url": "https://doi.org/10.1021/acs.molpharmaceut.6c01528",
-      "source": "Mol Pharm",
-      "date": "2026-Dec-1",
-      "topicId": "hcc"
+      "bottomLineEs": "Los tumores neuroendocrinos de la cauda equina son neoplasias indolentes con resultados favorables tras la resección quirúrgica completa, aunque se recomienda vigilancia a largo plazo.",
+      "bottomLineEn": "Cauda equina neuroendocrine tumors are indolent neoplasms with favorable outcomes following complete surgical resection, though long-term surveillance is recommended.",
+      "relevance": "Práctica clínica",
+      "pmid": "43125968",
+      "url": "https://doi.org/10.1016/j.jocn.2026.112436",
+      "source": "J Clin Neurosci",
+      "date": "2026-Dec-2",
+      "topicId": "net"
     },
     {
-      "tumorType": "Tumores neuroendocrinos (NET)",
-      "headlineEs": "Avances en el Manejo de pNETs Asociados a MEN1",
-      "headlineEn": "Advances in MEN1-Associated pNET Management",
-      "studyType": "Revisión",
+      "tumorType": "Vías moleculares · KRAS",
+      "headlineEs": "La inhibición del eje PYCR2-PP2Ac-eIF2α potencia la eficacia de los inhibidores de KRAS en colangiocarcinoma",
+      "headlineEn": "Targeting PYCR2-PP2Ac-eIF2α axis enhances KRAS inhibitor efficacy in cholangiocarcinoma",
+      "studyType": "Estudio preclínico",
       "trialName": null,
       "n": null,
       "primaryMetricLabelEs": null,
@@ -146,34 +196,29 @@
       "pfs": null,
       "facts": [
         {
-          "icon": "alert-triangle",
-          "es": "Los pNETs asociados a MEN1 son una causa dominante de mortalidad relacionada con la enfermedad.",
-          "en": "MEN1-associated pNETs are a dominant determinant of disease-related mortality."
+          "icon": "dna",
+          "es": "Se identificó a PYCR2 como un regulador de la sensibilidad a inhibidores de KRAS mediante cribado CRISPR-Cas9.",
+          "en": "PYCR2 identified as a KRAS inhibitor sensitivity regulator via CRISPR-Cas9 screen."
         },
         {
           "icon": "target",
-          "es": "El manejo ha evolucionado de un enfoque quirúrgico basado en el tamaño a un cuidado individualizado y adaptado al riesgo.",
-          "en": "Management has shifted from size-based surgery to individualized, risk-adapted care."
-        },
-        {
-          "icon": "dna",
-          "es": "El diagnóstico contemporáneo integra genética, imagen de alta resolución (PET/CT), EUS y biopsia selectiva.",
-          "en": "Contemporary diagnosis integrates genetics, high-resolution imaging (PET/CT), EUS, and selective tissue acquisition."
+          "es": "PYCR2 interactúa con eIF2α y recluta PP2Ac para facilitar su desfosforilación, manteniendo la síntesis proteica.",
+          "en": "PYCR2 interacts with eIF2α and recruits PP2Ac to facilitate dephosphorylation, sustaining protein synthesis."
         },
         {
           "icon": "pill",
-          "es": "Para enfermedad avanzada, las opciones incluyen análogos de somatostatina, terapias dirigidas, PRRT y quimioterapia.",
-          "en": "For advanced disease, options include somatostatin analogues, targeted agents, PRRT, and chemotherapy."
+          "es": "El bloqueo farmacológico de eIF2α con Salubrinal potenció significativamente la eficacia anti-tumoral de MRTX1133.",
+          "en": "Pharmacological eIF2α blockade using Salubrinal significantly enhanced MRTX1133 anti-tumor efficacy."
         }
       ],
-      "bottomLineEs": "El manejo de pNETs asociados a MEN1 debe ser realizado por equipos multidisciplinares expertos, equilibrando la prevención del cáncer, el control endocrino, la preservación pancreática y la calidad de vida con un enfoque individualizado.",
-      "bottomLineEn": "MEN1-associated pNET management requires expert multidisciplinary teams, balancing cancer prevention, endocrine control, pancreatic preservation, and quality of life with an individualized approach.",
-      "relevance": "Práctica clínica",
-      "pmid": "43117073",
-      "url": "https://doi.org/10.1530/ERC-26-0287",
-      "source": "Endocr Relat Cancer",
-      "date": "2026-Dec-1",
-      "topicId": "net"
+      "bottomLineEs": "El eje PYCR2-PP2Ac-eIF2α confiere resistencia a la inhibición de KRAS en colangiocarcinoma, y su co-inhibición representa una estrategia terapéutica prometedora.",
+      "bottomLineEn": "The PYCR2-PP2Ac-eIF2α axis confers resistance to KRAS inhibition in cholangiocarcinoma, and its co-inhibition represents a promising therapeutic strategy.",
+      "relevance": "Preclínico",
+      "pmid": "43122176",
+      "url": "https://doi.org/10.7150/ijbs.136334",
+      "source": "Int J Biol Sci",
+      "date": "2027",
+      "topicId": "kras"
     }
   ]
 }
