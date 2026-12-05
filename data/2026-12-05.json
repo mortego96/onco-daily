@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T15:19:50.889Z",
+  "count": 3,
+  "cards": [
+    {
+      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
+      "headlineEs": "Antígenos de superficie compartidos en tumores fríos: marco para terapias dirigidas",
+      "headlineEn": "Shared surface antigens across immune-cold cancers: framework for targeted therapies",
+      "studyType": "Revisión / Marco conceptual",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "target",
+          "es": "Antígenos centrales en PDAC, HCC y SCC: EpCAM, MUC1, B7-H3, EGFR, HER2, CD133, CD44 y CD44v6.",
+          "en": "Core antigens across PDAC, HCC, and SCC: EpCAM, MUC1, B7-H3, EGFR, HER2, CD133, CD44, and CD44v6."
+        },
+        {
+          "icon": "pill",
+          "es": "Blancos enriquecidos en PDAC: CLDN18.2, MSLN, TROP2, CEA/CEACAM5 y PSCA.",
+          "en": "PDAC-enriched targets: CLDN18.2, MSLN, TROP2, CEA/CEACAM5, and PSCA."
+        },
+        {
+          "icon": "dna",
+          "es": "Gobernado por programas epiteliales, señalización oncogénica, reactivación oncofetal y remodelación.",
+          "en": "Governed by epithelial programs, oncogenic signaling, oncofetal reactivation, and remodeling."
+        }
+      ],
+      "bottomLineEs": "La convergencia de antígenos en tumores inmunofrescos exige priorizar el emparejamiento racional antígeno-tumor-plataforma (CAR-T y ADCs).",
+      "bottomLineEn": "Antigen convergence in immune-cold tumors demands prioritizing rational antigen-tumor-platform matching (CAR-Ts and ADCs).",
+      "relevance": "Emergente",
+      "pmid": "43140176",
+      "url": "https://doi.org/10.1186/s40164-026-00860-7",
+      "source": "Exp Hematol Oncol",
+      "date": "2026-Dec-4",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Vía biliar (BTC)",
+      "headlineEs": "Disparidades regionales en el Cuidado al Final de la Vida en Colangiocarcinoma Intrahepático en Suecia",
+      "headlineEn": "Regional Disparities in End-of-Life Care for Intrahepatic Cholangiocarcinoma in Sweden",
+      "studyType": "Estudio de cohorte nacional",
+      "trialName": null,
+      "n": "1815",
+      "primaryMetricLabelEs": "Factores asociados a atención al final de la vida",
+      "primaryMetricLabelEn": "Factors associated with end-of-life care",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Cohorte nacional de 1,815 pacientes fallecidos por colangiocarcinoma intrahepático (2011-2023).",
+          "en": "National cohort of 1,815 patients who died from intrahepatic cholangiocarcinoma (2011-2023)."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Marcadas disparidades regionales en hospitalización al final de la vida y acceso a cuidados paliativos.",
+          "en": "Marked regional disparities in in-hospital death and specialist palliative care access."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "Mayor contacto con urgencias en pacientes solteros, nacidos fuera de países nórdicos y con cirrosis.",
+          "en": "Higher emergency healthcare contact in single individuals, non-Nordic Europeans, and those with cirrhosis."
+        }
+      ],
+      "bottomLineEs": "A pesar de un sistema de salud universal, existen marcadas variaciones regionales en los cuidados al final de la vida para el colangiocarcinoma intrahepático en Suecia, destacando la necesidad de estandarizar la atención paliativa.",
+      "bottomLineEn": "Despite a universal healthcare system, marked regional variations persist in end-of-life care for intrahepatic cholangiocarcinoma in Sweden, highlighting the need to standardize palliative care.",
+      "relevance": "Práctica clínica",
+      "pmid": "43140063",
+      "url": "https://doi.org/10.1186/s12876-026-05654-z",
+      "source": "BMC Gastroenterol",
+      "date": "2026-Dec-4",
+      "topicId": "biliary"
+    },
+    {
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Planificación automatizada de radioterapia mediante CNN 1D reduce drásticamente el tiempo de aprobación en HCC",
+      "headlineEn": "Automated radiotherapy planning via 1D CNN drastically reduces approval time in HCC",
+      "studyType": "Estudio metodológico / Validación clínica",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": "Tiempo mediano de aprobación del plan",
+      "primaryMetricLabelEn": "Median plan approval time",
+      "arms": [
+        {
+          "name": "Planificación manual tradicional",
+          "value": "8.22 horas",
+          "hours": 8.22,
+          "highlight": false
+        },
+        {
+          "name": "Flujo automatizado con CPU y CNN 1D",
+          "value": "0.70 horas",
+          "hours": 0.7,
+          "highlight": true
+        }
+      ],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "target",
+          "es": "Modelo basado en CPU con red neuronal convolucional unidimensional (1D CNN) y características geométricas.",
+          "en": "CPU-based model using a one-dimensional convolutional neural network (1D CNN) and geometric features."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Tasas de paso gamma del 94.20% y coeficientes de similitud Dice superiores a 0.84 frente a planes de referencia.",
+          "en": "Gamma passing rates of 94.20% and Dice similarity coefficients >0.84 compared to reference plans."
+        },
+        {
+          "icon": "clock",
+          "es": "Reducción significativa del tiempo de planificación y aprobación para radioterapia de HCC.",
+          "en": "Substantial reduction in planning and approval time for HCC radiotherapy."
+        }
+      ],
+      "bottomLineEs": "La integración de predicción de dosis por CPU con reconstrucción de fluencia permite la generación automatizada de planes de tratamiento clínicamente viables para el hepatocarcinoma, reduciendo el tiempo de aprobación de 8.22 a 0.70 horas.",
+      "bottomLineEn": "CPU-based dose prediction integrated with fluence reconstruction enables automated generation of clinically deliverable HCC treatment plans, reducing approval time from 8.22 to 0.70 hours.",
+      "relevance": "Emergente",
+      "pmid": "43138540",
+      "url": "https://doi.org/10.1200/CCI-26-00120",
+      "source": "JCO Clin Cancer Inform",
+      "date": "2026",
+      "topicId": "hcc"
+    }
+  ]
+}
