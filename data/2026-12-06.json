@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T15:23:25.225Z",
+  "count": 3,
+  "cards": [
+    {
+      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
+      "headlineEs": "Validación nacional de un nuevo sistema de estadificación que incorpora la secuencia de tratamiento en PDAC resecado",
+      "headlineEn": "National validation of a novel staging system incorporating treatment sequence in resected PDAC",
+      "studyType": "Estudio de cohorte retrospectivo (National Cancer Database)",
+      "trialName": null,
+      "n": "28,522",
+      "primaryMetricLabelEs": "Mediana de Supervivencia Global",
+      "primaryMetricLabelEn": "Median Overall Survival",
+      "arms": [
+        {
+          "name": "Resuesta patológica completa (ypT0N0, Nuevo Estadio IA)",
+          "value": "109.5 meses",
+          "months": 109.5,
+          "highlight": true
+        },
+        {
+          "name": "Estadio IA por AJCC 8ª edición",
+          "value": "43 meses",
+          "months": 43,
+          "highlight": false
+        }
+      ],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Cohorte nacional de 28,522 pacientes con adenocarcinoma ductal de páncreas no metastásico sometidos a resección.",
+          "en": "National cohort of 28,522 patients with nonmetastatic pancreatic ductal adenocarcinoma undergoing resection."
+        },
+        {
+          "icon": "clock",
+          "es": "El uso de terapia neoadyuvante aumentó significativamente del 6.1% en 2006 al 45.9% en 2020.",
+          "en": "Neoadjuvant therapy use increased significantly from 6.1% in 2006 to 45.9% in 2020."
+        },
+        {
+          "icon": "target",
+          "es": "El nuevo sistema que incorpora la secuencia terapéutica mostró mejor estratificación pronóstica que la 8ª edición de la AJCC.",
+          "en": "The novel therapy sequence-incorporating staging system showed improved prognostic stratification over AJCC 8th edition."
+        }
+      ],
+      "bottomLineEs": "Un sistema de estadificación que integra la secuencia de tratamiento mejora la estratificación pronóstica en el adenocarcinoma de páncreas resecado, reflejando mejor el manejo multimodal contemporáneo.",
+      "bottomLineEn": "A staging system integrating treatment sequence improves prognostic stratification in resected pancreatic adenocarcinoma, better reflecting contemporary multimodal care.",
+      "relevance": "Práctica clínica",
+      "pmid": "43142724",
+      "url": "https://doi.org/10.1097/XCS.0000000000002322",
+      "source": "J Am Coll Surg",
+      "date": "2026-Dec-3",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Eficacia y seguridad de la quimioembolización transarterial en HCC con hemorragia contenida",
+      "headlineEn": "Efficacy and safety of transarterial chemoembolization in HCC with contained hemorrhage",
+      "studyType": "Estudio de cohortes con ajuste por puntuación de propensión (Propensity Score-Adjusted Cohort Study)",
+      "trialName": null,
+      "n": "244",
+      "primaryMetricLabelEs": "Supervivencia global mediana (OS)",
+      "primaryMetricLabelEn": "Median Overall Survival (OS)",
+      "arms": [
+        {
+          "name": "Hemorragia contenida (hHCC)",
+          "value": "19.3 meses",
+          "months": 19.3,
+          "highlight": false
+        },
+        {
+          "name": "No hemorrágico (nhHCC)",
+          "value": "21.2 meses",
+          "months": 21.2,
+          "highlight": true
+        }
+      ],
+      "hr": null,
+      "pfs": "8.6 vs 7.6 meses",
+      "facts": [
+        {
+          "icon": "users",
+          "es": "244 pacientes incluidos (34 con hemorragia contenida y 210 sin hemorragia).",
+          "en": "244 patients included (34 with contained hemorrhage and 210 non-hemorrhagic)."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Sin diferencias significativas en supervivencia libre de progresión (PFS) ni supervivencia global (OS) tras ajuste.",
+          "en": "No significant differences in PFS or OS after adjustment."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "Mayor tasa de derrame pleural/ascitis grado 3 y absceso hepático en el grupo con hemorragia.",
+          "en": "Higher rates of grade 3 pleural effusion/ascites and liver abscess in the hemorrhage group."
+        },
+        {
+          "icon": "pill",
+          "es": "La ausencia de terapia sistémica predijo independientemente una peor supervivencia global.",
+          "en": "Absence of systemic therapy independently predicted worse overall survival."
+        }
+      ],
+      "bottomLineEs": "La hemorragia contenida en el HCC no compromete la respuesta tumoral ni la supervivencia tras la quimioembolización inicial (TACE), aunque se asocia a un mayor riesgo de complicaciones post-procedimiento.",
+      "bottomLineEn": "Contained hemorrhage in HCC does not compromise tumor response or survival after initial TACE, although it is associated with a higher risk of post-procedural complications.",
+      "relevance": "Práctica clínica",
+      "pmid": "43144395",
+      "url": "https://doi.org/10.2147/JHC.S653782",
+      "source": "J Hepatocell Carcinoma",
+      "date": "2026",
+      "topicId": "hcc"
+    },
+    {
+      "tumorType": "Tumores neuroendocrinos (NET)",
+      "headlineEs": "La captación post-terapia de Lu-177-dotatate a las 24 horas tras el primer ciclo predice la supervivencia en NET avanzado",
+      "headlineEn": "Posttherapy 24-hour Lu-177-dotatate uptake after cycle 1 predicts survival in advanced NET",
+      "studyType": "Estudio retrospectivo",
+      "trialName": null,
+      "n": "178",
+      "primaryMetricLabelEs": "Supervivencia global (HR por mayor captación)",
+      "primaryMetricLabelEn": "Overall Survival (HR for higher uptake)",
+      "arms": [],
+      "hr": "1.40 (p < 0.001)",
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "178 pacientes con NET avanzado de páncreas o intestino delgado tratados con 4 ciclos de Lu-Dotatate.",
+          "en": "178 patients with advanced pancreatic or small intestinal NET treated with 4 cycles of Lu-Dotatate."
+        },
+        {
+          "icon": "target",
+          "es": "La captación mediana disminuyó significativamente de 594 MBq a 495 MBq a lo largo de los ciclos (p < 0.001).",
+          "en": "Median uptake significantly declined from 594 MBq to 495 MBq across cycles (p < 0.001)."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Una mayor captación tras el primer ciclo se asoció con peor supervivencia global (HR 1.40).",
+          "en": "Higher uptake after the first cycle was associated with inferior overall survival (HR 1.40)."
+        },
+        {
+          "icon": "dna",
+          "es": "La trayectoria de captación varió según el origen tumoral (panNET vs SI-NET) y el sexo.",
+          "en": "Uptake trajectory varied by tumor origin (panNET vs SI-NET) and sex."
+        }
+      ],
+      "bottomLineEs": "La captación de Lu-Dotatate a las 24h tras el primer ciclo de PRRT es un factor pronóstico relevante, aunque los cambios de captación en ciclos sucesivos no se asociaron con la supervivencia.",
+      "bottomLineEn": "Lu-Dotatate uptake at 24h after the first PRRT cycle is a relevant prognostic factor, although uptake changes across successive cycles were not associated with survival.",
+      "relevance": "Emergente",
+      "pmid": "43142427",
+      "url": "https://doi.org/10.1007/s00259-026-08321-3",
+      "source": "Eur J Nucl Med Mol Imaging",
+      "date": "2026-Dec-5",
+      "topicId": "net"
+    }
+  ]
+}
