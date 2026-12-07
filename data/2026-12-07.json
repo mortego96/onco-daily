@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T18:44:54.054Z",
+  "count": 4,
+  "cards": [
+    {
+      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
+      "headlineEs": "Modelo radiómico combinando tumor y músculo esquelético predice supervivencia en adenocarcinoma pancreático resecable",
+      "headlineEn": "Radiomics-based tumor-skeletal muscle model predicts survival in resectable pancreatic ductal adenocarcinoma",
+      "studyType": "Estudio multicéntrico retrospectivo / Retrospective multicenter study",
+      "trialName": null,
+      "n": "581",
+      "primaryMetricLabelEs": "Área bajo la curva (AUC) para supervivencia al año",
+      "primaryMetricLabelEn": "Area Under the Curve (AUC) for 1-year Overall Survival",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Estudio multicéntrico con 581 pacientes con PDAC resecable divididos en cohorte de entrenamiento y validación.",
+          "en": "Multicenter study including 581 patients with resectable PDAC divided into training and validation cohorts."
+        },
+        {
+          "icon": "dna",
+          "es": "Las características radiómicas del tejido muscular esquelético (SMT) superaron a las del tumor para predecir supervivencia.",
+          "en": "Skeletal muscle tissue (SMT) radiomics outperformed tumor features in predicting survival."
+        },
+        {
+          "icon": "target",
+          "es": "El modelo combinado Tumor-SMT alcanzó un AUC de 0.847 en entrenamiento y 0.803 en cohorte externa.",
+          "en": "The combined Tumor-SMT model achieved an AUC of 0.847 in training and 0.803 in the external cohort."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "Los pacientes identificados como de alto riesgo mostraron peor supervivencia global y estado inmunitario alterado.",
+          "en": "High-risk patients identified by the model showed significantly worse overall survival and impaired immune status."
+        }
+      ],
+      "bottomLineEs": "La integración preoperatoria de radiómica tumoral y de músculo esquelético mediante TC permite una estratificación pronóstica robusta en el adenocarcinoma pancreático resecable.",
+      "bottomLineEn": "Preoperative integration of tumor and skeletal muscle radiomics via CT enables robust prognostic stratification in resectable pancreatic ductal adenocarcinoma.",
+      "relevance": "Emergente",
+      "pmid": "43145289",
+      "url": "https://doi.org/10.1002/cam4.72576",
+      "source": "Cancer Med",
+      "date": "2026-Dec",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Vía biliar (BTC)",
+      "headlineEs": "ADAM8/17 como nueva diana terapéutica en colangiocarcinoma intrahepático mediada por NY-2",
+      "headlineEn": "ADAM8/17 as a novel therapeutic target in intrahepatic cholangiocarcinoma mediated by NY-2",
+      "studyType": "Estudio preclínico y bioinformático",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "ADAM8 se expresa diferencialmente en colangiocarcinoma intrahepático (ICC) y se asocia con mal pronóstico.",
+          "en": "ADAM8 is specifically overexpressed in intrahepatic cholangiocarcinoma (ICC) and associated with poor prognosis."
+        },
+        {
+          "icon": "target",
+          "es": "El compuesto NY-2 actúa como inhibidor molecular de ADAM8/17 demostrado mediante CETSA y docking.",
+          "en": "The compound NY-2 acts as a molecular inhibitor of ADAM8/17 demonstrated by CETSA and docking."
+        },
+        {
+          "icon": "shield-check",
+          "es": "NY-2 inhibe la progresión tumoral en modelos de organoides derivados de pacientes (PDO).",
+          "en": "NY-2 inhibits tumor progression in patient-derived organoid (PDO) models."
+        },
+        {
+          "icon": "pill",
+          "es": "Los efectos antitumorales ocurren a través de las vías de señalización Notch1 y Integrinα5.",
+          "en": "Antitumor effects are exerted through Notch1 and Integrinα5 signaling pathways."
+        }
+      ],
+      "bottomLineEs": "ADAM8/17 emerge como una nueva diana terapéutica prometedora en colangiocarcinoma intrahepático, cuya inhibición con NY-2 bloquea vías oncogénicas clave.",
+      "bottomLineEn": "ADAM8/17 emerges as a promising novel therapeutic target in intrahepatic cholangiocarcinoma, whose inhibition with NY-2 blocks key oncogenic pathways.",
+      "relevance": "Preclínico",
+      "pmid": "43145173",
+      "url": "https://doi.org/10.1007/s00432-026-06616-4",
+      "source": "J Cancer Res Clin Oncol",
+      "date": "2026-Sep-15",
+      "topicId": "biliary"
+    },
+    {
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Revisión clínica sobre la ecografía de superresolución y microvasculatura tumoral",
+      "headlineEn": "Clinical evidence of super-resolution ultrasound for tumor microvascular characterization",
+      "studyType": "Revisión narrativa",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "target",
+          "es": "La ecografía de superresolución (SRUS/ULM) alcanza una resolución espacial de 10-20 µm mediante microburbujas.",
+          "en": "Super-resolution ultrasound (SRUS/ULM) achieves 10-20 µm spatial resolution using microbubbles."
+        },
+        {
+          "icon": "dna",
+          "es": "Permite el fenotipado microvascular en hepatocarcinoma (HCC) y la monitorización de terapia antiangiogénica.",
+          "en": "Enables microvascular phenotyping in hepatocellular carcinoma (HCC) and anti-angiogenic therapy monitoring."
+        },
+        {
+          "icon": "shield-check",
+          "es": "La diferenciación de lesiones mamarias y metástasis ganglionares son las aplicaciones clínicas más maduras.",
+          "en": "Breast lesion differentiation and lymph node metastasis assessment represent the most mature applications."
+        }
+      ],
+      "bottomLineEs": "La ecografía de superresolución ofrece una caracterización microvascular no invasiva prometedora, requiriendo validación multicéntrica y estandarización.",
+      "bottomLineEn": "Super-resolution ultrasound offers promising non-invasive microvascular characterization, requiring multicenter validation and standardization.",
+      "relevance": "Emergente",
+      "pmid": "43146109",
+      "url": "https://doi.org/10.21037/qims-2026-0764",
+      "source": "Quant Imaging Med Surg",
+      "date": "2026-Dec-1",
+      "topicId": "hcc"
+    },
+    {
+      "tumorType": "Vías moleculares · KRAS",
+      "headlineEs": "Reprogramación metabólica de glutamina para potenciar la macropinocitosis y terapia basada en nanodrogas en tumores KRAS",
+      "headlineEn": "Glutamine metabolism-inspired reprogramming of macropinocytosis for enhanced nanodrug-based cancer therapy in KRAS tumors",
+      "studyType": "Estudio preclínico in vitro e in vivo",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": "Aumento de captación celular (Nab-PTX@VCR)",
+      "primaryMetricLabelEn": "Cellular uptake increase (Nab-PTX@VCR)",
+      "arms": [
+        {
+          "name": "Nab-PTX@VCR (Nanodroga funcionalizada)",
+          "value": "Aumento de ~7.7 veces en captación celular",
+          "months": null,
+          "highlight": true
+        }
+      ],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "El eje de señalización centrado en KRAS orquesta la respuesta al estrés por glutamina y la macropinocitosis.",
+          "en": "The KRAS-centered signaling network orchestrates the Gln stress-macropinocytosis axis."
+        },
+        {
+          "icon": "pill",
+          "es": "Inhibidores de glutamina (V9302, CB839) y mTOR (rapamicina) inducen estrés metabólico artificial.",
+          "en": "Gln inhibitors (V9302, CB839) and rapamycin (mTOR inhibitor) induce artificial metabolic stress."
+        },
+        {
+          "icon": "target",
+          "es": "Demostrado en modelos de tumores pancreáticos mutantes para KRAS tanto trasplantados como transgénicos.",
+          "en": "Demonstrated in both transplanted and spontaneously transgenic KRAS-mutant pancreatic tumor models."
+        }
+      ],
+      "bottomLineEs": "La inducción de estrés por glutamina reprograma la macropinocitosis a través de vías dependientes de KRAS, mejorando significativamente la eficacia de nanodrogas antitumorales.",
+      "bottomLineEn": "Glutamine stress induction reprograms macropinocytosis via KRAS-dependent pathways, significantly enhancing the efficacy of antitumor nanodrugs.",
+      "relevance": "Preclínico",
+      "pmid": "43144760",
+      "url": "https://doi.org/10.1016/j.jconrel.2026.115612",
+      "source": "J Control Release",
+      "date": "2026-Dec-6",
+      "topicId": "kras"
+    }
+  ]
+}

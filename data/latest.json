@@ -1,157 +1,176 @@
 {
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T15:23:25.225Z",
-  "count": 3,
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T18:44:54.054Z",
+  "count": 4,
   "cards": [
     {
       "tumorType": "Páncreas · adenocarcinoma (PDAC)",
-      "headlineEs": "Validación nacional de un nuevo sistema de estadificación que incorpora la secuencia de tratamiento en PDAC resecado",
-      "headlineEn": "National validation of a novel staging system incorporating treatment sequence in resected PDAC",
-      "studyType": "Estudio de cohorte retrospectivo (National Cancer Database)",
+      "headlineEs": "Modelo radiómico combinando tumor y músculo esquelético predice supervivencia en adenocarcinoma pancreático resecable",
+      "headlineEn": "Radiomics-based tumor-skeletal muscle model predicts survival in resectable pancreatic ductal adenocarcinoma",
+      "studyType": "Estudio multicéntrico retrospectivo / Retrospective multicenter study",
       "trialName": null,
-      "n": "28,522",
-      "primaryMetricLabelEs": "Mediana de Supervivencia Global",
-      "primaryMetricLabelEn": "Median Overall Survival",
-      "arms": [
-        {
-          "name": "Resuesta patológica completa (ypT0N0, Nuevo Estadio IA)",
-          "value": "109.5 meses",
-          "months": 109.5,
-          "highlight": true
-        },
-        {
-          "name": "Estadio IA por AJCC 8ª edición",
-          "value": "43 meses",
-          "months": 43,
-          "highlight": false
-        }
-      ],
-      "hr": null,
-      "pfs": null,
-      "facts": [
-        {
-          "icon": "users",
-          "es": "Cohorte nacional de 28,522 pacientes con adenocarcinoma ductal de páncreas no metastásico sometidos a resección.",
-          "en": "National cohort of 28,522 patients with nonmetastatic pancreatic ductal adenocarcinoma undergoing resection."
-        },
-        {
-          "icon": "clock",
-          "es": "El uso de terapia neoadyuvante aumentó significativamente del 6.1% en 2006 al 45.9% en 2020.",
-          "en": "Neoadjuvant therapy use increased significantly from 6.1% in 2006 to 45.9% in 2020."
-        },
-        {
-          "icon": "target",
-          "es": "El nuevo sistema que incorpora la secuencia terapéutica mostró mejor estratificación pronóstica que la 8ª edición de la AJCC.",
-          "en": "The novel therapy sequence-incorporating staging system showed improved prognostic stratification over AJCC 8th edition."
-        }
-      ],
-      "bottomLineEs": "Un sistema de estadificación que integra la secuencia de tratamiento mejora la estratificación pronóstica en el adenocarcinoma de páncreas resecado, reflejando mejor el manejo multimodal contemporáneo.",
-      "bottomLineEn": "A staging system integrating treatment sequence improves prognostic stratification in resected pancreatic adenocarcinoma, better reflecting contemporary multimodal care.",
-      "relevance": "Práctica clínica",
-      "pmid": "43142724",
-      "url": "https://doi.org/10.1097/XCS.0000000000002322",
-      "source": "J Am Coll Surg",
-      "date": "2026-Dec-3",
-      "topicId": "pdac"
-    },
-    {
-      "tumorType": "Hepatocarcinoma (HCC)",
-      "headlineEs": "Eficacia y seguridad de la quimioembolización transarterial en HCC con hemorragia contenida",
-      "headlineEn": "Efficacy and safety of transarterial chemoembolization in HCC with contained hemorrhage",
-      "studyType": "Estudio de cohortes con ajuste por puntuación de propensión (Propensity Score-Adjusted Cohort Study)",
-      "trialName": null,
-      "n": "244",
-      "primaryMetricLabelEs": "Supervivencia global mediana (OS)",
-      "primaryMetricLabelEn": "Median Overall Survival (OS)",
-      "arms": [
-        {
-          "name": "Hemorragia contenida (hHCC)",
-          "value": "19.3 meses",
-          "months": 19.3,
-          "highlight": false
-        },
-        {
-          "name": "No hemorrágico (nhHCC)",
-          "value": "21.2 meses",
-          "months": 21.2,
-          "highlight": true
-        }
-      ],
-      "hr": null,
-      "pfs": "8.6 vs 7.6 meses",
-      "facts": [
-        {
-          "icon": "users",
-          "es": "244 pacientes incluidos (34 con hemorragia contenida y 210 sin hemorragia).",
-          "en": "244 patients included (34 with contained hemorrhage and 210 non-hemorrhagic)."
-        },
-        {
-          "icon": "shield-check",
-          "es": "Sin diferencias significativas en supervivencia libre de progresión (PFS) ni supervivencia global (OS) tras ajuste.",
-          "en": "No significant differences in PFS or OS after adjustment."
-        },
-        {
-          "icon": "alert-triangle",
-          "es": "Mayor tasa de derrame pleural/ascitis grado 3 y absceso hepático en el grupo con hemorragia.",
-          "en": "Higher rates of grade 3 pleural effusion/ascites and liver abscess in the hemorrhage group."
-        },
-        {
-          "icon": "pill",
-          "es": "La ausencia de terapia sistémica predijo independientemente una peor supervivencia global.",
-          "en": "Absence of systemic therapy independently predicted worse overall survival."
-        }
-      ],
-      "bottomLineEs": "La hemorragia contenida en el HCC no compromete la respuesta tumoral ni la supervivencia tras la quimioembolización inicial (TACE), aunque se asocia a un mayor riesgo de complicaciones post-procedimiento.",
-      "bottomLineEn": "Contained hemorrhage in HCC does not compromise tumor response or survival after initial TACE, although it is associated with a higher risk of post-procedural complications.",
-      "relevance": "Práctica clínica",
-      "pmid": "43144395",
-      "url": "https://doi.org/10.2147/JHC.S653782",
-      "source": "J Hepatocell Carcinoma",
-      "date": "2026",
-      "topicId": "hcc"
-    },
-    {
-      "tumorType": "Tumores neuroendocrinos (NET)",
-      "headlineEs": "La captación post-terapia de Lu-177-dotatate a las 24 horas tras el primer ciclo predice la supervivencia en NET avanzado",
-      "headlineEn": "Posttherapy 24-hour Lu-177-dotatate uptake after cycle 1 predicts survival in advanced NET",
-      "studyType": "Estudio retrospectivo",
-      "trialName": null,
-      "n": "178",
-      "primaryMetricLabelEs": "Supervivencia global (HR por mayor captación)",
-      "primaryMetricLabelEn": "Overall Survival (HR for higher uptake)",
+      "n": "581",
+      "primaryMetricLabelEs": "Área bajo la curva (AUC) para supervivencia al año",
+      "primaryMetricLabelEn": "Area Under the Curve (AUC) for 1-year Overall Survival",
       "arms": [],
-      "hr": "1.40 (p < 0.001)",
+      "hr": null,
       "pfs": null,
       "facts": [
         {
           "icon": "users",
-          "es": "178 pacientes con NET avanzado de páncreas o intestino delgado tratados con 4 ciclos de Lu-Dotatate.",
-          "en": "178 patients with advanced pancreatic or small intestinal NET treated with 4 cycles of Lu-Dotatate."
-        },
-        {
-          "icon": "target",
-          "es": "La captación mediana disminuyó significativamente de 594 MBq a 495 MBq a lo largo de los ciclos (p < 0.001).",
-          "en": "Median uptake significantly declined from 594 MBq to 495 MBq across cycles (p < 0.001)."
-        },
-        {
-          "icon": "shield-check",
-          "es": "Una mayor captación tras el primer ciclo se asoció con peor supervivencia global (HR 1.40).",
-          "en": "Higher uptake after the first cycle was associated with inferior overall survival (HR 1.40)."
+          "es": "Estudio multicéntrico con 581 pacientes con PDAC resecable divididos en cohorte de entrenamiento y validación.",
+          "en": "Multicenter study including 581 patients with resectable PDAC divided into training and validation cohorts."
         },
         {
           "icon": "dna",
-          "es": "La trayectoria de captación varió según el origen tumoral (panNET vs SI-NET) y el sexo.",
-          "en": "Uptake trajectory varied by tumor origin (panNET vs SI-NET) and sex."
+          "es": "Las características radiómicas del tejido muscular esquelético (SMT) superaron a las del tumor para predecir supervivencia.",
+          "en": "Skeletal muscle tissue (SMT) radiomics outperformed tumor features in predicting survival."
+        },
+        {
+          "icon": "target",
+          "es": "El modelo combinado Tumor-SMT alcanzó un AUC de 0.847 en entrenamiento y 0.803 en cohorte externa.",
+          "en": "The combined Tumor-SMT model achieved an AUC of 0.847 in training and 0.803 in the external cohort."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "Los pacientes identificados como de alto riesgo mostraron peor supervivencia global y estado inmunitario alterado.",
+          "en": "High-risk patients identified by the model showed significantly worse overall survival and impaired immune status."
         }
       ],
-      "bottomLineEs": "La captación de Lu-Dotatate a las 24h tras el primer ciclo de PRRT es un factor pronóstico relevante, aunque los cambios de captación en ciclos sucesivos no se asociaron con la supervivencia.",
-      "bottomLineEn": "Lu-Dotatate uptake at 24h after the first PRRT cycle is a relevant prognostic factor, although uptake changes across successive cycles were not associated with survival.",
+      "bottomLineEs": "La integración preoperatoria de radiómica tumoral y de músculo esquelético mediante TC permite una estratificación pronóstica robusta en el adenocarcinoma pancreático resecable.",
+      "bottomLineEn": "Preoperative integration of tumor and skeletal muscle radiomics via CT enables robust prognostic stratification in resectable pancreatic ductal adenocarcinoma.",
       "relevance": "Emergente",
-      "pmid": "43142427",
-      "url": "https://doi.org/10.1007/s00259-026-08321-3",
-      "source": "Eur J Nucl Med Mol Imaging",
-      "date": "2026-Dec-5",
-      "topicId": "net"
+      "pmid": "43145289",
+      "url": "https://doi.org/10.1002/cam4.72576",
+      "source": "Cancer Med",
+      "date": "2026-Dec",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Vía biliar (BTC)",
+      "headlineEs": "ADAM8/17 como nueva diana terapéutica en colangiocarcinoma intrahepático mediada por NY-2",
+      "headlineEn": "ADAM8/17 as a novel therapeutic target in intrahepatic cholangiocarcinoma mediated by NY-2",
+      "studyType": "Estudio preclínico y bioinformático",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "ADAM8 se expresa diferencialmente en colangiocarcinoma intrahepático (ICC) y se asocia con mal pronóstico.",
+          "en": "ADAM8 is specifically overexpressed in intrahepatic cholangiocarcinoma (ICC) and associated with poor prognosis."
+        },
+        {
+          "icon": "target",
+          "es": "El compuesto NY-2 actúa como inhibidor molecular de ADAM8/17 demostrado mediante CETSA y docking.",
+          "en": "The compound NY-2 acts as a molecular inhibitor of ADAM8/17 demonstrated by CETSA and docking."
+        },
+        {
+          "icon": "shield-check",
+          "es": "NY-2 inhibe la progresión tumoral en modelos de organoides derivados de pacientes (PDO).",
+          "en": "NY-2 inhibits tumor progression in patient-derived organoid (PDO) models."
+        },
+        {
+          "icon": "pill",
+          "es": "Los efectos antitumorales ocurren a través de las vías de señalización Notch1 y Integrinα5.",
+          "en": "Antitumor effects are exerted through Notch1 and Integrinα5 signaling pathways."
+        }
+      ],
+      "bottomLineEs": "ADAM8/17 emerge como una nueva diana terapéutica prometedora en colangiocarcinoma intrahepático, cuya inhibición con NY-2 bloquea vías oncogénicas clave.",
+      "bottomLineEn": "ADAM8/17 emerges as a promising novel therapeutic target in intrahepatic cholangiocarcinoma, whose inhibition with NY-2 blocks key oncogenic pathways.",
+      "relevance": "Preclínico",
+      "pmid": "43145173",
+      "url": "https://doi.org/10.1007/s00432-026-06616-4",
+      "source": "J Cancer Res Clin Oncol",
+      "date": "2026-Sep-15",
+      "topicId": "biliary"
+    },
+    {
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Revisión clínica sobre la ecografía de superresolución y microvasculatura tumoral",
+      "headlineEn": "Clinical evidence of super-resolution ultrasound for tumor microvascular characterization",
+      "studyType": "Revisión narrativa",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "target",
+          "es": "La ecografía de superresolución (SRUS/ULM) alcanza una resolución espacial de 10-20 µm mediante microburbujas.",
+          "en": "Super-resolution ultrasound (SRUS/ULM) achieves 10-20 µm spatial resolution using microbubbles."
+        },
+        {
+          "icon": "dna",
+          "es": "Permite el fenotipado microvascular en hepatocarcinoma (HCC) y la monitorización de terapia antiangiogénica.",
+          "en": "Enables microvascular phenotyping in hepatocellular carcinoma (HCC) and anti-angiogenic therapy monitoring."
+        },
+        {
+          "icon": "shield-check",
+          "es": "La diferenciación de lesiones mamarias y metástasis ganglionares son las aplicaciones clínicas más maduras.",
+          "en": "Breast lesion differentiation and lymph node metastasis assessment represent the most mature applications."
+        }
+      ],
+      "bottomLineEs": "La ecografía de superresolución ofrece una caracterización microvascular no invasiva prometedora, requiriendo validación multicéntrica y estandarización.",
+      "bottomLineEn": "Super-resolution ultrasound offers promising non-invasive microvascular characterization, requiring multicenter validation and standardization.",
+      "relevance": "Emergente",
+      "pmid": "43146109",
+      "url": "https://doi.org/10.21037/qims-2026-0764",
+      "source": "Quant Imaging Med Surg",
+      "date": "2026-Dec-1",
+      "topicId": "hcc"
+    },
+    {
+      "tumorType": "Vías moleculares · KRAS",
+      "headlineEs": "Reprogramación metabólica de glutamina para potenciar la macropinocitosis y terapia basada en nanodrogas en tumores KRAS",
+      "headlineEn": "Glutamine metabolism-inspired reprogramming of macropinocytosis for enhanced nanodrug-based cancer therapy in KRAS tumors",
+      "studyType": "Estudio preclínico in vitro e in vivo",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": "Aumento de captación celular (Nab-PTX@VCR)",
+      "primaryMetricLabelEn": "Cellular uptake increase (Nab-PTX@VCR)",
+      "arms": [
+        {
+          "name": "Nab-PTX@VCR (Nanodroga funcionalizada)",
+          "value": "Aumento de ~7.7 veces en captación celular",
+          "months": null,
+          "highlight": true
+        }
+      ],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "El eje de señalización centrado en KRAS orquesta la respuesta al estrés por glutamina y la macropinocitosis.",
+          "en": "The KRAS-centered signaling network orchestrates the Gln stress-macropinocytosis axis."
+        },
+        {
+          "icon": "pill",
+          "es": "Inhibidores de glutamina (V9302, CB839) y mTOR (rapamicina) inducen estrés metabólico artificial.",
+          "en": "Gln inhibitors (V9302, CB839) and rapamycin (mTOR inhibitor) induce artificial metabolic stress."
+        },
+        {
+          "icon": "target",
+          "es": "Demostrado en modelos de tumores pancreáticos mutantes para KRAS tanto trasplantados como transgénicos.",
+          "en": "Demonstrated in both transplanted and spontaneously transgenic KRAS-mutant pancreatic tumor models."
+        }
+      ],
+      "bottomLineEs": "La inducción de estrés por glutamina reprograma la macropinocitosis a través de vías dependientes de KRAS, mejorando significativamente la eficacia de nanodrogas antitumorales.",
+      "bottomLineEn": "Glutamine stress induction reprograms macropinocytosis via KRAS-dependent pathways, significantly enhancing the efficacy of antitumor nanodrugs.",
+      "relevance": "Preclínico",
+      "pmid": "43144760",
+      "url": "https://doi.org/10.1016/j.jconrel.2026.115612",
+      "source": "J Control Release",
+      "date": "2026-Dec-6",
+      "topicId": "kras"
     }
   ]
 }
