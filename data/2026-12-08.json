@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T17:50:44.881Z",
+  "count": 4,
+  "cards": [
+    {
+      "tumorType": "Páncreas · otros tumores",
+      "headlineEs": "Patrón de células en anillo de sello en jugo pancreático predice IPMN de alto grado",
+      "headlineEn": "Signet-Ring Cell Pattern in Pancreatic Juice Predicts High-Grade IPMN",
+      "studyType": "Estudio retrospectivo",
+      "trialName": null,
+      "n": "63",
+      "primaryMetricLabelEs": "Especificidad para displasia de alto grado / carcinoma invasivo",
+      "primaryMetricLabelEn": "Specificity for High-Grade Dysplasia / Invasive Carcinoma",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Análisis retrospectivo de 63 pacientes con neoplasia mucinosa papilar intraductal (IPMN).",
+          "en": "Retrospective analysis of 63 patients with intraductal papillary mucinous neoplasm (IPMN)."
+        },
+        {
+          "icon": "target",
+          "es": "La presencia de ≥30 células en anillo de sello (SRC) demostró 100% de especificidad y valor predictivo positivo para HGD/IC.",
+          "en": "Presence of ≥30 signet-ring-like cells showed 100% specificity and positive predictive value for HGD/IC."
+        },
+        {
+          "icon": "dna",
+          "es": "Los casos tipo intestinal mostraron ≥30 células SRC con moco claro a rosa.",
+          "en": "Intestinal-type cases showed ≥30 SRC-like cells with clear to pink mucus."
+        }
+      ],
+      "bottomLineEs": "El patrón de células en anillo de sello (≥30 células) en la citología de jugo pancreático es un marcador altamente específico para diagnosticar IPMN con displasia de alto grado o carcinoma invasivo, especialmente el subtipo intestinal.",
+      "bottomLineEn": "The signet-ring cell pattern (≥30 cells) in pancreatic juice cytology is a highly specific marker for diagnosing IPMN with high-grade dysplasia or invasive carcinoma, particularly the intestinal subtype.",
+      "relevance": "Emergente",
+      "pmid": "43147962",
+      "url": "https://doi.org/10.1159/000551473",
+      "source": "Acta Cytol",
+      "date": "2026-Dec-2",
+      "topicId": "panc_other"
+    },
+    {
+      "tumorType": "Vía biliar (BTC)",
+      "headlineEs": "Revisión multiómica espacial y unicelular de la regulación inmune en CHC y colangiocarcinoma intrahepático",
+      "headlineEn": "Single-cell and spatial multi-omics of immune regulation in HCC and intrahepatic cholangiocarcinoma",
+      "studyType": "Narrative Review",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Examina interacciones mieloide-estromales en CHC y colangiocarcinoma intrahepático (iCCA) mediante tecnologías espaciales y unicelulares.",
+          "en": "Examines myeloid-stromal interactions in HCC and iCCA using single-cell and spatial technologies."
+        },
+        {
+          "icon": "target",
+          "es": "En iCCA describe programas citotóxicos CD8 débiles e interfaces fibroinmunes peritumorales que vinculan la exclusión de CD8 con el pronóstico.",
+          "en": "In iCCA, describes weak CD8 cytotoxic programs and peritumoral fibro-immune interfaces linking CD8 exclusion to prognosis."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "Actualmente no existe un clasificador espacial común validado para la selección de tratamientos entre CHC e iCCA.",
+          "en": "Currently lacks a common validated spatial classifier for treatment selection across HCC and iCCA."
+        }
+      ],
+      "bottomLineEs": "Las relaciones celulares dependen del contexto espacial y microambiental, requiriendo validación clínica y metodológica adicional antes de su uso como biomarcadores.",
+      "bottomLineEn": "Cellular relationships are context-dependent, requiring further clinical and methodological validation before use as biomarkers.",
+      "relevance": "Emergente",
+      "pmid": "43151453",
+      "url": "https://doi.org/10.3389/fimmu.2026.2029517",
+      "source": "Front Immunol",
+      "date": "2026",
+      "topicId": "biliary"
+    },
+    {
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "La esculetina induce apoptosis en células de carcinoma hepatocelular mediante acción pro-oxidante y estrés oxidativo",
+      "headlineEn": "Esculetin induces apoptosis in hepatocellular carcinoma cells via pro-oxidant action and oxidative stress",
+      "studyType": "Estudio preclínico in vitro",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Evaluado en células humanas de HCC Huh7 (100-500 µM).",
+          "en": "Evaluated in human HCC Huh7 cells (100-500 µM)."
+        },
+        {
+          "icon": "target",
+          "es": "Actúa como potente pro-oxidant generando acumulación de ROS y daño en el DNA.",
+          "en": "Acts as a potent pro-oxidant generating ROS accumulation and DNA damage."
+        },
+        {
+          "icon": "pill",
+          "es": "Modula las vías Akt, FOXO3, p38 y p53, activando la apoptosis intrínseca mitocondrial.",
+          "en": "Modulates Akt, FOXO3, p38, and p53 pathways, activating mitochondrial-intrinsic apoptosis."
+        }
+      ],
+      "bottomLineEs": "La esculetina demuestra actividad anti-HCC in vitro mediada por estrés oxidativo y apoptosis intrínseca, justificando su evaluación en modelos más avanzados.",
+      "bottomLineEn": "Esculetin demonstrates in vitro anti-HCC activity mediated by oxidative stress and intrinsic apoptosis, warranting evaluation in advanced models.",
+      "relevance": "Preclínico",
+      "pmid": "43152594",
+      "url": "https://doi.org/10.1080/15287394.2026.2772340",
+      "source": "J Toxicol Environ Health A",
+      "date": "2026-Dec-8",
+      "topicId": "hcc"
+    },
+    {
+      "tumorType": "Vías moleculares · KRAS",
+      "headlineEs": "Inhibición directa de KRAS en adenocarcinoma ductal de páncreas: de diana inalcanzable a validada clínicamente.",
+      "headlineEn": "Direct KRAS targeting in pancreatic ductal adenocarcinoma: from undruggable oncogene to clinically validated target.",
+      "studyType": "Revisión",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Mutaciones activadoras de KRAS presentes en más del 90% de los adenocarcinomas ductales de páncreas (PDAC).",
+          "en": "Activating KRAS mutations present in >90% of pancreatic ductal adenocarcinomas (PDAC)."
+        },
+        {
+          "icon": "target",
+          "es": "Evolución terapéutica desde inhibidores específicos de alelo hasta inhibidores de estado GTP RAS(ON) y degradadores.",
+          "en": "Therapeutic evolution from allele-specific inhibitors to GTP-state RAS(ON) inhibitors and degraders."
+        },
+        {
+          "icon": "shield-check",
+          "es": "KRAS deja de ser una diana inalcanzable ('undruggable') gracias a los avances en biología estructural.",
+          "en": "KRAS is no longer 'undruggable' thanks to structural biology advances."
+        }
+      ],
+      "bottomLineEs": "El manejo clínico debe evolucionar hacia la gestión dinámica de la red RAS, integrando la topología de señales y la resistencia adaptativa.",
+      "bottomLineEn": "Clinical management must evolve toward dynamic RAS network management, integrating signaling topology and adaptive resistance.",
+      "relevance": "Emergente",
+      "pmid": "43149502",
+      "url": "https://doi.org/10.1080/17474124.2026.2775579",
+      "source": "Expert Rev Gastroenterol Hepatol",
+      "date": "2026-Dec-7",
+      "topicId": "kras"
+    }
+  ]
+}
