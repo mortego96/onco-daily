@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T20:11:15.571Z",
+  "count": 4,
+  "cards": [
+    {
+      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
+      "headlineEs": "La ablación por radiofrecuencia endobiliar previa a stent metálico no mejora la permeabilidad en obstrucción biliar por PDAC",
+      "headlineEn": "Endobiliary radiofrequency ablation before metal stent does not improve patency in malignant biliary obstruction from PDAC",
+      "studyType": "Estudio comparativo (prospectivo vs cohorte histórica)",
+      "trialName": "NCT05826639",
+      "n": "176",
+      "primaryMetricLabelEs": "Obstrucción biliar recurrente a 6 meses",
+      "primaryMetricLabelEn": "6-month recurrent biliary obstruction",
+      "arms": [
+        {
+          "name": "TC-RFA + UCSEMS",
+          "value": "56.5% RBO",
+          "months": null,
+          "highlight": false
+        },
+        {
+          "name": "UCSEMS alone",
+          "value": "24.0% RBO",
+          "months": null,
+          "highlight": true
+        }
+      ],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "176 pacientes con obstrucción biliar maligna por adenocarcinoma pancreático (PDAC).",
+          "en": "176 patients with malignant biliary obstruction from pancreatic ductal adenocarcinoma."
+        },
+        {
+          "icon": "target",
+          "es": "Evaluación de radiofrecuencia endobiliar controlada por temperatura (TC-RFA) antes de UCSEMS.",
+          "en": "Evaluation of temperature-controlled endobiliary RFA (TC-RFA) prior to UCSEMS."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "Mayor incidencia de obstrucción recurrente a los 6 meses en el grupo con TC-RFA (56.5% vs 24.0%).",
+          "en": "Higher incidence of recurrent obstruction at 6 months in the TC-RFA group (56.5% vs 24.0%)."
+        }
+      ],
+      "bottomLineEs": "La adición de ablación por radiofrecuencia antes de colocar stents metálicos no cubiertos no está respaldada de forma rutinaria al asociarse con menor tiempo libre de obstrucción biliar.",
+      "bottomLineEn": "The addition of radiofrequency ablation prior to uncovered metal stents is not routinely supported as it is associated with shorter biliary obstruction-free time.",
+      "relevance": "Práctica clínica",
+      "pmid": "43156975",
+      "url": "https://doi.org/10.1055/a-2989-1743",
+      "source": "Endosc Int Open",
+      "date": "2026",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Páncreas · otros tumores",
+      "headlineEs": "Pronóstico favorable y bajo riesgo metastásico en carcinoma pT1a derivado de IPMN",
+      "headlineEn": "Favorable prognosis and low metastatic risk in pT1a IPMN-derived carcinoma",
+      "studyType": "Estudio retrospectivo",
+      "trialName": null,
+      "n": "132",
+      "primaryMetricLabelEs": "Tasa de recurrencia global",
+      "primaryMetricLabelEn": "Overall recurrence rate",
+      "arms": [
+        {
+          "name": "HGD-IPMN",
+          "value": "7%",
+          "months": null,
+          "highlight": false
+        },
+        {
+          "name": "pT1a IPMN-C",
+          "value": "13%",
+          "months": null,
+          "highlight": true
+        },
+        {
+          "name": "pT1b/c IPMN-C",
+          "value": "40%",
+          "months": null,
+          "highlight": false
+        }
+      ],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "132 pacientes resecados por IPMN o IPMN-C analizados retrospectivamente.",
+          "en": "132 patients resected for IPMN or IPMN-C retrospectively analyzed."
+        },
+        {
+          "icon": "shield-check",
+          "es": "El carcinoma pT1a mostró supervivencia similar a displasia de alto grado (HGD-IPMN).",
+          "en": "pT1a carcinoma showed survival similar to high-grade dysplasia (HGD-IPMN)."
+        },
+        {
+          "icon": "target",
+          "es": "Muy bajo riesgo metastásico en pT1a IPMN-C (predominio de recurrencia local).",
+          "en": "Very low metastatic risk in pT1a IPMN-C (predominance of local recurrence)."
+        }
+      ],
+      "bottomLineEs": "El carcinoma pT1a IPMN presenta resultados clínicos comparables a la displasia de alto grado, apoyando una actitud conservadora sin terapia adyuvante rutinaria.",
+      "bottomLineEn": "pT1a IPMN carcinoma shows clinical outcomes comparable to high-grade dysplasia, supporting cautious surveillance without routine adjuvant therapy.",
+      "relevance": "Práctica clínica",
+      "pmid": "43153492",
+      "url": "https://doi.org/10.1093/bjsopen/zrag070",
+      "source": "BJS Open",
+      "date": "2026-Nov-3",
+      "topicId": "panc_other"
+    },
+    {
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Nanoliposomas sonodinámicos y metabólicos potencian la inmunoterapia en carcinoma hepatocelular",
+      "headlineEn": "Sonodynamic-metabolic nanoliposomes enhance immunotherapy in hepatocellular carcinoma",
+      "studyType": "Estudio preclínico",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Plataforma liposomal (H-LS/B) que integra terapia sonodinámica (SDT) e inhibición metabólica de MCT1 (BAY-8002).",
+          "en": "Liposomal platform (H-LS/B) integrating sonodynamic therapy (SDT) and MCT1 metabolic inhibition (BAY-8002)."
+        },
+        {
+          "icon": "target",
+          "es": "Neutraliza el microambiente ácido tumoral, reduciendo Tregs dependientes de lactato y macrófagos M2.",
+          "en": "Neutralizes the acidic tumor microenvironment, reducing lactate-dependent Tregs and M2 macrophages."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Induce muerte celular inmunogénica (ICD) y promueve la infiltración y activación de linfocitos T citotóxicos (CTL).",
+          "en": "Induces immunogenic cell death (ICD) and promotes infiltration and activation of cytotoxic T lymphocytes (CTL)."
+        }
+      ],
+      "bottomLineEs": "La nanoterapia dual H-LS/B supera la inmunosupresión mediada por metabolismo en HCC y mejora la eficacia del bloqueo de puntos de control inmunitario.",
+      "bottomLineEn": "Dual H-LS/B nanotherapy overcomes metabolism-mediated immunosuppression in HCC and enhances immune checkpoint blockade efficacy.",
+      "relevance": "Preclínico",
+      "pmid": "43158253",
+      "url": "https://doi.org/10.1002/adhm.72078",
+      "source": "Adv Healthc Mater",
+      "date": "2026-Dec-9",
+      "topicId": "hcc"
+    },
+    {
+      "tumorType": "Vías moleculares · KRAS",
+      "headlineEs": "Vulnerabilidades terapéuticas en modelos murinos de cáncer de páncreas con deficiencia de recombinación homóloga",
+      "headlineEn": "Therapeutic vulnerabilities in murine models of homologous recombination deficient pancreatic cancer",
+      "studyType": "Estudio preclínico en modelos murinos",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": "Supervivencia global / respuesta terapéutica",
+      "primaryMetricLabelEn": "Overall survival / therapeutic response",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Modelos murinos de cáncer de páncreas con deleción de Atm o Brca1 que generan deficiencia de recombinación homóloga.",
+          "en": "Genetically engineered mouse models of pancreatic cancer with Atm or Brca1 deletion resulting in homologous recombination deficiency."
+        },
+        {
+          "icon": "pill",
+          "es": "Los inhibidores de PARP prolongan la supervivencia en ratones con deficiencia de BRCA1, pero no de ATM.",
+          "en": "PARP inhibition extends survival in BRCA1-deficient mice, but not in ATM-deficient mice."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Los tumores deficientes en ATM muestran mayor sensibilidad a la inhibición de ATR y mejoran la respuesta a la inmunoterapia.",
+          "en": "ATM-deficient tumors show greater sensitivity to ATR inhibition and enhanced response to immunotherapy."
+        }
+      ],
+      "bottomLineEs": "La deficiencia de recombinación homóloga en el cáncer de páncreas es heterogénea; las alteraciones en BRCA1 o ATM confieren sensibilidades distintas a inhibidores de PARP, ATR y la inmunoterapia.",
+      "bottomLineEn": "Homologous recombination deficiency in pancreatic cancer is heterogeneous; alterations in BRCA1 or ATM confer distinct sensitivities to PARP, ATR inhibitors, and immunotherapy.",
+      "relevance": "Preclínico",
+      "pmid": "43155274",
+      "url": "https://doi.org/10.1038/s44319-026-01042-6",
+      "source": "EMBO Rep",
+      "date": "2026-Dec-8",
+      "topicId": "kras"
+    }
+  ]
+}
