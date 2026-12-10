@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T22:08:38.273Z",
+  "count": 6,
+  "cards": [
+    {
+      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
+      "headlineEs": "Optimización de estrategias de descontaminación y control de sesgos en el microbioma intratumoral en modelos murinos de PDAC",
+      "headlineEn": "Optimization of decontamination and bias control strategies for the intratumoral microbiome in murine PDAC models",
+      "studyType": "Estudio preclínico / Metodológico",
+      "trialName": null,
+      "n": "337 controles negativos",
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Evaluación de 337 controles negativos durante 4 años mediante secuenciación del gen 16S rRNA con Oxford Nanopore.",
+          "en": "Evaluation of 337 negative controls over 4 years using 16S rRNA gene sequencing with Oxford Nanopore."
+        },
+        {
+          "icon": "users",
+          "es": "El personal de laboratorio y los efectos de lote introducen un ruido microbiano significativo que imita la señal tumoral.",
+          "en": "Laboratory personnel and batch effects introduce significant microbial noise mimicking tumor signal."
+        },
+        {
+          "icon": "shield-check",
+          "es": "El pipeline de Nejman et al. superó a otros métodos en la reducción de contaminantes en muestras congeladas.",
+          "en": "The Nejman et al. pipeline outperformed alternative methods in reducing contaminants in fresh-frozen samples."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "Los métodos de descontaminación no lograron preservar la señal biológica confiable en muestras FFPE.",
+          "en": "Decontamination methods failed to preserve reliable biological signal in FFPE samples."
+        }
+      ],
+      "bottomLineEs": "El pipeline de Nejman et al. reduce eficazmente la contaminación ambiental y de laboratorio en el análisis del microbioma de PDAC en fresco, guiando futuros estudios de bajo biomasa.",
+      "en": "The Nejman et al. pipeline effectively reduces environmental and laboratory contamination in fresh PDAC microbiome analysis, guiding future low-biomass studies.",
+      "bottomLineEn": "The Nejman et al. pipeline effectively reduces environmental and laboratory contamination in fresh PDAC microbiome analysis, guiding future low-biomass studies.",
+      "relevance": "Preclínico",
+      "pmid": "43164647",
+      "url": "https://doi.org/10.1128/msystems.01098-26",
+      "source": "mSystems",
+      "date": "2026-Dec-10",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Páncreas · otros tumores",
+      "headlineEs": "Predicción preoperatoria de la expresión de Ki-67 en tumores pseudopapilares sólidos pancreáticos mediante TC y RM",
+      "headlineEn": "Preoperative prediction of Ki-67 expression in solid pseudopapillary tumors of the pancreas using CT and MR",
+      "studyType": "Estudio retrospectivo",
+      "trialName": null,
+      "n": "180",
+      "primaryMetricLabelEs": "Área bajo la curva (AUC)",
+      "primaryMetricLabelEn": "Area Under the Curve (AUC)",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "180 pacientes en la cohorte de desarrollo y 127 en la cohorte de validación externa.",
+          "en": "180 patients in the development cohort and 127 in the external validation cohort."
+        },
+        {
+          "icon": "target",
+          "es": "Modelo basado en tamaño tumoral, márgenes y cápsula para predecir Ki-67 ≥4%.",
+          "en": "Model based on tumor size, margins, and capsule to predict Ki-67 ≥4%."
+        },
+        {
+          "icon": "shield-check",
+          "es": "El modelo demostró un AUC de 0.854 (sensibilidad 90%, especificidad 70.63%) en validación interna.",
+          "en": "The model showed an AUC of 0.854 (sensitivity 90%, specificity 70.63%) in internal validation."
+        }
+      ],
+      "bottomLineEs": "Las características radiológicas de TC y RM permiten una predicción preoperatoria eficaz del índice Ki-67 en tumores pseudopapilares sólidos de páncreas, ayudando en la estratificación de riesgo.",
+      "bottomLineEn": "CT and MR morphological features enable effective preoperative prediction of the Ki-67 index in solid pseudopapillary tumors of the pancreas, assisting in risk stratification.",
+      "relevance": "Emergente",
+      "pmid": "43146065",
+      "url": "https://doi.org/10.21037/qims-2026-1536",
+      "source": "Quant Imaging Med Surg",
+      "date": "2026-Dec-1",
+      "topicId": "panc_other"
+    },
+    {
+      "tumorType": "Vía biliar (BTC)",
+      "headlineEs": "El ETV4 K97 2-hidroisobutirilación regula la ferroptosis y la polarización macrofágica vía HSPA5/MIF en el colangiocarcinoma intrahepático",
+      "headlineEn": "ETV4 K97 2-hydroxyisobutyrylation regulates ferroptosis and macrophage polarization via HSPA5/MIF in intrahepatic cholangiocarcinoma",
+      "studyType": "Estudio preclínico y correlativo",
+      "trialName": null,
+      "n": "50",
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "ETV4 K97-Khib upregulated en tejidos de colangiocarcinoma intrahepático (ICC) y asociado a metástasis linfática.",
+          "en": "ETV4 K97-Khib upregulated in ICC tissues and associated with lymph node metastasis."
+        },
+        {
+          "icon": "shield-check",
+          "es": "La vía ETV4-HSPA5 atenúa el estrés asociado a ferroptosis inducido por erastin en células tumorales.",
+          "en": "The ETV4-HSPA5 pathway attenuates erastin-induced ferroptosis-associated stress in tumor cells."
+        },
+        {
+          "icon": "users",
+          "es": "El incremento de MIF mediado por HSPA5 promueve un cambio fenotípico M2 en macrófagos THP-1.",
+          "en": "HSPA5-mediated MIF increase promotes an M2-like phenotypic shift in THP-1 macrophages."
+        }
+      ],
+      "bottomLineEs": "La modificación post-traduccional ETV4 K97-Khib impulsa la proliferación del colangiocarcinoma intrahepático y la resistencia a la ferroptosis a través de HSPA5, modulando además el microambiente inmune mediante la secreción de MIF.",
+      "bottomLineEn": "ETV4 K97-Khib post-translational modification drives intrahepatic cholangiocarcinoma proliferation and ferroptosis resistance via HSPA5, while modulating the immune microenvironment through MIF secretion.",
+      "relevance": "Preclínico",
+      "pmid": "43163756",
+      "url": "https://doi.org/10.3389/fimmu.2026.1995816",
+      "source": "Front Immunol",
+      "date": "2026",
+      "topicId": "biliary"
+    },
+    {
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Marco mecanicista para combinar ablación e inmunoterapia en el carcinoma hepatocelular",
+      "headlineEn": "Mechanistic framework for combining ablation and immunotherapy in hepatocellular carcinoma",
+      "studyType": "Revisión / Marco conceptual",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Inducción de muerte celular inmunogénica (ICD) dependiente de la modalidad de ablación (térmica, crioablación, electroporación irreversible).",
+          "en": "Induction of immunogenic cell death (ICD) dependent on the ablation modality (thermal, cryoablation, irreversible electroporation)."
+        },
+        {
+          "icon": "target",
+          "es": "Remodelación dinámica del microambiente inmune tumoral (TIME) y sinergia potencial con inhibidores de puntos de control inmunitario (ICIs).",
+          "en": "Dynamic remodeling of the tumor immune microenvironment (TIME) and potential synergy with immune checkpoint inhibitors (ICIs)."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Propuesta de un marco de inmuno-ablación de precisión integrando selección de modalidad, timing y biomarcadores dinámicos.",
+          "en": "Proposal of a precision immuno-ablation framework integrating modality selection, timing, and dynamic biomarkers."
+        }
+      ],
+      "bottomLineEs": "La combinación racional de ablación y terapia inmunológica requiere validación prospectiva antes de su estandarización clínica.",
+      "bottomLineEn": "The rational combination of ablation and immunotherapy requires prospective clinical validation before standardization.",
+      "relevance": "Emergente",
+      "pmid": "43164846",
+      "url": "https://doi.org/10.1080/1750743X.2026.2774615",
+      "source": "Immunotherapy",
+      "date": "2026-Dec-10",
+      "topicId": "hcc"
+    },
+    {
+      "tumorType": "Tumores neuroendocrinos (NET)",
+      "headlineEs": "Organoides tumorales para superar la resistencia a agonistas dopaminérgicos en prolactinomas",
+      "headlineEn": "Tumor organoids to overcome dopamine agonist resistance in prolactinomas",
+      "studyType": "Revisión / Investigación Traslacional",
+      "trialName": null,
+      "n": "28",
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "target",
+          "es": "Aborda la resistencia a agonistas dopaminérgicos en prolactinomas y sus mecanismos moleculares.",
+          "en": "Addresses dopamine agonist resistance in prolactinomas and their molecular mechanisms."
+        },
+        {
+          "icon": "dna",
+          "es": "Los modelos de organoides superan las limitaciones de los cultivos 2D y modelos animales tradicionales.",
+          "en": "Organoid models overcome the limitations of traditional 2D cultures and animal models."
+        },
+        {
+          "icon": "pill",
+          "es": "Se destacan biobancos piloto y modelos derivados de pacientes para pruebas farmacológicas.",
+          "en": "Highlights pilot biobanks and patient-derived models for drug testing."
+        }
+      ],
+      "bottomLineEs": "Los organoides de tumores pituitarios ofrecen una plataforma prometedora para estudiar la resistencia a tratamientos y personalizar terapias en prolactinomas.",
+      "bottomLineEn": "Pituitary tumor organoids offer a promising platform to study treatment resistance and personalize therapies in prolactinomas.",
+      "relevance": "Emergente",
+      "pmid": "43160502",
+      "url": "https://doi.org/10.1016/j.yfrne.2026.101314",
+      "source": "Front Neuroendocrinol",
+      "date": "2026-Dec-9",
+      "topicId": "net"
+    },
+    {
+      "tumorType": "Vías moleculares · KRAS",
+      "headlineEs": "Vulnerabilidad metabólica por fructólisis en Cáncer de Páncreas con KRAS G12D y perspectivas con citrato sódico",
+      "headlineEn": "Fructose metabolism vulnerability in KRAS G12D PDAC and therapeutic perspectives with sodium citrate",
+      "studyType": "Artículo de revisión / Preclínico",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Mutaciones de KRAS presentes en el 90% de los casos de adenocarcinoma ductal pancreático (PDAC), siendo KRAS G12D la variante más prevalente (~35-40%).",
+          "en": "KRAS mutations occur in ~90% of pancreatic ductal adenocarcinoma (PDAC), with KRAS G12D as the most prevalent variant (~35-40%)."
+        },
+        {
+          "icon": "target",
+          "es": "Las células con KRAS G12D explotan la fructólisis dependiente de KHK-C para evadir puntos de control glucolíticos.",
+          "en": "KRAS G12D cells exploit KHK-C-dependent fructolysis to bypass glycolytic checkpoints."
+        },
+        {
+          "icon": "pill",
+          "es": "El citrato sódico (SCT) a dosis altas actúa como estrategia metabólica complementaria para inhibir la adaptación y frenar diversos modelos de KRAS.",
+          "en": "High-dose sodium citrate (SCT) serves as a complementary metabolic strategy to inhibit adaptation and constrain diverse KRAS models."
+        }
+      ],
+      "bottomLineEs": "La fructólisis representa una vulnerabilidad en PDAC con KRAS G12D; su combinación con citrato sódico busca superar la plasticidad metabólica y potenciar la quimioterapia.",
+      "bottomLineEn": "Fructolysis represents a vulnerability in KRAS G12D PDAC; combining it with sodium citrate aims to overcome metabolic plasticity and enhance chemotherapy.",
+      "relevance": "Preclínico",
+      "pmid": "43161866",
+      "url": "https://doi.org/10.1186/s13046-026-03829-w",
+      "source": "J Exp Clin Cancer Res",
+      "date": "2026-Sep-19",
+      "topicId": "kras"
+    }
+  ]
+}
