@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T23:00:12.623Z",
+  "count": 4,
+  "cards": [
+    {
+      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
+      "headlineEs": "Heterogeneidad de fibroblastos asociados al cáncer (CAFs) en PDAC: programas funcionales y doble papel",
+      "headlineEn": "Cancer-associated fibroblast (CAF) heterogeneity in PDAC: functional axes and double-edged roles",
+      "studyType": "Revisión / Análisis multi-ómica",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Heterogeneidad de CAFs caracterizada por estados miofibroblásticos, inflamatorios y presentadores de antígenos.",
+          "en": "CAF heterogeneity characterized by myofibroblastic, inflammatory, and antigen-presenting states."
+        },
+        {
+          "icon": "target",
+          "es": "Cuatro ejes funcionales: remodelación mecánica, instrucción inmune, regulación metabólica y adaptación terapéutica.",
+          "en": "Four functional axes: mechanical remodeling, immune instruction, metabolic regulation, and therapeutic adaptation."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "El doble papel de los CAFs explica por qué la depleción estromal indiscriminada ha fracasado en clínica.",
+          "en": "The double-edged role of CAFs explains why indiscriminate stromal depletion has failed clinically."
+        }
+      ],
+      "bottomLineEs": "Comprender la plasticidad y los programas funcionales de los CAFs es clave para desarrollar terapias de modulación estromal precisas en PDAC.",
+      "bottomLineEn": "Understanding CAF plasticity and functional programs is key to developing precise stromal modulation therapies in PDAC.",
+      "relevance": "Emergente",
+      "pmid": "43169268",
+      "url": "https://doi.org/10.1016/j.gendis.2026.102275",
+      "source": "Genes Dis",
+      "date": "2027-Apr",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Vía biliar (BTC)",
+      "headlineEs": "Células CART133 secretoras de anti-PD-L1 potencian la citotoxicidad en colangiocarcinoma",
+      "headlineEn": "Anti-PD-L1-secreting CART133 cells potentiate cytotoxicity in cholangiocarcinoma",
+      "studyType": "Estudio preclínico",
+      "trialName": null,
+      "n": "36",
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Elevada expresión co-ocurrente de CD133 y PD-L1 en pacientes con colangiocarcinoma (n=36).",
+          "en": "High co-occurring expression of CD133 and PD-L1 in cholangiocarcinoma patients (n=36)."
+        },
+        {
+          "icon": "target",
+          "es": "Abordaje dual: células CAR-T dirigidas a CD133 que secretan scFv anti-PD-L1 para bloquear el microambiente inmunosupresor.",
+          "en": "Dual approach: CD133-targeted CAR-T cells secreting anti-PD-L1 scFv to block the immunosuppressive microenvironment."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Las CART133sL demostraron mayor secreción de IFN-γ, expansión de linfocitos T y lisis de esferoides tumorales frente a CART133 convencional.",
+          "en": "CART133sL demonstrated enhanced IFN-γ secretion, T cell expansion, and tumor spheroid lysis compared to conventional CART133."
+        }
+      ],
+      "bottomLineEs": "Las células CAR-T dirigidas a CD133 y armadas con anticuerpos anti-PD-L1 secretor superan la inmunosupresión del microambiente tumoral en colangiocarcinoma.",
+      "bottomLineEn": "CD133-targeted CAR-T cells armed with secreting anti-PD-L1 antibodies overcome tumor microenvironment immunosuppression in cholangiocarcinoma.",
+      "relevance": "Preclínico",
+      "pmid": "43168127",
+      "url": "https://doi.org/10.1155/jimr/2880964",
+      "source": "J Immunol Res",
+      "date": "2026",
+      "topicId": "biliary"
+    },
+    {
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Fibroblastos EP3+FAP+ promueven la inmunosupresión y la recaída temprana en HCC",
+      "headlineEn": "EP3+FAP+ Fibroblasts Drive Immunosuppression and Early Relapse in HCC",
+      "studyType": "Estudio preclínico y transcriptómico",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Identificación de una subpoblación de fibroblastos asociados a cáncer (CAF) FAP+EP3+ enriquecida en la recaída.",
+          "en": "Identification of a recurrence-enriched FAP+EP3+ cancer-associated fibroblast (CAF) subset."
+        },
+        {
+          "icon": "target",
+          "es": "La vía PGE2-EP3-cAMP-PKA regula el catabolismo de poliaminas y la pluripotencia tumoral (stemness) mediada por STAT3.",
+          "en": "PGE2-EP3-cAMP-PKA signaling drives polyamine catabolism and STAT3-dependent tumor stemness."
+        },
+        {
+          "icon": "shield-check",
+          "es": "El bloqueo de EP3 o BRD9 redujo la carga tumoral y potenció la eficacia de anti-PD-1 en modelos preclínicos.",
+          "en": "EP3 or BRD9 blockade reduced tumor burden and enhanced anti-PD-1 efficacy in preclinical models."
+        }
+      ],
+      "bottomLineEs": "Los fibroblastos EP3+FAP+ inducen un microambiente inmunosupresor propicio para la recaída temprana en HCC, sugiriendo que bloquear EP3 combinado con inmunoterapia es una estrategia prometedora.",
+      "bottomLineEn": "EP3+FAP+ fibroblasts drive an immunosuppressive microenvironment favoring early HCC relapse, supporting EP3 blockade combined with checkpoint inhibition.",
+      "relevance": "Preclínico",
+      "pmid": "43171527",
+      "url": "https://doi.org/10.1158/0008-5472.CAN-26-0414",
+      "source": "Cancer Res",
+      "date": "2026-Dec-11",
+      "topicId": "hcc"
+    },
+    {
+      "tumorType": "Vías moleculares · KRAS",
+      "headlineEs": "Dieta alta en grasas activa oncogenes como KRAS y promueve la carcinogénesis",
+      "headlineEn": "High-fat diet activates oncogenes like KRAS and promotes carcinogenesis",
+      "studyType": "Revisión sistemática",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Potencia la actividad oncogénica de KRAS, BRAF y c-MYC, alterando supresores como PTEN.",
+          "en": "Enhances oncogenic activity of KRAS, BRAF, and c-MYC, impairing suppressors like PTEN."
+        },
+        {
+          "icon": "target",
+          "es": "Los ácidos grasos saturados y omega-6 promueven inflamación, mientras que los omega-3 muestran efectos antitumorales.",
+          "en": "Saturated and omega-6 fatty acids promote inflammation, whereas omega-3 may exert antitumor effects."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Modula vías de señalización incluyendo TLR4, FXR, AhR y Wnt/β-catenina.",
+          "en": "Modulates signaling pathways including TLR4, FXR, AhR, and Wnt/β-catenin."
+        }
+      ],
+      "bottomLineEs": "Las dietas altas en grasa impulsan el desarrollo tumoral mediante reprogramación metabólica, inflamación y modulación de oncogenes como KRAS, sugiriendo intervenciones dietéticas como estrategia terapéutica.",
+      "bottomLineEn": "High-fat diets drive tumor development through metabolic reprogramming, inflammation, and oncogene modulation like KRAS, suggesting dietary interventions as therapeutic strategies.",
+      "relevance": "Emergente",
+      "pmid": "43170022",
+      "url": "https://doi.org/10.1016/j.bbrep.2026.102847",
+      "source": "Biochem Biophys Rep",
+      "date": "2026-Dec",
+      "topicId": "kras"
+    }
+  ]
+}
