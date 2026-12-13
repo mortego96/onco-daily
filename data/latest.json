@@ -1,189 +1,115 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T21:45:28.747Z",
-  "count": 5,
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T21:02:29.321Z",
+  "count": 3,
   "cards": [
     {
       "tumorType": "Páncreas · adenocarcinoma (PDAC)",
-      "headlineEs": "Biomarcadores circRNAs circulantes (circAPLP2, circFAT1 y circNFIX) en adenocarcinoma ductal de páncreas",
-      "headlineEn": "Circulating circRNAs (circAPLP2, circFAT1, and circNFIX) in pancreatic ductal adenocarcinoma",
-      "studyType": "Estudio de biomarcadores diagnósticos y pronósticos",
+      "headlineEs": "El factor CTCF se sobreexpresa en el PDAC y se asocia con peor pronóstico y alteración proliferativa",
+      "headlineEn": "CTCF is upregulated in PDAC and associated with poorer prognosis and proliferative changes",
+      "studyType": "Análisis bioinformático integrativo / Preclinical validation",
       "trialName": null,
-      "n": "130",
-      "primaryMetricLabelEs": "Área bajo la curva (AUC) para diagnóstico",
-      "primaryMetricLabelEn": "Area Under the Curve (AUC) for diagnosis",
+      "n": null,
+      "primaryMetricLabelEs": "Reducción de proliferación por CTCF knockdown",
+      "primaryMetricLabelEn": "Proliferation reduction by CTCF knockdown",
       "arms": [
         {
-          "name": "circNFIX vs Controles",
-          "value": "AUC 0.986",
+          "name": "PANC-1 CTCF knockdown (96h)",
+          "value": "43.2% reducción",
           "months": null,
           "highlight": true
         },
         {
-          "name": "circAPLP2 vs Controles",
-          "value": "AUC 0.964",
-          "months": null,
-          "highlight": false
-        },
-        {
-          "name": "circFAT1 vs Controles",
-          "value": "AUC 0.924",
+          "name": "Huh7 CTCF knockdown (96h)",
+          "value": "48.2% reducción",
           "months": null,
           "highlight": false
         }
       ],
-      "hr": "1.051 (IC95% 1.021-1.083)",
+      "hr": "1.535 (IC95% no disponible)",
       "pfs": null,
       "facts": [
         {
-          "icon": "users",
-          "es": "Evaluación en plasma de 65 pacientes con PDAC y 65 controles sanos mediante RT-qPCR.",
-          "en": "Plasma evaluation of 65 PDAC patients and 65 healthy controls using RT-qPCR."
-        },
-        {
           "icon": "dna",
-          "es": "circAPLP2 y circNFIX se encontraron elevados en PDAC, mientras que circFAT1 disminuyó.",
-          "en": "circAPLP2 and circNFIX were upregulated in PDAC, whereas circFAT1 was downregulated."
+          "es": "El CTCF muestra una sobrerregulación generalizada en siete cánceres del sistema digestivo.",
+          "en": "CTCF shows widespread upregulation across seven digestive system cancers."
         },
         {
           "icon": "target",
-          "es": "Los tres circRNAs mostraron capacidad para discriminar enfermedad metastásica de no metastásica (AUCs > 0.81).",
-          "en": "All three circRNAs discriminated metastatic from non-metastatic disease (AUCs > 0.81)."
+          "es": "La sobreexpresión de CTCF se asocia de forma independiente con una peor supervivencia global en PDAC (HR 1.535).",
+          "en": "Higher CTCF expression is independently associated with poorer overall survival in PDAC (HR 1.535)."
         },
         {
           "icon": "shield-check",
-          "es": "circAPLP2 se asoció significativamente con la mortalidad tras ajustar por estadio TNM y grado tumoral.",
-          "en": "circAPLP2 was significantly associated with mortality after adjustment for TNM stage and tumor grade."
+          "es": "El silenciamiento de CTCF disminuyó notablemente la proliferación celular a las 96 horas en líneas celulares de PANC-1.",
+          "en": "CTCF knockdown markedly decreased 96-hour cell proliferation in PANC-1 cell lines."
         }
       ],
-      "bottomLineEs": "Los circRNAs circulantes (circAPLP2, circFAT1 y circNFIX) muestran un gran potencial como biomarcadores diagnósticos y de metástasis en PDAC, aunque su utilidad clínica requiere validación independiente.",
-      "bottomLineEn": "Circulating circRNAs show strong potential as diagnostic and metastatic biomarkers in PDAC, though clinical utility requires independent validation.",
-      "relevance": "Emergente",
-      "pmid": "43176239",
-      "url": "https://doi.org/10.3390/ijms272310801",
-      "source": "Int J Mol Sci",
-      "date": "2026-Nov-27",
+      "bottomLineEs": "El factor CTCF es un biomarcador pronóstico adverso y regulador de la proliferación en el adenocarcinoma pancreático, sugiriendo un papel molecular relevante que requiere validación clínica.",
+      "bottomLineEn": "CTCF is an adverse prognostic biomarker and proliferation regulator in pancreatic adenocarcinoma, suggesting a relevant molecular role requiring clinical validation.",
+      "relevance": "Preclínico",
+      "pmid": "43180638",
+      "url": "https://doi.org/10.1007/s13205-026-05172-5",
+      "source": "3 Biotech",
+      "date": "2027-Jan",
       "topicId": "pdac"
     },
     {
-      "tumorType": "Vía biliar (BTC)",
-      "headlineEs": "Agonistas del receptor GLP-1 y regeneración del epitelio biliar: revisión experimental",
-      "headlineEn": "GLP-1 Receptor Agonists and Biliary Epithelial Regeneration: An Experimental Review",
-      "studyType": "Revisión / Estudio experimental",
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Evaluación económica a lo largo de la vida del gránulo de Huaier adyuvante en HCC tras resección",
+      "headlineEn": "Lifetime-Horizon Economic Evaluation of Adjuvant Huaier Granule in HCC After Resection",
+      "studyType": "Evaluación económica / Markov model",
       "trialName": null,
       "n": null,
-      "primaryMetricLabelEs": null,
-      "primaryMetricLabelEn": null,
-      "arms": [],
-      "hr": null,
-      "pfs": null,
-      "facts": [
+      "primaryMetricLabelEs": "QALYs (Años de vida ajustados por calidad)",
+      "primaryMetricLabelEn": "Quality-Adjusted Life-Years (QALYs)",
+      "arms": [
         {
-          "icon": "dna",
-          "es": "Los estudios en roedores muestran mayor proliferación de colangiocitos y menor apoptosis con GLP-1 y exendin-4.",
-          "en": "Rodent studies show increased cholangiocyte proliferation and reduced apoptosis with GLP-1 and exendin-4."
+          "name": "Cirugía + Huaier granule",
+          "value": "9.13 QALYs (12.90 life-years)",
+          "months": null,
+          "highlight": true
         },
         {
-          "icon": "target",
-          "es": "Modelos de organoides hepáticos humanos y colestasis describen efectos antisteatóticos y antifibróticos.",
-          "en": "Human hepatic organoid and cholestasis models describe antisteatotic and antifibrotic effects."
-        },
-        {
-          "icon": "alert-triangle",
-          "es": "La regeneración funcional dependiente del receptor en el epitelio biliar humano sigue sin confirmarse.",
-          "en": "Receptor-dependent functional regeneration of human biliary epithelium remains unconfirmed."
+          "name": "Cirugía sola (Surgery alone)",
+          "value": "7.44 QALYs (10.65 life-years)",
+          "months": null,
+          "highlight": false
         }
       ],
-      "bottomLineEs": "Los agonistas de GLP-1 modulan la respuesta al daño de los colangiocitos en modelos preclínicos, pero su impacto clínico en la reparación biliar humana requiere mayor validación.",
-      "bottomLineEn": "GLP-1 agonists modulate cholangiocyte injury responses in preclinical models, but their clinical impact on human biliary repair requires further validation.",
-      "relevance": "Preclínico",
-      "pmid": "43176377",
-      "url": "https://doi.org/10.3390/ijms272310939",
-      "source": "Int J Mol Sci",
-      "date": "2026-Dec-3",
-      "topicId": "biliary"
-    },
-    {
-      "tumorType": "Hepatocarcinoma (HCC)",
-      "headlineEs": "Alcaloides naturales y estrategias nanotecnológicas para el tratamiento de la MASLD",
-      "headlineEn": "Natural Alkaloids and Nanotechnology Strategies for MASLD Treatment",
-      "studyType": "Revisión narrativa",
-      "trialName": null,
-      "n": null,
-      "primaryMetricLabelEs": null,
-      "primaryMetricLabelEn": null,
-      "arms": [],
       "hr": null,
       "pfs": null,
       "facts": [
         {
-          "icon": "pill",
-          "es": "Los alcaloides naturales (berberina, capsaicina, betaína) actúan sobre múltiples mecanismos patogénicos de la MASLD.",
-          "en": "Natural alkaloids (berberine, capsaicin, betaine) target multiple pathogenic mechanisms of MASLD."
+          "icon": "target",
+          "es": "Modelo de Markov con horizonte temporal de 30 años desde la perspectiva del sistema de salud de China.",
+          "en": "Markov model with a 30-year lifetime horizon from the Chinese health-care system perspective."
         },
         {
-          "icon": "dna",
-          "es": "Mecanismos clave incluyen la vía AMPK, reducción del estrés oxidativo y supresión de la señalización fibrógena.",
-          "en": "Key mechanisms include the AMPK pathway, reduction of oxidative stress, and suppression of fibrogenic signaling."
+          "icon": "pill",
+          "es": "La estrategia de Huaier adyuvante aportó 1.70 QALYs adicionales con un coste incremental de $9,047.93 USD.",
+          "en": "Adjuvant Huaier strategy yielded an additional 1.70 QALYs at an incremental cost of $9,047.93 USD."
         },
         {
           "icon": "shield-check",
-          "es": "Las estrategias basadas en nanotecnología superan la baja biodisponibilidad oral y mejoran la distribución hepática.",
-          "en": "Nanotechnology-based strategies overcome low oral bioavailability and improve liver-enriched distribution."
+          "es": "Razón incremental de costo-efectividad (ICER) de $5,337.54 por QALY, por debajo del umbral de disposición a pagar en China.",
+          "en": "Incremental cost-effectiveness ratio (ICER) of $5,337.54 per QALY, below the Chinese willingness-to-pay threshold."
         }
       ],
-      "bottomLineEs": "Los alcaloides naturales ofrecen un potencial terapéutico multiobjetivo para la MASLD y su progresión a MASH y carcinoma hepatocelular, el cual puede maximizarse mediante sistemas de liberación basados en nanotecnología.",
-      "bottomLineEn": "Natural alkaloids offer multi-target therapeutic potential for MASLD and its progression to MASH and hepatocellular carcinoma, which can be maximized through nanotechnology-based delivery systems.",
-      "relevance": "Emergente",
-      "pmid": "43176679",
-      "url": "https://doi.org/10.3390/molecules31234247",
-      "source": "Molecules",
-      "date": "2026-Nov-21",
+      "bottomLineEs": "El tratamiento adyuvante con gránulo de Huaier tras la resección curativa del HCC es una opción altamente cost-efectiva desde la perspectiva del sistema sanitario chino.",
+      "bottomLineEn": "Adjuvant Huaier granule therapy after curative resection for HCC is a highly cost-effective option from the Chinese health-care system perspective.",
+      "relevance": "Práctica clínica",
+      "pmid": "43180893",
+      "url": "https://doi.org/10.2147/JHC.S658479",
+      "source": "J Hepatocell Carcinoma",
+      "date": "2026",
       "topicId": "hcc"
     },
     {
-      "tumorType": "Tumores neuroendocrinos (NET)",
-      "headlineEs": "Secuenciación de tratamientos en GEP-NEN: análisis de experiencia en centro terciario",
-      "headlineEn": "Treatment sequencing in GEP-NEN: tertiary center experience",
-      "studyType": "Estudio retrospectivo unicéntrico",
-      "trialName": null,
-      "n": "326",
-      "primaryMetricLabelEs": "Mediana de seguimiento",
-      "primaryMetricLabelEn": "Median follow-up",
-      "arms": [],
-      "hr": "2.54 (IC95% 1.41-4.56)",
-      "pfs": null,
-      "facts": [
-        {
-          "icon": "users",
-          "es": "326 pacientes con GEP-NEN (198 GI-NENs y 128 PanNENs no funcionantes).",
-          "en": "326 GEP-NEN patients (198 GI-NENs and 128 non-functioning PanNENs)."
-        },
-        {
-          "icon": "pill",
-          "es": "Los análogos de somatostatina (SSA) fueron la primera línea más frecuente y PRRT la principal segunda línea.",
-          "en": "Somatostatin analogues (SSAs) were the most common first-line and PRRT the predominant second-line therapy."
-        },
-        {
-          "icon": "clock",
-          "es": "Los años recientes de inicio de SSA se asociaron con una escalada más temprana a PRRT en NET de bajo/intermedio grado.",
-          "en": "More recent calendar year of SSA initiation was associated with earlier escalation to PRRT in low/intermediate-grade NETs."
-        }
-      ],
-      "bottomLineEs": "La secuencia terapéutica más frecuente fue SSA en primera línea seguida de PRRT en segunda. Existe una tendencia temporal hacia el uso más temprano de PRRT.",
-      "bottomLineEn": "The most frequent therapy sequence was first-line SSA followed by second-line PRRT, suggesting a temporal shift toward earlier PRRT use.",
-      "relevance": "Práctica clínica",
-      "pmid": "43165611",
-      "url": "https://doi.org/10.1530/EC-26-0547",
-      "source": "Endocr Connect",
-      "date": "2026-Dec-7",
-      "topicId": "net"
-    },
-    {
       "tumorType": "Vías moleculares · KRAS",
-      "headlineEs": "Revisión sobre la vía Neuregulina-ErbB y detección de fusiones en oncología de precisión",
-      "headlineEn": "Review on the Neuregulin-ErbB Axis and Fusion Detection in Precision Oncology",
-      "studyType": "Revisión / Diagnóstico",
+      "headlineEs": "Diseño computacional de una vacuna de ARNm multi-epítopo dirigida contra KRAS G12D en cáncer de páncreas",
+      "headlineEn": "Computational design of an R8 cell-penetrating multi-epitope mRNA vaccine targeting KRAS G12D in pancreatic cancer",
+      "studyType": "Inmunoinformática / Simulación computacional",
       "trialName": null,
       "n": null,
       "primaryMetricLabelEs": null,
@@ -194,27 +120,32 @@
       "facts": [
         {
           "icon": "dna",
-          "es": "Las fusiones genéticas activan las vías downstream PI3K-AKT y MAPK.",
-          "en": "Gene fusions activate downstream PI3K-AKT and MAPK pathways."
+          "es": "Antígenos diana: Mesotelina, MUC1, survivina y mutación KRAS G12D.",
+          "en": "Target antigens: Mesothelin, MUC1, survivin, and KRAS G12D mutation."
         },
         {
           "icon": "target",
-          "es": "Prevalencia enriquecida en adenocarcinoma mucinoso de pulmón (10%) y PDAC silvestre (3-6%).",
-          "en": "Enriched prevalence in lung invasive mucinous adenocarcinoma (10%) and wild-type PDAC (3-6%)."
+          "es": "Incorporación de péptido penetrante R8 para optimizar la captación intracelular.",
+          "en": "Incorporation of R8 cell-penetrating peptide to optimize intracellular uptake."
         },
         {
           "icon": "shield-check",
-          "es": "La secuenciación por ARN (RNA-Seq) es el método diagnóstico preferido frente a DNA-NGS y FISH.",
-          "en": "RNA-based Next-Generation Sequencing (RNA-Seq) is the preferred diagnostic method over DNA-NGS and FISH."
+          "es": "Fuerte interacción por acoplamiento molecular con el receptor Toll-like 4 (-912.3 kcal/mol).",
+          "en": "Strong molecular docking interaction with Toll-like receptor-4 (-912.3 kcal/mol)."
+        },
+        {
+          "icon": "users",
+          "es": "La simulación inmune predice un incremento de 2.8 veces en linfocitos T CD8+.",
+          "en": "Immune simulation predicts a 2.8-fold increase in CD8+ T-cell responses."
         }
       ],
-      "bottomLineEs": "El uso de RNA-Seq optimiza la detección de fusiones oncogénicas en la vía ErbB para mejorar la terapia dirigida en tumores sólidos.",
-      "bottomLineEn": "The use of RNA-Seq optimizes the detection of oncogenic fusions in the ErbB pathway to improve targeted therapy in solid tumors.",
-      "relevance": "Emergente",
-      "pmid": "43174427",
-      "url": "https://doi.org/10.3390/diagnostics16234032",
-      "source": "Diagnostics (Basel)",
-      "date": "2026-Dec-1",
+      "bottomLineEs": "Este modelo computacional demuestra que una vacuna de ARNm multi-epítopo potenciada con R8 y dirigida contra KRAS G12D y otros antígenos pancreáticos posee una alta estabilidad estructural y una potente activación inmune teórica, justificando su validación preclínica in vitro e in vivo.",
+      "bottomLineEn": "This computational model demonstrates that an R8-enhanced multi-epitope mRNA vaccine targeting KRAS G12D and other pancreatic antigens exhibits high structural stability and potent theoretical immune activation, warranting in vitro and in vivo preclinical validation.",
+      "relevance": "Preclínico",
+      "pmid": "43178352",
+      "url": "https://doi.org/10.1007/s40203-026-00793-3",
+      "source": "In Silico Pharmacol",
+      "date": "2027",
       "topicId": "kras"
     }
   ]
