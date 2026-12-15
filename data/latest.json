@@ -1,151 +1,133 @@
 {
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T21:02:29.321Z",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T00:54:12.769Z",
   "count": 3,
   "cards": [
     {
       "tumorType": "Páncreas · adenocarcinoma (PDAC)",
-      "headlineEs": "El factor CTCF se sobreexpresa en el PDAC y se asocia con peor pronóstico y alteración proliferativa",
-      "headlineEn": "CTCF is upregulated in PDAC and associated with poorer prognosis and proliferative changes",
-      "studyType": "Análisis bioinformático integrativo / Preclinical validation",
+      "headlineEs": "La expresión estromal de Podoplanina (PDPN) como biomarcador pronóstico en adenocarcinoma ductal pancreático",
+      "headlineEn": "Stromal Podoplanin (PDPN) Expression as a Prognostic Biomarker in Pancreatic Ductal Adenocarcinoma",
+      "studyType": "Estudio retrospectivo",
       "trialName": null,
-      "n": null,
-      "primaryMetricLabelEs": "Reducción de proliferación por CTCF knockdown",
-      "primaryMetricLabelEn": "Proliferation reduction by CTCF knockdown",
-      "arms": [
-        {
-          "name": "PANC-1 CTCF knockdown (96h)",
-          "value": "43.2% reducción",
-          "months": null,
-          "highlight": true
-        },
-        {
-          "name": "Huh7 CTCF knockdown (96h)",
-          "value": "48.2% reducción",
-          "months": null,
-          "highlight": false
-        }
-      ],
-      "hr": "1.535 (IC95% no disponible)",
+      "n": "103",
+      "primaryMetricLabelEs": "Supervivencia global",
+      "primaryMetricLabelEn": "Overall survival",
+      "arms": [],
+      "hr": "1.52 (IC95% 1.00–2.32)",
       "pfs": null,
       "facts": [
         {
+          "icon": "users",
+          "es": "Cohorte retrospectiva de 103 pacientes diagnosticados de adenocarcinoma ductal pancreático (PDAC).",
+          "en": "Retrospective cohort of 103 patients diagnosed with pancreatic ductal adenocarcinoma (PDAC)."
+        },
+        {
           "icon": "dna",
-          "es": "El CTCF muestra una sobrerregulación generalizada en siete cánceres del sistema digestivo.",
-          "en": "CTCF shows widespread upregulation across seven digestive system cancers."
+          "es": "La expresión mediana de PDPN en el estroma tumoral fue del 20%, evaluada mediante inmunohistoquímica.",
+          "en": "The median immunohistochemical expression of PDPN in tumor stroma was 20%, evaluated by immunohistochemistry."
         },
         {
           "icon": "target",
-          "es": "La sobreexpresión de CTCF se asocia de forma independiente con una peor supervivencia global en PDAC (HR 1.535).",
-          "en": "Higher CTCF expression is independently associated with poorer overall survival in PDAC (HR 1.535)."
-        },
-        {
-          "icon": "shield-check",
-          "es": "El silenciamiento de CTCF disminuyó notablemente la proliferación celular a las 96 horas en líneas celulares de PANC-1.",
-          "en": "CTCF knockdown markedly decreased 96-hour cell proliferation in PANC-1 cell lines."
+          "es": "Una mayor expresión estromal de PDPN se asoció significativamente con una menor supervivencia global (p = 0.0129).",
+          "en": "Higher stromal PDPN expression was significantly associated with shorter overall survival (p = 0.0129)."
         }
       ],
-      "bottomLineEs": "El factor CTCF es un biomarcador pronóstico adverso y regulador de la proliferación en el adenocarcinoma pancreático, sugiriendo un papel molecular relevante que requiere validación clínica.",
-      "bottomLineEn": "CTCF is an adverse prognostic biomarker and proliferation regulator in pancreatic adenocarcinoma, suggesting a relevant molecular role requiring clinical validation.",
-      "relevance": "Preclínico",
-      "pmid": "43180638",
-      "url": "https://doi.org/10.1007/s13205-026-05172-5",
-      "source": "3 Biotech",
-      "date": "2027-Jan",
+      "bottomLineEs": "La expresión estromal de PDPN en fibroblastos asociados al cáncer se asocia con peor pronóstico en PDAC y podría ser útil para la estratificación terapéutica.",
+      "bottomLineEn": "Stromal PDPN expression in cancer-associated fibroblasts is associated with poorer prognosis in PDAC and could be useful for therapeutic stratification.",
+      "relevance": "Emergente",
+      "pmid": "43184271",
+      "url": "https://doi.org/10.1159/000552666",
+      "source": "Pathobiology",
+      "date": "2026-Nov-1",
       "topicId": "pdac"
     },
     {
-      "tumorType": "Hepatocarcinoma (HCC)",
-      "headlineEs": "Evaluación económica a lo largo de la vida del gránulo de Huaier adyuvante en HCC tras resección",
-      "headlineEn": "Lifetime-Horizon Economic Evaluation of Adjuvant Huaier Granule in HCC After Resection",
-      "studyType": "Evaluación económica / Markov model",
+      "tumorType": "Vía biliar (BTC)",
+      "headlineEs": "Experiencia clínica con zenocutuzumab en tumores sólidos positivos para fusión NRG1",
+      "headlineEn": "Clinical Experience with Zenocutuzumab in NRG1 Fusion-Positive Solid Tumors",
+      "studyType": "Serie de casos (Case Series)",
       "trialName": null,
-      "n": null,
-      "primaryMetricLabelEs": "QALYs (Años de vida ajustados por calidad)",
-      "primaryMetricLabelEn": "Quality-Adjusted Life-Years (QALYs)",
-      "arms": [
-        {
-          "name": "Cirugía + Huaier granule",
-          "value": "9.13 QALYs (12.90 life-years)",
-          "months": null,
-          "highlight": true
-        },
-        {
-          "name": "Cirugía sola (Surgery alone)",
-          "value": "7.44 QALYs (10.65 life-years)",
-          "months": null,
-          "highlight": false
-        }
-      ],
-      "hr": null,
-      "pfs": null,
-      "facts": [
-        {
-          "icon": "target",
-          "es": "Modelo de Markov con horizonte temporal de 30 años desde la perspectiva del sistema de salud de China.",
-          "en": "Markov model with a 30-year lifetime horizon from the Chinese health-care system perspective."
-        },
-        {
-          "icon": "pill",
-          "es": "La estrategia de Huaier adyuvante aportó 1.70 QALYs adicionales con un coste incremental de $9,047.93 USD.",
-          "en": "Adjuvant Huaier strategy yielded an additional 1.70 QALYs at an incremental cost of $9,047.93 USD."
-        },
-        {
-          "icon": "shield-check",
-          "es": "Razón incremental de costo-efectividad (ICER) de $5,337.54 por QALY, por debajo del umbral de disposición a pagar en China.",
-          "en": "Incremental cost-effectiveness ratio (ICER) of $5,337.54 per QALY, below the Chinese willingness-to-pay threshold."
-        }
-      ],
-      "bottomLineEs": "El tratamiento adyuvante con gránulo de Huaier tras la resección curativa del HCC es una opción altamente cost-efectiva desde la perspectiva del sistema sanitario chino.",
-      "bottomLineEn": "Adjuvant Huaier granule therapy after curative resection for HCC is a highly cost-effective option from the Chinese health-care system perspective.",
-      "relevance": "Práctica clínica",
-      "pmid": "43180893",
-      "url": "https://doi.org/10.2147/JHC.S658479",
-      "source": "J Hepatocell Carcinoma",
-      "date": "2026",
-      "topicId": "hcc"
-    },
-    {
-      "tumorType": "Vías moleculares · KRAS",
-      "headlineEs": "Diseño computacional de una vacuna de ARNm multi-epítopo dirigida contra KRAS G12D en cáncer de páncreas",
-      "headlineEn": "Computational design of an R8 cell-penetrating multi-epitope mRNA vaccine targeting KRAS G12D in pancreatic cancer",
-      "studyType": "Inmunoinformática / Simulación computacional",
-      "trialName": null,
-      "n": null,
-      "primaryMetricLabelEs": null,
-      "primaryMetricLabelEn": null,
+      "n": "6",
+      "primaryMetricLabelEs": "Respuesta clínica",
+      "primaryMetricLabelEn": "Clinical Response",
       "arms": [],
       "hr": null,
       "pfs": null,
       "facts": [
         {
           "icon": "dna",
-          "es": "Antígenos diana: Mesotelina, MUC1, survivina y mutación KRAS G12D.",
-          "en": "Target antigens: Mesothelin, MUC1, survivin, and KRAS G12D mutation."
+          "es": "Las fusiones de NRG1 activan heterodimerización aberrante de ERBB2/ERBB3 (<1% de tumores sólidos).",
+          "en": "NRG1 fusions drive aberrant ERBB2/ERBB3 heterodimerization (<1% of solid tumors)."
+        },
+        {
+          "icon": "pill",
+          "es": "Zenocutuzumab muestra actividad clínica incluyendo estabilidad en carcinoma de células renales y regresión post-seribantumab.",
+          "en": "Zenocutuzumab shows clinical activity including stable disease in renal cell carcinoma and regression post-seribantumab."
         },
         {
           "icon": "target",
-          "es": "Incorporación de péptido penetrante R8 para optimizar la captación intracelular.",
-          "en": "Incorporation of R8 cell-penetrating peptide to optimize intracellular uptake."
+          "es": "Explora el potencial de una indicación agnóstica de tejido para zenocutuzumab en tumores NRG1+ avanzados.",
+          "en": "Explores the potential for a tissue-agnostic indication for zenocutuzumab in advanced NRG1+ tumors."
+        }
+      ],
+      "bottomLineEs": "Zenocutuzumab demuestra utilidad clínica en múltiples tipos tumorales con fusión NRG1, sugiriendo un potencial beneficio agnóstica más allá de las indicaciones aprobadas.",
+      "bottomLineEn": "Zenocutuzumab demonstrates clinical utility across multiple NRG1 fusion tumor types, suggesting broader tissue-agnostic potential beyond approved indications.",
+      "relevance": "Emergente",
+      "pmid": "43181425",
+      "url": "https://doi.org/10.1093/oncolo/oyag497",
+      "source": "Oncologist",
+      "date": "2026-Dec-12",
+      "topicId": "biliary"
+    },
+    {
+      "tumorType": "Vías moleculares · KRAS",
+      "headlineEs": "Prevalencia y valor pronóstico de CLDN18.2 y KRAS G12D en adenocarcinoma pancreático avanzado en Alemania",
+      "headlineEn": "Prevalence and prognostic value of CLDN18.2 and KRAS G12D in advanced pancreatic adenocarcinoma in Germany",
+      "studyType": "Estudio de cohorte prospectivo",
+      "trialName": "Tumor Registry Pancreatic Cancer (NCT02089269)",
+      "n": "298",
+      "primaryMetricLabelEs": "Mediana de Supervivencia Global",
+      "primaryMetricLabelEn": "Median Overall Survival",
+      "arms": [
+        {
+          "name": "CLDN18.2-positive / CLDN18.2 positivo",
+          "value": "8.9 meses (IC95% 6.5–10.3)",
+          "months": 8.9,
+          "highlight": false
+        },
+        {
+          "name": "CLDN18.2-negative / CLDN18.2 negativo",
+          "value": "8.8 meses (IC95% 7.9–10.3)",
+          "months": 8.8,
+          "highlight": false
+        }
+      ],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Se evaluaron 298 pacientes con adenocarcinoma ductal de páncreas localmente avanzado irresecable o metastásico.",
+          "en": "Evaluated 298 patients with locally advanced unresectable or metastatic pancreatic ductal adenocarcinoma."
+        },
+        {
+          "icon": "dna",
+          "es": "El 27.2% de los tumores fueron positivos para CLDN18.2 y el 33.2% presentaron la mutación KRAS G12D.",
+          "en": "27.2% of tumors were CLDN18.2-positive and 33.2% harbored the KRAS G12D mutation."
         },
         {
           "icon": "shield-check",
-          "es": "Fuerte interacción por acoplamiento molecular con el receptor Toll-like 4 (-912.3 kcal/mol).",
-          "en": "Strong molecular docking interaction with Toll-like receptor-4 (-912.3 kcal/mol)."
-        },
-        {
-          "icon": "users",
-          "es": "La simulación inmune predice un incremento de 2.8 veces en linfocitos T CD8+.",
-          "en": "Immune simulation predicts a 2.8-fold increase in CD8+ T-cell responses."
+          "es": "No se observó asociación estadísticamente significativa entre la expresión de CLDN18.2 y la Supervivencia Global.",
+          "en": "No statistically significant association was observed between CLDN18.2 expression and Overall Survival."
         }
       ],
-      "bottomLineEs": "Este modelo computacional demuestra que una vacuna de ARNm multi-epítopo potenciada con R8 y dirigida contra KRAS G12D y otros antígenos pancreáticos posee una alta estabilidad estructural y una potente activación inmune teórica, justificando su validación preclínica in vitro e in vivo.",
-      "bottomLineEn": "This computational model demonstrates that an R8-enhanced multi-epitope mRNA vaccine targeting KRAS G12D and other pancreatic antigens exhibits high structural stability and potent theoretical immune activation, warranting in vitro and in vivo preclinical validation.",
-      "relevance": "Preclínico",
-      "pmid": "43178352",
-      "url": "https://doi.org/10.1007/s40203-026-00793-3",
-      "source": "In Silico Pharmacol",
-      "date": "2027",
+      "bottomLineEs": "Aunque CLDN18.2 y KRAS G12D son biomarcadores prevalentes en el adenocarcinoma pancreático avanzado, no demostraron ser factores pronósticos significativos para la supervivencia global en esta cohorte.",
+      "bottomLineEn": "Although CLDN18.2 and KRAS G12D are prevalent biomarkers in advanced pancreatic adenocarcinoma, they were not significant prognostic factors for overall survival in this cohort.",
+      "relevance": "Emergente",
+      "pmid": "43182399",
+      "url": "https://doi.org/10.1016/j.esmogo.2026.100440",
+      "source": "ESMO Gastrointest Oncol",
+      "date": "2026-Dec",
       "topicId": "kras"
     }
   ]

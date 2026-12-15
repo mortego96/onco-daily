@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T00:54:12.769Z",
+  "count": 3,
+  "cards": [
+    {
+      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
+      "headlineEs": "La expresión estromal de Podoplanina (PDPN) como biomarcador pronóstico en adenocarcinoma ductal pancreático",
+      "headlineEn": "Stromal Podoplanin (PDPN) Expression as a Prognostic Biomarker in Pancreatic Ductal Adenocarcinoma",
+      "studyType": "Estudio retrospectivo",
+      "trialName": null,
+      "n": "103",
+      "primaryMetricLabelEs": "Supervivencia global",
+      "primaryMetricLabelEn": "Overall survival",
+      "arms": [],
+      "hr": "1.52 (IC95% 1.00–2.32)",
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Cohorte retrospectiva de 103 pacientes diagnosticados de adenocarcinoma ductal pancreático (PDAC).",
+          "en": "Retrospective cohort of 103 patients diagnosed with pancreatic ductal adenocarcinoma (PDAC)."
+        },
+        {
+          "icon": "dna",
+          "es": "La expresión mediana de PDPN en el estroma tumoral fue del 20%, evaluada mediante inmunohistoquímica.",
+          "en": "The median immunohistochemical expression of PDPN in tumor stroma was 20%, evaluated by immunohistochemistry."
+        },
+        {
+          "icon": "target",
+          "es": "Una mayor expresión estromal de PDPN se asoció significativamente con una menor supervivencia global (p = 0.0129).",
+          "en": "Higher stromal PDPN expression was significantly associated with shorter overall survival (p = 0.0129)."
+        }
+      ],
+      "bottomLineEs": "La expresión estromal de PDPN en fibroblastos asociados al cáncer se asocia con peor pronóstico en PDAC y podría ser útil para la estratificación terapéutica.",
+      "bottomLineEn": "Stromal PDPN expression in cancer-associated fibroblasts is associated with poorer prognosis in PDAC and could be useful for therapeutic stratification.",
+      "relevance": "Emergente",
+      "pmid": "43184271",
+      "url": "https://doi.org/10.1159/000552666",
+      "source": "Pathobiology",
+      "date": "2026-Nov-1",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Vía biliar (BTC)",
+      "headlineEs": "Experiencia clínica con zenocutuzumab en tumores sólidos positivos para fusión NRG1",
+      "headlineEn": "Clinical Experience with Zenocutuzumab in NRG1 Fusion-Positive Solid Tumors",
+      "studyType": "Serie de casos (Case Series)",
+      "trialName": null,
+      "n": "6",
+      "primaryMetricLabelEs": "Respuesta clínica",
+      "primaryMetricLabelEn": "Clinical Response",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Las fusiones de NRG1 activan heterodimerización aberrante de ERBB2/ERBB3 (<1% de tumores sólidos).",
+          "en": "NRG1 fusions drive aberrant ERBB2/ERBB3 heterodimerization (<1% of solid tumors)."
+        },
+        {
+          "icon": "pill",
+          "es": "Zenocutuzumab muestra actividad clínica incluyendo estabilidad en carcinoma de células renales y regresión post-seribantumab.",
+          "en": "Zenocutuzumab shows clinical activity including stable disease in renal cell carcinoma and regression post-seribantumab."
+        },
+        {
+          "icon": "target",
+          "es": "Explora el potencial de una indicación agnóstica de tejido para zenocutuzumab en tumores NRG1+ avanzados.",
+          "en": "Explores the potential for a tissue-agnostic indication for zenocutuzumab in advanced NRG1+ tumors."
+        }
+      ],
+      "bottomLineEs": "Zenocutuzumab demuestra utilidad clínica en múltiples tipos tumorales con fusión NRG1, sugiriendo un potencial beneficio agnóstica más allá de las indicaciones aprobadas.",
+      "bottomLineEn": "Zenocutuzumab demonstrates clinical utility across multiple NRG1 fusion tumor types, suggesting broader tissue-agnostic potential beyond approved indications.",
+      "relevance": "Emergente",
+      "pmid": "43181425",
+      "url": "https://doi.org/10.1093/oncolo/oyag497",
+      "source": "Oncologist",
+      "date": "2026-Dec-12",
+      "topicId": "biliary"
+    },
+    {
+      "tumorType": "Vías moleculares · KRAS",
+      "headlineEs": "Prevalencia y valor pronóstico de CLDN18.2 y KRAS G12D en adenocarcinoma pancreático avanzado en Alemania",
+      "headlineEn": "Prevalence and prognostic value of CLDN18.2 and KRAS G12D in advanced pancreatic adenocarcinoma in Germany",
+      "studyType": "Estudio de cohorte prospectivo",
+      "trialName": "Tumor Registry Pancreatic Cancer (NCT02089269)",
+      "n": "298",
+      "primaryMetricLabelEs": "Mediana de Supervivencia Global",
+      "primaryMetricLabelEn": "Median Overall Survival",
+      "arms": [
+        {
+          "name": "CLDN18.2-positive / CLDN18.2 positivo",
+          "value": "8.9 meses (IC95% 6.5–10.3)",
+          "months": 8.9,
+          "highlight": false
+        },
+        {
+          "name": "CLDN18.2-negative / CLDN18.2 negativo",
+          "value": "8.8 meses (IC95% 7.9–10.3)",
+          "months": 8.8,
+          "highlight": false
+        }
+      ],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Se evaluaron 298 pacientes con adenocarcinoma ductal de páncreas localmente avanzado irresecable o metastásico.",
+          "en": "Evaluated 298 patients with locally advanced unresectable or metastatic pancreatic ductal adenocarcinoma."
+        },
+        {
+          "icon": "dna",
+          "es": "El 27.2% de los tumores fueron positivos para CLDN18.2 y el 33.2% presentaron la mutación KRAS G12D.",
+          "en": "27.2% of tumors were CLDN18.2-positive and 33.2% harbored the KRAS G12D mutation."
+        },
+        {
+          "icon": "shield-check",
+          "es": "No se observó asociación estadísticamente significativa entre la expresión de CLDN18.2 y la Supervivencia Global.",
+          "en": "No statistically significant association was observed between CLDN18.2 expression and Overall Survival."
+        }
+      ],
+      "bottomLineEs": "Aunque CLDN18.2 y KRAS G12D son biomarcadores prevalentes en el adenocarcinoma pancreático avanzado, no demostraron ser factores pronósticos significativos para la supervivencia global en esta cohorte.",
+      "bottomLineEn": "Although CLDN18.2 and KRAS G12D are prevalent biomarkers in advanced pancreatic adenocarcinoma, they were not significant prognostic factors for overall survival in this cohort.",
+      "relevance": "Emergente",
+      "pmid": "43182399",
+      "url": "https://doi.org/10.1016/j.esmogo.2026.100440",
+      "source": "ESMO Gastrointest Oncol",
+      "date": "2026-Dec",
+      "topicId": "kras"
+    }
+  ]
+}
