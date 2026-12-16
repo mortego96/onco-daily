@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T02:01:02.056Z",
+  "count": 6,
+  "cards": [
+    {
+      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
+      "headlineEs": "Supervivencia y control local tras radioterapia de rescate por PDAC localmente recidivante",
+      "headlineEn": "Survival and local disease control after salvage radiotherapy for locally recurrent PDAC",
+      "studyType": "Estudio retrospectivo",
+      "trialName": null,
+      "n": "22",
+      "primaryMetricLabelEs": "Mediana de supervivencia global",
+      "primaryMetricLabelEn": "Median overall survival",
+      "arms": [
+        {
+          "name": "CRT (Quimiorradioterapia)",
+          "value": "25.4 meses / months",
+          "months": 25.4,
+          "highlight": false
+        },
+        {
+          "name": "SBRT (Radioterapia estereotáctica corporal)",
+          "value": "53.8 meses / months",
+          "months": 53.8,
+          "highlight": true
+        }
+      ],
+      "hr": "0.73 (IC95% 0.24-2.20) SBRT vs CRT",
+      "pfs": "LPFS mediana: 13.9 meses",
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Cohorte retrospectiva de 22 pacientes tratados con CRT (n=10) o SBRT (n=12) tras cirugía.",
+          "en": "Retrospective cohort of 22 patients treated with CRT (n=10) or SBRT (n=12) post-surgery."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Toxicidad favorable, predominantemente de grado 1-2; un caso de leucopenia grado 3 en CRT.",
+          "en": "Favorable toxicity, predominantly grade 1-2; one case of grade 3 leukopenia in CRT."
+        },
+        {
+          "icon": "clock",
+          "es": "Mediana de seguimiento de 44.4 meses con una Supervivencia Global (SG) a 1 y 2 años de 81.1% y 66.2%.",
+          "en": "Median follow-up of 44.4 months with 1- and 2-year OS rates of 81.1% and 66.2%."
+        }
+      ],
+      "bottomLineEs": "La radioterapia de rescate en la recidiva local aislada de PDAC muestra una supervivencia alentadora y buen perfil de seguridad, aunque la selección de pacientes limita la comparación directa entre CRT y SBRT.",
+      "bottomLineEn": "Salvage radiotherapy in isolated locally recurrent PDAC shows encouraging survival and a favorable safety profile, though patient selection limits direct comparison between CRT and SBRT.",
+      "relevance": "Emergente",
+      "pmid": "43190684",
+      "url": "https://doi.org/10.1007/s00066-026-02626-w",
+      "source": "Strahlenther Onkol",
+      "date": "2026-Dec-15",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Páncreas · otros tumores",
+      "headlineEs": "Vínculos moleculares y estromales entre neoplasias quísticas mucinosas pancreáticas y tumores ováricos",
+      "headlineEn": "Molecular and stromal links between pancreatic mucinous cystic neoplasms and ovarian tumors",
+      "studyType": "Revisión / Review",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Patrones similares en expresión génica y metilación del ADN sugieren un vínculo con células germinales primordiales (PGCs).",
+          "en": "Similar patterns in gene expression and DNA methylation suggest a link to primordial germ cells (PGCs)."
+        },
+        {
+          "icon": "target",
+          "es": "La señalización Wnt/β-catenin y los programas esteroidogénicos participan en la formación del estroma tipo ovárico (OLS).",
+          "en": "Wnt/β-catenin signaling and steroidogenic programs play a role in ovarian-like stroma (OLS) formation."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "Se observan alteraciones genéticas compartidas relacionadas con la progresión maligna y patrones de invasión.",
+          "en": "Shared genetic alterations are observed, related to malignant progression and invasion patterns."
+        }
+      ],
+      "bottomLineEs": "Las MCNs pancreáticas y los tumores mucinosos ováricos comparten características histológicas, estromales y moleculares, aunque se requieren más estudios para confirmar un origen celular común.",
+      "bottomLineEn": "Pancreatic MCNs and ovarian mucinous tumors share histological, stromal, and molecular features, though further studies are needed to confirm a common cell origin.",
+      "relevance": "Emergente",
+      "pmid": "43189833",
+      "url": "https://doi.org/10.3389/fcell.2026.2049990",
+      "source": "Front Cell Dev Biol",
+      "date": "2026",
+      "topicId": "panc_other"
+    },
+    {
+      "tumorType": "Vía biliar (BTC)",
+      "headlineEs": "Comparación de guías clínicas asiáticas y occidentales para el manejo de la hepatolitiasis",
+      "headlineEn": "Clinical guideline comparison for hepatolithiasis: Asian and Western perspectives",
+      "studyType": "Artículo de revisión / Comparación de guías",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Evaluación de guías de EASL (Europa), JSGE (Japón) y directrices quirúrgicas/endoscópicas chinas.",
+          "en": "Evaluation of guidelines from EASL (Europe), JSGE (Japan), and Chinese surgical/endoscopic societies."
+        },
+        {
+          "icon": "target",
+          "es": "El manejo integra el territorio ductal afectado, el daño hepático y las perspectivas de drenaje duradero.",
+          "en": "Management integrates affected ductal territory, hepatic damage, and prospects for durable drainage."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Las guías europeas individualizan la observación en asintomáticos; las chinas indican resección en enfermedad destructiva.",
+          "en": "European guidance individualizes observation in asymptomatic cases; Chinese guidelines specify resection for destructive disease."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "El beneficio clínico de la vigilancia sistemática del cáncer por hepatolitiasis aislada sigue sin demostrarse.",
+          "en": "The clinical benefit of systematic cancer surveillance for isolated hepatolithiasis remains unproven."
+        }
+      ],
+      "bottomLineEs": "Las guías internacionales sobre hepatolitiasis difieren en umbrales de tratamiento, enfoques procedimentales y seguimiento, destacando la necesidad de un abordaje multidisciplinario.",
+      "bottomLineEn": "International guidelines on hepatolithiasis differ in treatment thresholds, procedural approaches, and follow-up, highlighting the need for a multidisciplinary approach.",
+      "relevance": "Práctica clínica",
+      "pmid": "43191117",
+      "url": "https://doi.org/10.1080/17474124.2026.2780696",
+      "source": "Expert Rev Gastroenterol Hepatol",
+      "date": "2026-Dec-15",
+      "topicId": "biliary"
+    },
+    {
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "La variante TM6SF2 E167K causa esteatosis y fibrosis hepática sin aumentar la tumorigénesis en ratones",
+      "headlineEn": "TM6SF2 variant E167K causes hepatic steatosis and fibrosis without increased tumorigenesis in mice",
+      "studyType": "Estudio preclínico",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "La variante TM6SF2 E167K altera la exportación hepática de VLDL y triglicéridos.",
+          "en": "TM6SF2 E167K variant impairs hepatic VLDL triglyceride export."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Los ratones con la variante K167 no mostraron mayor tumorigénesis hepática en modelos carcinogénicos.",
+          "en": "K167 variant mice did not exhibit increased hepatic tumorigenesis in carcinogenic models."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "La atenuación del estrés del retículo endoplásmico (ER stress) mitiga el fenotipo tumorigénico.",
+          "en": "Attenuated endoplasmic reticulum (ER) stress mitigates the tumorigenic phenotype."
+        }
+      ],
+      "bottomLineEs": "La variante TM6SF2 E167K promueve MASLD, esteatosis y fibrosis, pero la alteración en la señalización inflamatoria y la reducción del estrés del retículo endoplásmico evitan el desarrollo de carcinoma hepatocelular en modelos murinos.",
+      "bottomLineEn": "The TM6SF2 E167K variant promotes MASLD, steatosis, and fibrosis, but altered inflammatory signaling and reduced ER stress prevent hepatocellular carcinoma development in murine models.",
+      "relevance": "Preclínico",
+      "pmid": "43191600",
+      "url": "https://doi.org/10.1172/jci.insight.208386",
+      "source": "JCI Insight",
+      "date": "2026-Dec-15",
+      "topicId": "hcc"
+    },
+    {
+      "tumorType": "Tumores neuroendocrinos (NET)",
+      "headlineEs": "Ablación por microondas guiada por ecoendoscopia para un tumor neuroendocrino gástrico sangrante",
+      "headlineEn": "Endoscopic ultrasound-guided microwave ablation for a bleeding gastric neuroendocrine tumor",
+      "studyType": "Caso clínico (Case Report)",
+      "trialName": null,
+      "n": "1",
+      "primaryMetricLabelEs": "Éxito técnico y clínico",
+      "primaryMetricLabelEn": "Technical and clinical success",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Mujer de 73 años con cirrosis y doble antiagregación con melena y anemia.",
+          "en": "73-year-old female with cirrhosis and dual antiplatelet therapy presenting with melena and anemia."
+        },
+        {
+          "icon": "target",
+          "es": "Ablación por microondas guiada por EUS (EUS-MWA) con antena de aguja de 19G y 2.45 GHz.",
+          "en": "EUS-guided microwave ablation (EUS-MWA) using a 19-gauge needle antenna and 2.45-GHz generator."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Normalización de hemoglobina y ausencia de recidiva a los 3 meses en endoscopia de control.",
+          "en": "Hemoglobin normalization and no recurrence at 3-month surveillance endoscopy."
+        }
+      ],
+      "bottomLineEs": "La EUS-MWA es una alternativa local factible y eficaz para TNE gástricos sintomáticos en pacientes de alto riesgo quirúrgico o endoscópico convencional.",
+      "bottomLineEn": "EUS-MWA may represent a feasible and effective local treatment option for symptomatic g-NETs in high-risk patients.",
+      "relevance": "Emergente",
+      "pmid": "43189120",
+      "url": "https://doi.org/10.1016/j.vgie.2026.06.006",
+      "source": "VideoGIE",
+      "date": "2026-Dec",
+      "topicId": "net"
+    },
+    {
+      "tumorType": "Vías moleculares · KRAS",
+      "headlineEs": "Evaluación exhaustiva de PD-L1 con cinco clones en adenocarcinoma ductal pancreático en la era de terapias anti-KRAS",
+      "headlineEn": "Comprehensive evaluation of PD-L1 using five clones in pancreatic ductal adenocarcinoma in the era of KRAS-targeted therapy",
+      "studyType": "Estudio prospectivo",
+      "trialName": null,
+      "n": "79",
+      "primaryMetricLabelEs": "Supervivencia global mediana",
+      "primaryMetricLabelEn": "Median overall survival",
+      "arms": [],
+      "hr": null,
+      "pfs": "2 meses (PFS)",
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Estudio prospectivo de 79 pacientes con adenocarcinoma ductal pancreático (63.3% metastásicos).",
+          "en": "Prospective study of 79 patients with pancreatic ductal adenocarcinoma (63.3% metastatic)."
+        },
+        {
+          "icon": "target",
+          "es": "Se evaluaron cinco clones de anticuerpos para PD-L1 (22C3, 28-8, SP263, SP142, C9C9) demostrando gran heterogeneidad.",
+          "en": "Five PD-L1 antibody clones (22C3, 28-8, SP263, SP142, C9C9) were evaluated demonstrating marked heterogeneity."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Ninguna medición de PD-L1 predijo independientemente la supervivencia global o libre de progresión tras el ajuste multivariable.",
+          "en": "None of the PD-L1 measurements independently predicted OS or PFS after multivariable adjustment."
+        },
+        {
+          "icon": "clock",
+          "es": "La supervivencia global mediana fue de 5 meses y la supervivencia libre de progresión de 2 meses.",
+          "en": "Median overall survival was 5 months and progression-free survival was 2 months."
+        }
+      ],
+      "bottomLineEs": "La expresión de PD-L1 en PDAC muestra alta variabilidad según el clon y compartimento utilizado, sin valor pronóstico independiente tras ajustar por variables clínicas, en un contexto donde nuevas terapias dirigidas a KRAS redefinen el tratamiento.",
+      "bottomLineEn": "PD-L1 expression in PDAC shows high variability depending on the clone and compartment, lacking independent prognostic value after adjusting for clinical variables, as novel KRAS-targeted therapies reshape treatment.",
+      "relevance": "Emergente",
+      "pmid": "43181096",
+      "url": "https://doi.org/10.15403/jgld-7715",
+      "source": "J Gastrointestin Liver Dis",
+      "date": "2026-Dec-13",
+      "topicId": "kras"
+    }
+  ]
+}
