@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T12:35:39.388Z",
+  "count": 3,
+  "cards": [
+    {
+      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
+      "headlineEs": "Plataforma nucleosomal fluorescente para el descubrimiento de inhibidores de SIRT6/SIRT7 en PDAC",
+      "headlineEn": "Fluorescent nucleosome platform for SIRT6/SIRT7 inhibitor discovery in PDAC",
+      "studyType": "Estudio preclínico",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Las sirtuinas de clase IV (SIRT6 y SIRT7) requieren sustratos nucleosomales para su actividad desacilasa.",
+          "en": "Class IV sirtuins (SIRT6 and SIRT7) require nucleosomal substrates for deacylase activity."
+        },
+        {
+          "icon": "target",
+          "es": "Desarrollo de un ensayo cinético fluorescente basado en nucleosomas semi-sintéticos con Z' > 0.8.",
+          "en": "Development of a fluorescent kinetic assay based on semi-synthetic nucleosomes with Z' > 0.8."
+        },
+        {
+          "icon": "pill",
+          "es": "Identificación de vpc03898 como inhibidor competitivo de SIRT6 activo frente a la migración celular en PDAC.",
+          "en": "Identification of vpc03898 as a competitive SIRT6 inhibitor active against PDAC cell migration."
+        }
+      ],
+      "bottomLineEs": "Esta plataforma metodológica basada en nucleosomas permite el cribado cinético de inhibidores de SIRT6/SIRT7, identificando compuestos activos contra el adenocarcinoma pancreático.",
+      "bottomLineEn": "This nucleosome-based methodological platform enables kinetic screening of SIRT6/SIRT7 inhibitors, identifying active compounds against pancreatic adenocarcinoma.",
+      "relevance": "Preclínico",
+      "pmid": "43200810",
+      "url": "https://doi.org/10.1002/anie.5363111",
+      "source": "Angew Chem Int Ed Engl",
+      "date": "2026-Dec-17",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Extractos fenólicos de nuez pecanera inducen apoptosis y estrés oxidativo en células HepG2",
+      "headlineEn": "Pecan phenolic extracts induce apoptosis and oxidative stress in HepG2 cells",
+      "studyType": "Estudio preclínico in vitro",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": "Viabilidad celular (MTT 48h)",
+      "primaryMetricLabelEn": "Cell viability (48h MTT)",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "flask",
+          "es": "Evaluación de extractos fenólicos acuosos de cáscara y cubierta verde de Carya illinoinensis.",
+          "en": "Evaluation of aqueous phenolic extracts from Carya illinoinensis nutshells and green husks."
+        },
+        {
+          "icon": "dna",
+          "es": "Mecanismo basado en la alteración de la membrana plasmática, acumulación de ROS y apoptosis.",
+          "en": "Mechanism based on plasma membrane disruption, ROS accumulation, and apoptosis."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Los extractos atenuaron la acumulación de ROS inducida por doxorrubicina en ensayos de co-tratamiento.",
+          "en": "Extracts attenuated doxorubicin-induced ROS accumulation in co-treatment assays."
+        }
+      ],
+      "bottomLineEs": "Los extractos de subproductos de nuez pecanera muestran actividad citotóxica preclínica en células HepG2 mediante estrés oxidativo y daño de membrana.",
+      "bottomLineEn": "Pecan by-product extracts show preclinical cytotoxic activity in HepG2 cells via oxidative stress and membrane damage.",
+      "relevance": "Preclínico",
+      "pmid": "43200826",
+      "url": "https://doi.org/10.1002/cbf.70359",
+      "source": "Cell Biochem Funct",
+      "date": "2026-Dec",
+      "topicId": "hcc"
+    },
+    {
+      "tumorType": "Vías moleculares · KRAS",
+      "headlineEs": "Mutaciones concurrentes de KRAS G12V y BRAF V600E en adenocarcinoma ductal de páncreas",
+      "headlineEn": "Concurrent KRAS G12V and BRAF V600E Mutations in Pancreatic Ductal Adenocarcinoma",
+      "studyType": "Caso clínico",
+      "trialName": null,
+      "n": "1",
+      "primaryMetricLabelEs": "Supervivencia global",
+      "primaryMetricLabelEn": "Overall survival",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Varón de 65 años con adenocarcinoma ductal de páncreas estadio II",
+          "en": "65-year-old male with stage II pancreatic ductal adenocarcinoma"
+        },
+        {
+          "icon": "dna",
+          "es": "Mutaciones somáticas concurrentes de KRAS (G12V) y BRAF (V600E)",
+          "en": "Concurrent somatic KRAS (G12V) and BRAF (V600E) mutations"
+        },
+        {
+          "icon": "clock",
+          "es": "Supervivencia global de 34 meses sin quimioterapia adyuvante",
+          "en": "Overall survival of 34 months without adjuvant chemotherapy"
+        }
+      ],
+      "bottomLineEs": "La co-ocurrencia de mutaciones en KRAS y BRAF desafía el dogma de exclusividad mutua en la vía MAPK y resalta la necesidad de perfiles moleculares amplios.",
+      "bottomLineEn": "The co-occurrence of KRAS and BRAF mutations challenges the dogma of mutual exclusivity in the MAPK pathway and highlights the need for broader molecular profiling.",
+      "relevance": "Emergente",
+      "pmid": "43199677",
+      "url": "https://doi.org/10.1007/s12029-026-01654-0",
+      "source": "J Gastrointest Cancer",
+      "date": "2026-Dec-16",
+      "topicId": "kras"
+    }
+  ]
+}
