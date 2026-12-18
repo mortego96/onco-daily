@@ -1,13 +1,56 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T12:35:39.388Z",
-  "count": 3,
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T12:11:38.617Z",
+  "count": 5,
   "cards": [
     {
       "tumorType": "Páncreas · adenocarcinoma (PDAC)",
-      "headlineEs": "Plataforma nucleosomal fluorescente para el descubrimiento de inhibidores de SIRT6/SIRT7 en PDAC",
-      "headlineEn": "Fluorescent nucleosome platform for SIRT6/SIRT7 inhibitor discovery in PDAC",
-      "studyType": "Estudio preclínico",
+      "headlineEs": "El índice inflamatorio-inmuno-nutricional preoperatorio predice la resección R2 biológica tras cirugía por PDAC",
+      "headlineEn": "Preoperative inflammatory-immuno-nutritional index predicts biological R2 resection after PDAC surgery",
+      "studyType": "Estudio retrospectivo monocéntrico / Retrospective single-center study",
+      "trialName": null,
+      "n": "184",
+      "primaryMetricLabelEs": "Tasa de R2 biológica (recurrencia a 90 días)",
+      "primaryMetricLabelEn": "Biological R2 rate (90-day recurrence)",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "184 pacientes con adenocarcinoma ductal de páncreas sometidos a resección radical.",
+          "en": "184 PDAC patients who underwent radical resection."
+        },
+        {
+          "icon": "target",
+          "es": "La R2 biológica (recurrencia en ≤90 días) ocurrió en el 14.1% de los pacientes (n=26).",
+          "en": "Biological R2 (recurrence within ≤90 days) occurred in 14.1% of patients (n=26)."
+        },
+        {
+          "icon": "dna",
+          "es": "El índice PII integró NLR, SII y PNI mediante análisis de componentes principales (PCA).",
+          "en": "The PII index integrated NLR, SII, and PNI using principal component analysis (PCA)."
+        },
+        {
+          "icon": "shield-check",
+          "es": "El modelo combinado (PII y variables clínicas) alcanzó un AUC de 0.809 para predecir R2 biológica.",
+          "en": "The combined model (PII and clinical variables) achieved an AUC of 0.809 for predicting biological R2."
+        }
+      ],
+      "bottomLineEs": "El índice inflamatorio-inmuno-nutricional preoperatorio (PII), combinado con variables clínicas, es un predictor independiente de la resección R2 biológica tras la cirugía por PDAC y permite estratificar el riesgo de recurrencia precoz.",
+      "bottomLineEn": "The preoperative inflammatory-immuno-nutritional index (PII), combined with clinical variables, is an independent predictor of biological R2 resection after PDAC surgery and enables early recurrence risk stratification.",
+      "relevance": "Emergente",
+      "pmid": "43207678",
+      "url": "https://doi.org/10.3389/fonc.2026.2007707",
+      "source": "Front Oncol",
+      "date": "2026",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Páncreas · otros tumores",
+      "headlineEs": "La pérdida de HNF1B impulsa la iniciación de neoplasias mucinosas papilares intraductales (IPMN) pancreáticas junto con KRAS",
+      "headlineEn": "Loss of HNF1B drives pancreatic intraductal papillary and mucinous neoplasms (IPMN) initiation with KRAS",
+      "studyType": "Estudio preclínico y correlativo humano",
       "trialName": null,
       "n": null,
       "primaryMetricLabelEs": null,
@@ -18,103 +61,160 @@
       "facts": [
         {
           "icon": "dna",
-          "es": "Las sirtuinas de clase IV (SIRT6 y SIRT7) requieren sustratos nucleosomales para su actividad desacilasa.",
-          "en": "Class IV sirtuins (SIRT6 and SIRT7) require nucleosomal substrates for deacylase activity."
+          "es": "La inactivación de HNF1B combinada con la activación de KRAS induce la formación de lesiones tipo IPMN en modelos murinos.",
+          "en": "Hnf1b inactivation combined with Kras activation induces IPMN-like lesion formation in murine models."
         },
         {
           "icon": "target",
-          "es": "Desarrollo de un ensayo cinético fluorescente basado en nucleosomas semi-sintéticos con Z' > 0.8.",
-          "en": "Development of a fluorescent kinetic assay based on semi-synthetic nucleosomes with Z' > 0.8."
+          "es": "La pérdida de HNF1B activa las vías oncogénicas YAP y Wnt/β-catenina y provoca la pérdida de cilios primarios.",
+          "en": "Loss of HNF1B engages oncogenic YAP and Wnt/β-catenin signaling and leads to primary cilia loss."
         },
         {
-          "icon": "pill",
-          "es": "Identificación de vpc03898 como inhibidor competitivo de SIRT6 activo frente a la migración celular en PDAC.",
-          "en": "Identification of vpc03898 as a competitive SIRT6 inhibitor active against PDAC cell migration."
+          "icon": "users",
+          "es": "Los portadores de mutaciones germinales en HNF1B muestran una mayor prevalencia de IPMN de conducto secundario.",
+          "en": "Germline HNF1B mutation carriers show an increased prevalence of branch-duct IPMNs."
         }
       ],
-      "bottomLineEs": "Esta plataforma metodológica basada en nucleosomas permite el cribado cinético de inhibidores de SIRT6/SIRT7, identificando compuestos activos contra el adenocarcinoma pancreático.",
-      "bottomLineEn": "This nucleosome-based methodological platform enables kinetic screening of SIRT6/SIRT7 inhibitors, identifying active compounds against pancreatic adenocarcinoma.",
+      "bottomLineEs": "HNF1B actúa como un supresor tumoral clave en el epitelio ductal pancreático, sugiriendo su inactivación como biomarcador de interceptación temprana.",
+      "bottomLineEn": "HNF1B acts as a tumor-suppressive gatekeeper in pancreatic ductal cells, highlighting its inactivation as an early interception biomarker.",
       "relevance": "Preclínico",
-      "pmid": "43200810",
-      "url": "https://doi.org/10.1002/anie.5363111",
-      "source": "Angew Chem Int Ed Engl",
+      "pmid": "43206103",
+      "url": "https://doi.org/10.1136/gutjnl-2025-337589",
+      "source": "Gut",
       "date": "2026-Dec-17",
-      "topicId": "pdac"
+      "topicId": "panc_other"
     },
     {
       "tumorType": "Hepatocarcinoma (HCC)",
-      "headlineEs": "Extractos fenólicos de nuez pecanera inducen apoptosis y estrés oxidativo en células HepG2",
-      "headlineEn": "Pecan phenolic extracts induce apoptosis and oxidative stress in HepG2 cells",
-      "studyType": "Estudio preclínico in vitro",
+      "headlineEs": "Modelo clínico basado en ABT predice supervivencia en HCC irresecable tratado con TACE, bevacizumab y sintilimab",
+      "headlineEn": "ABT score-based clinical model predicts prognosis in unresectable HCC treated with TACE, bevacizumab and sintilimab",
+      "studyType": "Estudio retrospectivo multicéntrico",
+      "trialName": null,
+      "n": "156",
+      "primaryMetricLabelEs": "Supervivencia Global a 2 años (por grupos de riesgo ABT)",
+      "primaryMetricLabelEn": "2-year Overall Survival (by ABT risk groups)",
+      "arms": [
+        {
+          "name": "Grupo bajo riesgo (ABT)",
+          "value": "89.8%",
+          "months": 24,
+          "highlight": true
+        },
+        {
+          "name": "Grupo riesgo intermedio (ABT)",
+          "value": "43.7%",
+          "months": 24,
+          "highlight": false
+        },
+        {
+          "name": "Grupo alto riesgo (ABT)",
+          "value": "12.9%",
+          "months": 24,
+          "highlight": false
+        }
+      ],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "156 pacientes con carcinoma hepatocelular irresecable (uHCC) tratados con TACE + bevacizumab + sintilimab.",
+          "en": "156 unresectable hepatocellular carcinoma (uHCC) patients treated with TACE + bevacizumab + sintilimab."
+        },
+        {
+          "icon": "target",
+          "es": "El modelo ABT incluye la ratio fosfatasa alcalina a prealbúmina (APR), estadio BCLC-C y bilirrubina total (TBIL).",
+          "en": "The ABT model includes alkaline phosphatase to prealbumin ratio (APR), BCLC-C stage, and total bilirubin (TBIL)."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Excelente capacidad predictiva con un AUC de 0.823 en cohorte de entrenamiento y 0.828 en validación.",
+          "en": "Excellent predictive performance with AUC of 0.823 in training cohort and 0.828 in validation cohort."
+        }
+      ],
+      "bottomLineEs": "El modelo clínico ABT basado en APR, estadio BCLC y TBIL demuestra una estratificación de riesgo pronóstica robusta en pacientes con HCC irresecable tratados con terapia combinada T-B-S.",
+      "bottomLineEn": "The ABT clinical model based on APR, BCLC stage, and TBIL demonstrates robust prognostic risk stratification in unresectable HCC patients receiving T-B-S combination therapy.",
+      "relevance": "Emergente",
+      "pmid": "43208216",
+      "url": "https://doi.org/10.3389/fphar.2026.1756451",
+      "source": "Front Pharmacol",
+      "date": "2026",
+      "topicId": "hcc"
+    },
+    {
+      "tumorType": "Tumores neuroendocrinos (NET)",
+      "headlineEs": "Espectro cardiovascular y manejo clínico del feocromocitoma",
+      "headlineEn": "The Cardiovascular Spectrum and Clinical Management of Pheochromocytoma",
+      "studyType": "Revisión clínica",
       "trialName": null,
       "n": null,
-      "primaryMetricLabelEs": "Viabilidad celular (MTT 48h)",
-      "primaryMetricLabelEn": "Cell viability (48h MTT)",
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
       "arms": [],
       "hr": null,
       "pfs": null,
       "facts": [
         {
-          "icon": "flask",
-          "es": "Evaluación de extractos fenólicos acuosos de cáscara y cubierta verde de Carya illinoinensis.",
-          "en": "Evaluation of aqueous phenolic extracts from Carya illinoinensis nutshells and green husks."
-        },
-        {
           "icon": "dna",
-          "es": "Mecanismo basado en la alteración de la membrana plasmática, acumulación de ROS y apoptosis.",
-          "en": "Mechanism based on plasma membrane disruption, ROS accumulation, and apoptosis."
+          "es": "Aproximadamente el 25% de los feocromocitomas son hereditarios y requieren estudio genético.",
+          "en": "Approximately 25% of pheochromocytomas are hereditary and require genetic screening."
         },
         {
-          "icon": "shield-check",
-          "es": "Los extractos atenuaron la acumulación de ROS inducida por doxorrubicina en ensayos de co-tratamiento.",
-          "en": "Extracts attenuated doxorubicin-induced ROS accumulation in co-treatment assays."
+          "icon": "target",
+          "es": "Diagnóstico basado en la elevación de catecolaminas y metanefrinas, apoyado por imagen.",
+          "en": "Diagnosis based on elevated catecholamines and metanephrines, supported by imaging."
+        },
+        {
+          "icon": "pill",
+          "es": "La resección quirúrgica laparoscópica combinada con bloqueo alfa preoperatorio suele ser curativa.",
+          "en": "Laparoscopic surgical resection combined with preoperative alpha-blockade is often curative."
         }
       ],
-      "bottomLineEs": "Los extractos de subproductos de nuez pecanera muestran actividad citotóxica preclínica en células HepG2 mediante estrés oxidativo y daño de membrana.",
-      "bottomLineEn": "Pecan by-product extracts show preclinical cytotoxic activity in HepG2 cells via oxidative stress and membrane damage.",
-      "relevance": "Preclínico",
-      "pmid": "43200826",
-      "url": "https://doi.org/10.1002/cbf.70359",
-      "source": "Cell Biochem Funct",
-      "date": "2026-Dec",
-      "topicId": "hcc"
+      "bottomLineEs": "El reconocimiento temprano de los síntomas mediados por catecolaminas y el manejo multidisciplinario previenen complicaciones cardiovasculares fatales.",
+      "bottomLineEn": "Early recognition of catecholamine-mediated symptoms and multidisciplinary management prevent fatal cardiovascular complications.",
+      "relevance": "Práctica clínica",
+      "pmid": "43207183",
+      "url": "https://doi.org/10.1097/CRD.0000000000001585",
+      "source": "Cardiol Rev",
+      "date": "2026-Dec-18",
+      "topicId": "net"
     },
     {
       "tumorType": "Vías moleculares · KRAS",
-      "headlineEs": "Mutaciones concurrentes de KRAS G12V y BRAF V600E en adenocarcinoma ductal de páncreas",
-      "headlineEn": "Concurrent KRAS G12V and BRAF V600E Mutations in Pancreatic Ductal Adenocarcinoma",
-      "studyType": "Caso clínico",
+      "headlineEs": "Mapeo de fuentes mutacionales y presiones selectivas en colangiocarcinoma",
+      "headlineEn": "Mapping mutational sources and selective pressures in cholangiocarcinoma",
+      "studyType": "Análisis genómico / Secuenciación",
       "trialName": null,
-      "n": "1",
-      "primaryMetricLabelEs": "Supervivencia global",
-      "primaryMetricLabelEn": "Overall survival",
+      "n": "1205",
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
       "arms": [],
       "hr": null,
       "pfs": null,
       "facts": [
         {
           "icon": "users",
-          "es": "Varón de 65 años con adenocarcinoma ductal de páncreas estadio II",
-          "en": "65-year-old male with stage II pancreatic ductal adenocarcinoma"
+          "es": "Cohorte analizada de 1,205 tumores de vías biliares (intrahepático y otros).",
+          "en": "Cohort of 1,205 intrahepatic and other biliary tract tumors analyzed."
         },
         {
           "icon": "dna",
-          "es": "Mutaciones somáticas concurrentes de KRAS (G12V) y BRAF (V600E)",
-          "en": "Concurrent somatic KRAS (G12V) and BRAF (V600E) mutations"
+          "es": "Identificación de co-ocurrencia entre drivers canónicos (KRAS, BRAF, IDH1) y variantes raras.",
+          "en": "Identification of co-occurrence between canonical drivers (KRAS, BRAF, IDH1) and rarer variants."
         },
         {
-          "icon": "clock",
-          "es": "Supervivencia global de 34 meses sin quimioterapia adyuvante",
-          "en": "Overall survival of 34 months without adjuvant chemotherapy"
+          "icon": "target",
+          "es": "Firma mutacional asociada a quimioterapia vinculada específicamente a KRAS G12R.",
+          "en": "Chemotherapy-associated mutational signature linked specifically to KRAS G12R."
         }
       ],
-      "bottomLineEs": "La co-ocurrencia de mutaciones en KRAS y BRAF desafía el dogma de exclusividad mutua en la vía MAPK y resalta la necesidad de perfiles moleculares amplios.",
-      "bottomLineEn": "The co-occurrence of KRAS and BRAF mutations challenges the dogma of mutual exclusivity in the MAPK pathway and highlights the need for broader molecular profiling.",
+      "bottomLineEs": "El estudio define el panorama mutacional y selectivo del colangiocarcinoma, vinculando exposiciones exógenas con mutaciones oncogénicas específicas como KRAS G12R y ofreciendo bases para la estratificación de pacientes.",
+      "bottomLineEn": "The study defines the mutational and selective landscape of cholangiocarcinoma, linking exogenous exposures to specific oncogenic mutations such as KRAS G12R and providing a framework for patient stratification.",
       "relevance": "Emergente",
-      "pmid": "43199677",
-      "url": "https://doi.org/10.1007/s12029-026-01654-0",
-      "source": "J Gastrointest Cancer",
-      "date": "2026-Dec-16",
+      "pmid": "43204528",
+      "url": "https://doi.org/10.1371/journal.pgen.1012349",
+      "source": "PLoS Genet",
+      "date": "2026-Dec",
       "topicId": "kras"
     }
   ]
