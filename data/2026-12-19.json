@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T11:38:52.934Z",
+  "count": 5,
+  "cards": [
+    {
+      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
+      "headlineEs": "Oncología de precisión adaptativa longitudinal en el adenocarcinoma de páncreas",
+      "headlineEn": "Longitudinal adaptive precision oncology in pancreatic ductal adenocarcinoma",
+      "studyType": "Artículo de revisión / Perspectiva",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "target",
+          "es": "Enfoque longitudinal que integra datos clínicos y biológicos evolutivos para guiar el tratamiento.",
+          "en": "Longitudinal approach integrating evolving clinical and biological data to guide treatment."
+        },
+        {
+          "icon": "dna",
+          "es": "El ADN tumoral circulante (ctDNA) puede refinar la evaluación de riesgo residual.",
+          "en": "Circulating tumor DNA (ctDNA) can refine residual risk assessment."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "La mayoría de las adaptaciones basadas en biomarcadores siguen siendo de carácter investigacional.",
+          "en": "Most biomarker-triggered adaptations remain investigational."
+        }
+      ],
+      "bottomLineEs": "La oncología adaptativa en PDAC busca superar las limitaciones de la resecabilidad estática mediante terapias personalizadas guiadas por la evolución molecular y clínica.",
+      "bottomLineEn": "Adaptive oncology in PDAC aims to overcome static resectability limitations through personalized therapies guided by molecular and clinical evolution.",
+      "relevance": "Emergente",
+      "pmid": "43212144",
+      "url": "https://doi.org/10.1016/j.trecan.2026.11.008",
+      "source": "Trends Cancer",
+      "date": "2026-Dec-18",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Vía biliar (BTC)",
+      "headlineEs": "Stent biliar con hebra de yodo-125 más implantación intratumoral en colangiocarcinoma perihiliar irresecable",
+      "headlineEn": "Biliary stenting with iodine-125 seed strand plus intratumoral implantation in unresectable perihilar cholangiocarcinoma",
+      "studyType": "Estudio de cohorte retrospectivo",
+      "trialName": null,
+      "n": "49",
+      "primaryMetricLabelEs": "Mediana de Supervivencia Global",
+      "primaryMetricLabelEn": "Median Overall Survival",
+      "arms": [
+        {
+          "name": "Stent con hebra de 125I + Implantación intratumoral",
+          "value": "13.7 meses",
+          "months": 13.7,
+          "highlight": true
+        },
+        {
+          "name": "Stent con hebra de 125I sola",
+          "value": "10.5 meses",
+          "months": 10.5,
+          "highlight": false
+        }
+      ],
+      "hr": "0.486 (IC95% 0.240-0.985)",
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "49 pacientes con colangiocarcinoma perihiliar irresecable e ictericia obstructiva.",
+          "en": "49 patients with unresectable perihilar cholangiocarcinoma and obstructive jaundice."
+        },
+        {
+          "icon": "target",
+          "es": "La adición de implante intratumoral de 125I mejoró la tasa de respuesta objetiva y control local.",
+          "en": "Adding intratumoral 125I implantation improved objective response rate and local control."
+        },
+        {
+          "icon": "shield-check",
+          "es": "No se registraron eventos adversos relacionados con el procedimiento de grado ≥ 3.",
+          "en": "No grade ≥ 3 procedure-related adverse events were recorded."
+        }
+      ],
+      "bottomLineEs": "La adición de la implantación intratumoral de yodo-125 al stent biliar y tratamiento sistémico/locorregional se asoció con una menor obstrucción biliar recurrente y mayor supervivencia global.",
+      "bottomLineEn": "Adding intratumoral iodine-125 implantation to biliary stenting and systemic/locoregional therapy was associated with lower recurrent biliary obstruction and longer overall survival.",
+      "relevance": "Emergente",
+      "pmid": "43209107",
+      "url": "https://doi.org/10.1093/jjco/hyag234",
+      "source": "Jpn J Clin Oncol",
+      "date": "2026-Dec-17",
+      "topicId": "biliary"
+    },
+    {
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Señalización de gasderminas en el HCC asociado a MASH y resistencia a inmunoterapia",
+      "headlineEn": "Gasdermin signaling in MASH-associated HCC and immunotherapy resistance",
+      "studyType": "Revisión narrativa / Análisis mecanicista",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Papel de las gasderminas más allá de la piroptosis en el microambiente del MASH-HCC.",
+          "en": "Gasdermin roles beyond pyroptosis in the MASH-HCC microenvironment."
+        },
+        {
+          "icon": "target",
+          "es": "Gasdermina D media la liberación de IL-1β e IL-33 desde células estrelladas hepáticas senescentes.",
+          "en": "Gasdermin D mediates IL-1β and IL-33 release from senescent hepatic stellate cells."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Interacción de gasdermina E con PDK-1 promueve la reprogramación de macrófagos supresores.",
+          "en": "Gasdermin E interaction with PDK-1 promotes suppressive macrophage reprogramming."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "Los mecanismos contribuyen a nichos inmunosupresores y resistencia al bloqueo de puntos de control.",
+          "en": "Mechanisms contribute to immunosuppressive niches and checkpoint blockade resistance."
+        }
+      ],
+      "bottomLineEs": "La señalización de gasderminas en células estromales y mieloides promueve la inmunosupresión y la resistencia a la inmunoterapia en el HCC asociado a MASH.",
+      "bottomLineEn": "Gasdermin signaling in stromal and myeloid cells promotes immunosuppression and immunotherapy resistance in MASH-associated HCC.",
+      "relevance": "Emergente",
+      "pmid": "43213231",
+      "url": "https://doi.org/10.1080/1750743X.2026.2776900",
+      "source": "Immunotherapy",
+      "date": "2026-Dec-19",
+      "topicId": "hcc"
+    },
+    {
+      "tumorType": "Tumores neuroendocrinos (NET)",
+      "headlineEs": "Resultados a largo plazo tras el manejo endoscópico de los NET gástricos tipo 1",
+      "headlineEn": "Long-term outcomes after endoscopic management of type 1 gastric neuroendocrine tumours",
+      "studyType": "Estudio de cohorte retrospectivo",
+      "trialName": null,
+      "n": "20",
+      "primaryMetricLabelEs": "Resección completa (R0)",
+      "primaryMetricLabelEn": "Complete resection (R0)",
+      "arms": [
+        {
+          "name": "Endoscopic Management (R0 Resection)",
+          "value": "85%",
+          "months": null,
+          "highlight": true
+        }
+      ],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "20 pacientes analizados (65% mujeres, edad media 64.7 años) con NET gástrico tipo 1 G1.",
+          "en": "20 patients analyzed (65% female, mean age 64.7 years) with G1 type 1 gNET."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Resección endoscópica completa (R0) alcanzada en el 85% de los casos sin complicaciones.",
+          "en": "Complete (R0) endoscopic resection achieved in 85% of cases without complications."
+        },
+        {
+          "icon": "target",
+          "es": "Seguimiento mediano de 7.3 años sin metástasis ganglionares, a distancia ni mortalidad relacionada.",
+          "en": "Median follow-up of 7.3 years with no nodal, distant metastases, or tumour-related mortality."
+        }
+      ],
+      "bottomLineEs": "Los NET gástricos tipo 1 muestran un curso indolente; el manejo endoscópico es seguro y eficaz para lesiones bien seleccionadas.",
+      "bottomLineEn": "Type 1 gNET show an indolent clinical course; endoscopic management is safe and effective for well-selected lesions.",
+      "relevance": "Práctica clínica",
+      "pmid": "43212010",
+      "url": "https://doi.org/10.1016/j.cireng.2026.800447",
+      "source": "Cir Esp (Engl Ed)",
+      "date": "2026-Dec-18",
+      "topicId": "net"
+    },
+    {
+      "tumorType": "Vías moleculares · KRAS",
+      "headlineEs": "Análisis clinicogenómico y accionabilidad en cáncer de páncreas: cohorte GENIE BPC",
+      "headlineEn": "Clinicogenomic Analysis and Genomic Actionability in Pancreatic Cancer: Insights from GENIE BPC Cohort",
+      "studyType": "Estudio clinicogenómico de mundo real / Real-world clinicogenomic study",
+      "trialName": "AACR Project GENIE BPC",
+      "n": "1040",
+      "primaryMetricLabelEs": "Supervivencia global (SG) según estado de KRAS",
+      "primaryMetricLabelEn": "Overall Survival (OS) by KRAS status",
+      "arms": [
+        {
+          "name": "KRAS mutado / KRAS mutant",
+          "value": "14 meses / 14 mo",
+          "months": 14,
+          "highlight": false
+        },
+        {
+          "name": "KRAS salvaje / KRAS wt",
+          "value": "20 meses / 20 mo",
+          "months": 20,
+          "highlight": true
+        }
+      ],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "KRAS alterado en el 86% de los pacientes, coocurriendo frecuentemente con TP53 (76.3%).",
+          "en": "KRAS altered in 86% of patients, frequently co-occurring with TP53 (76.3%)."
+        },
+        {
+          "icon": "target",
+          "es": "Las mutaciones de TP53 y CDKN2A/B se asociaron significativamente con una menor supervivencia global.",
+          "en": "TP53 and CDKN2A/B mutations were significantly associated with shorter overall survival."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Los pacientes con mutaciones por deficiencia de recombinación homóloga (HRD) mostraron mayor SG (24 vs 14 meses).",
+          "en": "Patients with homologous recombination deficiency (HRD) mutations showed longer OS (24 vs 14 mo)."
+        }
+      ],
+      "bottomLineEs": "El análisis de datos de mundo real en 1040 pacientes con cáncer de páncreas confirma el impacto pronóstico negativo de las alteraciones en KRAS, TP53 y CDKN2A/B, destacando el beneficio en supervivencia asociado a variantes HRD.",
+      "bottomLineEn": "Real-world data analysis of 1040 pancreatic cancer patients confirms the negative prognostic impact of KRAS, TP53, and CDKN2A/B alterations, highlighting the survival benefit associated with HRD variants.",
+      "relevance": "Práctica clínica",
+      "pmid": "43212769",
+      "url": "https://doi.org/10.1158/2767-9764.CRC-26-0190",
+      "source": "Cancer Res Commun",
+      "date": "2026-Dec-18",
+      "topicId": "kras"
+    }
+  ]
+}
