@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T11:46:53.729Z",
+  "count": 5,
+  "cards": [
+    {
+      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
+      "headlineEs": "Interpretación de cambios en resonancia magnética seriada en IPMN de conducto secundario",
+      "headlineEn": "Interpreting Changes on Serial MRI in Branch-Duct Intraductal Papillary Mucinous Neoplasms",
+      "studyType": "Revisión narrativa crítica",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "shield-check",
+          "es": "Enfoque en IPMN de conducto secundario (BD-IPMN) no resecados y evaluados mediante resonancia magnética seriada.",
+          "en": "Focus on unresected branch-duct IPMNs evaluated via serial magnetic resonance imaging."
+        },
+        {
+          "icon": "target",
+          "es": "Se proponen tres preguntas clave: persistencia de cambios milimétricos, realce de proyecciones murales y relación de nuevas anomalías.",
+          "en": "Three key questions proposed: persistence of millimeter changes, enhancement of mural nodules, and relation of new abnormalities."
+        },
+        {
+          "icon": "clock",
+          "es": "La evidencia sobre radiómica y RM funcional para predecir cáncer futuro durante la vigilancia sigue siendo limitada.",
+          "en": "Evidence on radiomics and functional MRI for predicting future cancer during surveillance remains limited."
+        }
+      ],
+      "bottomLineEs": "Un enfoque de lectura estructurado basado en tres preguntas clínicas ayuda a guiar la vigilancia por imagen en IPMN de conducto secundario, requiriendo mayor validación.",
+      "bottomLineEn": "A structured reading approach based on three clinical questions helps guide imaging surveillance in branch-duct IPMNs, requiring further validation.",
+      "relevance": "Práctica clínica",
+      "pmid": "43217552",
+      "url": "https://doi.org/10.7759/cureus.121360",
+      "source": "Cureus",
+      "date": "2026-Dec",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Vía biliar (BTC)",
+      "headlineEs": "Desarrollo y validación de un nomograma pronóstico para cáncer hepático primario naive",
+      "headlineEn": "Development and validation of a prognostic nomogram for treatment-naive primary liver cancer",
+      "studyType": "Estudio de cohorte retrospectivo",
+      "trialName": null,
+      "n": "450",
+      "primaryMetricLabelEs": "Índice de concordancia (C-index)",
+      "primaryMetricLabelEn": "Concordance index (C-index)",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Incluyó 450 pacientes con cáncer hepático primario de nuevo diagnóstico y sin tratamiento previo.",
+          "en": "Included 450 newly diagnosed, treatment-naive primary liver cancer patients."
+        },
+        {
+          "icon": "target",
+          "es": "Identificó 7 factores pronósticos independientes incluyendo HBsAg, cirrosis, SII, GGT y tiempo de protrombina.",
+          "en": "Identified 7 independent prognostic factors including HBsAg, cirrhosis, SII, GGT, and prothrombin time."
+        },
+        {
+          "icon": "shield-check",
+          "es": "El nomograma mostró un C-index de 0.757 con excelente calibración para la supervivencia global a 1, 3 y 5 años.",
+          "en": "The nomogram showed a C-index of 0.757 with favorable calibration for 1-, 3-, and 5-year OS."
+        }
+      ],
+      "bottomLineEs": "El nuevo nomograma y sistema de estratificación de riesgo ofrecen una predicción de supervivencia fiable y útil para la toma de decisiones clínicas personalizadas en cáncer hepático primario.",
+      "bottomLineEn": "The novel nomogram and risk stratification system offer reliable and practical survival prediction for personalized clinical decision-making in primary liver cancer.",
+      "relevance": "Emergente",
+      "pmid": "43217556",
+      "url": "https://doi.org/10.2147/CMAR.S659138",
+      "source": "Cancer Manag Res",
+      "date": "2026",
+      "topicId": "biliary"
+    },
+    {
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Donafenib combinado con terapia arterial e inmunoterapia en CHC inicialmente irresecable",
+      "headlineEn": "Donafenib Combined with Arterially Directed Therapy and Immune Checkpoint Inhibition in Initially Unresectable HCC",
+      "studyType": "Estudio retrospectivo monocéntrico",
+      "trialName": null,
+      "n": "55",
+      "primaryMetricLabelEs": "Tasa de resecabilidad técnica",
+      "primaryMetricLabelEn": "Technical resectability rate",
+      "arms": [
+        {
+          "name": "Donafenib + Terapia Arterial + ICI",
+          "value": "64.7% resecabilidad técnica",
+          "months": null,
+          "highlight": true
+        }
+      ],
+      "hr": null,
+      "pfs": "27 vs 3 meses (resecables vs no resecables)",
+      "facts": [
+        {
+          "icon": "users",
+          "es": "55 pacientes incluidos, 51 evaluados post-tratamiento.",
+          "en": "55 patients included, 51 evaluated post-treatment."
+        },
+        {
+          "icon": "target",
+          "es": "Tasa de respuesta global (ORR) del 62.75% y tasa de control de enfermedad (DCR) del 90.20%.",
+          "en": "Objective response rate (ORR) of 62.75% and disease control rate (DCR) of 90.20%."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "Eventos adversos grado ≥3 en el 26.0% de los pacientes evaluados.",
+          "en": "Grade ≥3 adverse events occurred in 26.0% of evaluated patients."
+        },
+        {
+          "icon": "shield-check",
+          "es": "La enfermedad multifocal y la trombosis portal se asociaron al fracaso de conversión.",
+          "en": "Multifocal disease and portal vein tumor thrombus were associated with conversion failure."
+        }
+      ],
+      "bottomLineEs": "La terapia multimodal basada en donafenib muestra actividad de conversión en CHC irresecable, aunque la resecabilidad técnica no siempre se traduce en cirugía o beneficio directo en supervivencia libre de progresión ajustada.",
+      "bottomLineEn": "Donafenib-based multimodal therapy shows conversion activity in unresectable HCC, though technical resectability does not always translate to surgery or adjusted PFS benefit.",
+      "relevance": "Emergente",
+      "pmid": "43217549",
+      "url": "https://doi.org/10.2147/JHC.S659263",
+      "source": "J Hepatocell Carcinoma",
+      "date": "2026",
+      "topicId": "hcc"
+    },
+    {
+      "tumorType": "Tumores neuroendocrinos (NET)",
+      "headlineEs": "Plasmacitoma extramedular gástrico y tumor neuroendocrino duodenal sincrónicos: asociación rara y manejo",
+      "headlineEn": "Synchronous Gastric Extramedullary Plasmacytoma and Duodenal Neuroendocrine Tumour: Rare Association and Management",
+      "studyType": "Reporte de caso / Case Report",
+      "trialName": null,
+      "n": "1",
+      "primaryMetricLabelEs": "Supervisión a largo plazo / Long-term surveillance",
+      "primaryMetricLabelEn": "Long-term surveillance",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Varón de 54 años presentado con anemia por deficiencia de hierro.",
+          "en": "54-year-old male presented with iron-deficiency anaemia."
+        },
+        {
+          "icon": "dna",
+          "es": "Plasmacitoma gástrico (CD138+, restricción de cadena ligera kappa) y NET duodenal G1 (Ki-67 <3%).",
+          "en": "Gastric plasmacytoma (CD138+, kappa light-chain restriction) and G1 duodenal NET (Ki-67 <3%)."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Evaluación sistémica descartó mieloma múltiple; vigilancia multidisciplinaria sin evidencia de recurrencia.",
+          "en": "Systemic evaluation excluded multiple myeloma; multidisciplinary surveillance showed no recurrence."
+        }
+      ],
+      "bottomLineEs": "Las lesiones subepiteliales sincrónicas requieren diagnóstico histológico independiente, estadificación sistémica y seguimiento multidisciplinario personalizado.",
+      "bottomLineEn": "Synchronous subepithelial lesions require independent histopathological diagnosis, systemic staging, and tailored multidisciplinary follow-up.",
+      "relevance": "Práctica clínica",
+      "pmid": "43214860",
+      "url": "https://doi.org/10.12890/2026_007632",
+      "source": "Eur J Case Rep Intern Med",
+      "date": "2026",
+      "topicId": "net"
+    },
+    {
+      "tumorType": "Vías moleculares · KRAS",
+      "headlineEs": "Inteligencia artificial y métodos cuánticos aceleran el descubrimiento de inhibidores de KRAS",
+      "headlineEn": "AI and quantum methods accelerate KRAS inhibitor discovery",
+      "studyType": "Revisión / Perspectiva",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "KRAS activa las vías RAF-MEK-ERK y PI3K-AKT-mTOR promoviendo proliferación agresiva.",
+          "en": "KRAS activates RAF-MEK-ERK and PI3K-AKT-mTOR pathways promoting aggressive proliferation."
+        },
+        {
+          "icon": "target",
+          "es": "Los inhibidores de KRAS G12C (sotorasib, adagrasib) superaron la etiqueta de 'indrogable', pero persiste la resistencia.",
+          "en": "KRAS G12C inhibitors (sotorasib, adagrasib) overcame the 'undruggable' label, but resistance persists."
+        },
+        {
+          "icon": "pill",
+          "es": "Los modelos cuántico-clásicos híbridos generan compuestos experimentales prometedores contra variantes no-G12C.",
+          "en": "Hybrid quantum-classical models yield promising experimental compounds against non-G12C variants."
+        }
+      ],
+      "bottomLineEs": "La combinación de inteligencia artificial y computación cuántica ofrece un gran potencial para superar la resistencia y diseñar inhibidores selectivos para mutaciones complejas de KRAS, aunque persisten retos técnicos y experimentales.",
+      "bottomLineEn": "Combining AI and quantum computing offers high potential to overcome resistance and design selective inhibitors for complex KRAS mutations, though technical and experimental challenges remain.",
+      "relevance": "Emergente",
+      "pmid": "43211997",
+      "url": "https://doi.org/10.1016/j.ejps.2026.107753",
+      "source": "Eur J Pharm Sci",
+      "date": "2026-Dec-18",
+      "topicId": "kras"
+    }
+  ]
+}

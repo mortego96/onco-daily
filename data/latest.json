@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T11:38:52.934Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T11:46:53.729Z",
   "count": 5,
   "cards": [
     {
       "tumorType": "Páncreas · adenocarcinoma (PDAC)",
-      "headlineEs": "Oncología de precisión adaptativa longitudinal en el adenocarcinoma de páncreas",
-      "headlineEn": "Longitudinal adaptive precision oncology in pancreatic ductal adenocarcinoma",
-      "studyType": "Artículo de revisión / Perspectiva",
+      "headlineEs": "Interpretación de cambios en resonancia magnética seriada en IPMN de conducto secundario",
+      "headlineEn": "Interpreting Changes on Serial MRI in Branch-Duct Intraductal Papillary Mucinous Neoplasms",
+      "studyType": "Revisión narrativa crítica",
       "trialName": null,
       "n": null,
       "primaryMetricLabelEs": null,
@@ -17,217 +17,191 @@
       "pfs": null,
       "facts": [
         {
+          "icon": "shield-check",
+          "es": "Enfoque en IPMN de conducto secundario (BD-IPMN) no resecados y evaluados mediante resonancia magnética seriada.",
+          "en": "Focus on unresected branch-duct IPMNs evaluated via serial magnetic resonance imaging."
+        },
+        {
           "icon": "target",
-          "es": "Enfoque longitudinal que integra datos clínicos y biológicos evolutivos para guiar el tratamiento.",
-          "en": "Longitudinal approach integrating evolving clinical and biological data to guide treatment."
+          "es": "Se proponen tres preguntas clave: persistencia de cambios milimétricos, realce de proyecciones murales y relación de nuevas anomalías.",
+          "en": "Three key questions proposed: persistence of millimeter changes, enhancement of mural nodules, and relation of new abnormalities."
         },
         {
-          "icon": "dna",
-          "es": "El ADN tumoral circulante (ctDNA) puede refinar la evaluación de riesgo residual.",
-          "en": "Circulating tumor DNA (ctDNA) can refine residual risk assessment."
-        },
-        {
-          "icon": "alert-triangle",
-          "es": "La mayoría de las adaptaciones basadas en biomarcadores siguen siendo de carácter investigacional.",
-          "en": "Most biomarker-triggered adaptations remain investigational."
+          "icon": "clock",
+          "es": "La evidencia sobre radiómica y RM funcional para predecir cáncer futuro durante la vigilancia sigue siendo limitada.",
+          "en": "Evidence on radiomics and functional MRI for predicting future cancer during surveillance remains limited."
         }
       ],
-      "bottomLineEs": "La oncología adaptativa en PDAC busca superar las limitaciones de la resecabilidad estática mediante terapias personalizadas guiadas por la evolución molecular y clínica.",
-      "bottomLineEn": "Adaptive oncology in PDAC aims to overcome static resectability limitations through personalized therapies guided by molecular and clinical evolution.",
-      "relevance": "Emergente",
-      "pmid": "43212144",
-      "url": "https://doi.org/10.1016/j.trecan.2026.11.008",
-      "source": "Trends Cancer",
-      "date": "2026-Dec-18",
+      "bottomLineEs": "Un enfoque de lectura estructurado basado en tres preguntas clínicas ayuda a guiar la vigilancia por imagen en IPMN de conducto secundario, requiriendo mayor validación.",
+      "bottomLineEn": "A structured reading approach based on three clinical questions helps guide imaging surveillance in branch-duct IPMNs, requiring further validation.",
+      "relevance": "Práctica clínica",
+      "pmid": "43217552",
+      "url": "https://doi.org/10.7759/cureus.121360",
+      "source": "Cureus",
+      "date": "2026-Dec",
       "topicId": "pdac"
     },
     {
       "tumorType": "Vía biliar (BTC)",
-      "headlineEs": "Stent biliar con hebra de yodo-125 más implantación intratumoral en colangiocarcinoma perihiliar irresecable",
-      "headlineEn": "Biliary stenting with iodine-125 seed strand plus intratumoral implantation in unresectable perihilar cholangiocarcinoma",
+      "headlineEs": "Desarrollo y validación de un nomograma pronóstico para cáncer hepático primario naive",
+      "headlineEn": "Development and validation of a prognostic nomogram for treatment-naive primary liver cancer",
       "studyType": "Estudio de cohorte retrospectivo",
       "trialName": null,
-      "n": "49",
-      "primaryMetricLabelEs": "Mediana de Supervivencia Global",
-      "primaryMetricLabelEn": "Median Overall Survival",
-      "arms": [
-        {
-          "name": "Stent con hebra de 125I + Implantación intratumoral",
-          "value": "13.7 meses",
-          "months": 13.7,
-          "highlight": true
-        },
-        {
-          "name": "Stent con hebra de 125I sola",
-          "value": "10.5 meses",
-          "months": 10.5,
-          "highlight": false
-        }
-      ],
-      "hr": "0.486 (IC95% 0.240-0.985)",
-      "pfs": null,
-      "facts": [
-        {
-          "icon": "users",
-          "es": "49 pacientes con colangiocarcinoma perihiliar irresecable e ictericia obstructiva.",
-          "en": "49 patients with unresectable perihilar cholangiocarcinoma and obstructive jaundice."
-        },
-        {
-          "icon": "target",
-          "es": "La adición de implante intratumoral de 125I mejoró la tasa de respuesta objetiva y control local.",
-          "en": "Adding intratumoral 125I implantation improved objective response rate and local control."
-        },
-        {
-          "icon": "shield-check",
-          "es": "No se registraron eventos adversos relacionados con el procedimiento de grado ≥ 3.",
-          "en": "No grade ≥ 3 procedure-related adverse events were recorded."
-        }
-      ],
-      "bottomLineEs": "La adición de la implantación intratumoral de yodo-125 al stent biliar y tratamiento sistémico/locorregional se asoció con una menor obstrucción biliar recurrente y mayor supervivencia global.",
-      "bottomLineEn": "Adding intratumoral iodine-125 implantation to biliary stenting and systemic/locoregional therapy was associated with lower recurrent biliary obstruction and longer overall survival.",
-      "relevance": "Emergente",
-      "pmid": "43209107",
-      "url": "https://doi.org/10.1093/jjco/hyag234",
-      "source": "Jpn J Clin Oncol",
-      "date": "2026-Dec-17",
-      "topicId": "biliary"
-    },
-    {
-      "tumorType": "Hepatocarcinoma (HCC)",
-      "headlineEs": "Señalización de gasderminas en el HCC asociado a MASH y resistencia a inmunoterapia",
-      "headlineEn": "Gasdermin signaling in MASH-associated HCC and immunotherapy resistance",
-      "studyType": "Revisión narrativa / Análisis mecanicista",
-      "trialName": null,
-      "n": null,
-      "primaryMetricLabelEs": null,
-      "primaryMetricLabelEn": null,
+      "n": "450",
+      "primaryMetricLabelEs": "Índice de concordancia (C-index)",
+      "primaryMetricLabelEn": "Concordance index (C-index)",
       "arms": [],
       "hr": null,
       "pfs": null,
       "facts": [
         {
-          "icon": "dna",
-          "es": "Papel de las gasderminas más allá de la piroptosis en el microambiente del MASH-HCC.",
-          "en": "Gasdermin roles beyond pyroptosis in the MASH-HCC microenvironment."
+          "icon": "users",
+          "es": "Incluyó 450 pacientes con cáncer hepático primario de nuevo diagnóstico y sin tratamiento previo.",
+          "en": "Included 450 newly diagnosed, treatment-naive primary liver cancer patients."
         },
         {
           "icon": "target",
-          "es": "Gasdermina D media la liberación de IL-1β e IL-33 desde células estrelladas hepáticas senescentes.",
-          "en": "Gasdermin D mediates IL-1β and IL-33 release from senescent hepatic stellate cells."
+          "es": "Identificó 7 factores pronósticos independientes incluyendo HBsAg, cirrosis, SII, GGT y tiempo de protrombina.",
+          "en": "Identified 7 independent prognostic factors including HBsAg, cirrhosis, SII, GGT, and prothrombin time."
         },
         {
           "icon": "shield-check",
-          "es": "Interacción de gasdermina E con PDK-1 promueve la reprogramación de macrófagos supresores.",
-          "en": "Gasdermin E interaction with PDK-1 promotes suppressive macrophage reprogramming."
-        },
-        {
-          "icon": "alert-triangle",
-          "es": "Los mecanismos contribuyen a nichos inmunosupresores y resistencia al bloqueo de puntos de control.",
-          "en": "Mechanisms contribute to immunosuppressive niches and checkpoint blockade resistance."
+          "es": "El nomograma mostró un C-index de 0.757 con excelente calibración para la supervivencia global a 1, 3 y 5 años.",
+          "en": "The nomogram showed a C-index of 0.757 with favorable calibration for 1-, 3-, and 5-year OS."
         }
       ],
-      "bottomLineEs": "La señalización de gasderminas en células estromales y mieloides promueve la inmunosupresión y la resistencia a la inmunoterapia en el HCC asociado a MASH.",
-      "bottomLineEn": "Gasdermin signaling in stromal and myeloid cells promotes immunosuppression and immunotherapy resistance in MASH-associated HCC.",
+      "bottomLineEs": "El nuevo nomograma y sistema de estratificación de riesgo ofrecen una predicción de supervivencia fiable y útil para la toma de decisiones clínicas personalizadas en cáncer hepático primario.",
+      "bottomLineEn": "The novel nomogram and risk stratification system offer reliable and practical survival prediction for personalized clinical decision-making in primary liver cancer.",
       "relevance": "Emergente",
-      "pmid": "43213231",
-      "url": "https://doi.org/10.1080/1750743X.2026.2776900",
-      "source": "Immunotherapy",
-      "date": "2026-Dec-19",
-      "topicId": "hcc"
+      "pmid": "43217556",
+      "url": "https://doi.org/10.2147/CMAR.S659138",
+      "source": "Cancer Manag Res",
+      "date": "2026",
+      "topicId": "biliary"
     },
     {
-      "tumorType": "Tumores neuroendocrinos (NET)",
-      "headlineEs": "Resultados a largo plazo tras el manejo endoscópico de los NET gástricos tipo 1",
-      "headlineEn": "Long-term outcomes after endoscopic management of type 1 gastric neuroendocrine tumours",
-      "studyType": "Estudio de cohorte retrospectivo",
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Donafenib combinado con terapia arterial e inmunoterapia en CHC inicialmente irresecable",
+      "headlineEn": "Donafenib Combined with Arterially Directed Therapy and Immune Checkpoint Inhibition in Initially Unresectable HCC",
+      "studyType": "Estudio retrospectivo monocéntrico",
       "trialName": null,
-      "n": "20",
-      "primaryMetricLabelEs": "Resección completa (R0)",
-      "primaryMetricLabelEn": "Complete resection (R0)",
+      "n": "55",
+      "primaryMetricLabelEs": "Tasa de resecabilidad técnica",
+      "primaryMetricLabelEn": "Technical resectability rate",
       "arms": [
         {
-          "name": "Endoscopic Management (R0 Resection)",
-          "value": "85%",
+          "name": "Donafenib + Terapia Arterial + ICI",
+          "value": "64.7% resecabilidad técnica",
           "months": null,
           "highlight": true
         }
       ],
       "hr": null,
+      "pfs": "27 vs 3 meses (resecables vs no resecables)",
+      "facts": [
+        {
+          "icon": "users",
+          "es": "55 pacientes incluidos, 51 evaluados post-tratamiento.",
+          "en": "55 patients included, 51 evaluated post-treatment."
+        },
+        {
+          "icon": "target",
+          "es": "Tasa de respuesta global (ORR) del 62.75% y tasa de control de enfermedad (DCR) del 90.20%.",
+          "en": "Objective response rate (ORR) of 62.75% and disease control rate (DCR) of 90.20%."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "Eventos adversos grado ≥3 en el 26.0% de los pacientes evaluados.",
+          "en": "Grade ≥3 adverse events occurred in 26.0% of evaluated patients."
+        },
+        {
+          "icon": "shield-check",
+          "es": "La enfermedad multifocal y la trombosis portal se asociaron al fracaso de conversión.",
+          "en": "Multifocal disease and portal vein tumor thrombus were associated with conversion failure."
+        }
+      ],
+      "bottomLineEs": "La terapia multimodal basada en donafenib muestra actividad de conversión en CHC irresecable, aunque la resecabilidad técnica no siempre se traduce en cirugía o beneficio directo en supervivencia libre de progresión ajustada.",
+      "bottomLineEn": "Donafenib-based multimodal therapy shows conversion activity in unresectable HCC, though technical resectability does not always translate to surgery or adjusted PFS benefit.",
+      "relevance": "Emergente",
+      "pmid": "43217549",
+      "url": "https://doi.org/10.2147/JHC.S659263",
+      "source": "J Hepatocell Carcinoma",
+      "date": "2026",
+      "topicId": "hcc"
+    },
+    {
+      "tumorType": "Tumores neuroendocrinos (NET)",
+      "headlineEs": "Plasmacitoma extramedular gástrico y tumor neuroendocrino duodenal sincrónicos: asociación rara y manejo",
+      "headlineEn": "Synchronous Gastric Extramedullary Plasmacytoma and Duodenal Neuroendocrine Tumour: Rare Association and Management",
+      "studyType": "Reporte de caso / Case Report",
+      "trialName": null,
+      "n": "1",
+      "primaryMetricLabelEs": "Supervisión a largo plazo / Long-term surveillance",
+      "primaryMetricLabelEn": "Long-term surveillance",
+      "arms": [],
+      "hr": null,
       "pfs": null,
       "facts": [
         {
           "icon": "users",
-          "es": "20 pacientes analizados (65% mujeres, edad media 64.7 años) con NET gástrico tipo 1 G1.",
-          "en": "20 patients analyzed (65% female, mean age 64.7 years) with G1 type 1 gNET."
+          "es": "Varón de 54 años presentado con anemia por deficiencia de hierro.",
+          "en": "54-year-old male presented with iron-deficiency anaemia."
+        },
+        {
+          "icon": "dna",
+          "es": "Plasmacitoma gástrico (CD138+, restricción de cadena ligera kappa) y NET duodenal G1 (Ki-67 <3%).",
+          "en": "Gastric plasmacytoma (CD138+, kappa light-chain restriction) and G1 duodenal NET (Ki-67 <3%)."
         },
         {
           "icon": "shield-check",
-          "es": "Resección endoscópica completa (R0) alcanzada en el 85% de los casos sin complicaciones.",
-          "en": "Complete (R0) endoscopic resection achieved in 85% of cases without complications."
-        },
-        {
-          "icon": "target",
-          "es": "Seguimiento mediano de 7.3 años sin metástasis ganglionares, a distancia ni mortalidad relacionada.",
-          "en": "Median follow-up of 7.3 years with no nodal, distant metastases, or tumour-related mortality."
+          "es": "Evaluación sistémica descartó mieloma múltiple; vigilancia multidisciplinaria sin evidencia de recurrencia.",
+          "en": "Systemic evaluation excluded multiple myeloma; multidisciplinary surveillance showed no recurrence."
         }
       ],
-      "bottomLineEs": "Los NET gástricos tipo 1 muestran un curso indolente; el manejo endoscópico es seguro y eficaz para lesiones bien seleccionadas.",
-      "bottomLineEn": "Type 1 gNET show an indolent clinical course; endoscopic management is safe and effective for well-selected lesions.",
+      "bottomLineEs": "Las lesiones subepiteliales sincrónicas requieren diagnóstico histológico independiente, estadificación sistémica y seguimiento multidisciplinario personalizado.",
+      "bottomLineEn": "Synchronous subepithelial lesions require independent histopathological diagnosis, systemic staging, and tailored multidisciplinary follow-up.",
       "relevance": "Práctica clínica",
-      "pmid": "43212010",
-      "url": "https://doi.org/10.1016/j.cireng.2026.800447",
-      "source": "Cir Esp (Engl Ed)",
-      "date": "2026-Dec-18",
+      "pmid": "43214860",
+      "url": "https://doi.org/10.12890/2026_007632",
+      "source": "Eur J Case Rep Intern Med",
+      "date": "2026",
       "topicId": "net"
     },
     {
       "tumorType": "Vías moleculares · KRAS",
-      "headlineEs": "Análisis clinicogenómico y accionabilidad en cáncer de páncreas: cohorte GENIE BPC",
-      "headlineEn": "Clinicogenomic Analysis and Genomic Actionability in Pancreatic Cancer: Insights from GENIE BPC Cohort",
-      "studyType": "Estudio clinicogenómico de mundo real / Real-world clinicogenomic study",
-      "trialName": "AACR Project GENIE BPC",
-      "n": "1040",
-      "primaryMetricLabelEs": "Supervivencia global (SG) según estado de KRAS",
-      "primaryMetricLabelEn": "Overall Survival (OS) by KRAS status",
-      "arms": [
-        {
-          "name": "KRAS mutado / KRAS mutant",
-          "value": "14 meses / 14 mo",
-          "months": 14,
-          "highlight": false
-        },
-        {
-          "name": "KRAS salvaje / KRAS wt",
-          "value": "20 meses / 20 mo",
-          "months": 20,
-          "highlight": true
-        }
-      ],
+      "headlineEs": "Inteligencia artificial y métodos cuánticos aceleran el descubrimiento de inhibidores de KRAS",
+      "headlineEn": "AI and quantum methods accelerate KRAS inhibitor discovery",
+      "studyType": "Revisión / Perspectiva",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
       "hr": null,
       "pfs": null,
       "facts": [
         {
           "icon": "dna",
-          "es": "KRAS alterado en el 86% de los pacientes, coocurriendo frecuentemente con TP53 (76.3%).",
-          "en": "KRAS altered in 86% of patients, frequently co-occurring with TP53 (76.3%)."
+          "es": "KRAS activa las vías RAF-MEK-ERK y PI3K-AKT-mTOR promoviendo proliferación agresiva.",
+          "en": "KRAS activates RAF-MEK-ERK and PI3K-AKT-mTOR pathways promoting aggressive proliferation."
         },
         {
           "icon": "target",
-          "es": "Las mutaciones de TP53 y CDKN2A/B se asociaron significativamente con una menor supervivencia global.",
-          "en": "TP53 and CDKN2A/B mutations were significantly associated with shorter overall survival."
+          "es": "Los inhibidores de KRAS G12C (sotorasib, adagrasib) superaron la etiqueta de 'indrogable', pero persiste la resistencia.",
+          "en": "KRAS G12C inhibitors (sotorasib, adagrasib) overcame the 'undruggable' label, but resistance persists."
         },
         {
-          "icon": "shield-check",
-          "es": "Los pacientes con mutaciones por deficiencia de recombinación homóloga (HRD) mostraron mayor SG (24 vs 14 meses).",
-          "en": "Patients with homologous recombination deficiency (HRD) mutations showed longer OS (24 vs 14 mo)."
+          "icon": "pill",
+          "es": "Los modelos cuántico-clásicos híbridos generan compuestos experimentales prometedores contra variantes no-G12C.",
+          "en": "Hybrid quantum-classical models yield promising experimental compounds against non-G12C variants."
         }
       ],
-      "bottomLineEs": "El análisis de datos de mundo real en 1040 pacientes con cáncer de páncreas confirma el impacto pronóstico negativo de las alteraciones en KRAS, TP53 y CDKN2A/B, destacando el beneficio en supervivencia asociado a variantes HRD.",
-      "bottomLineEn": "Real-world data analysis of 1040 pancreatic cancer patients confirms the negative prognostic impact of KRAS, TP53, and CDKN2A/B alterations, highlighting the survival benefit associated with HRD variants.",
-      "relevance": "Práctica clínica",
-      "pmid": "43212769",
-      "url": "https://doi.org/10.1158/2767-9764.CRC-26-0190",
-      "source": "Cancer Res Commun",
+      "bottomLineEs": "La combinación de inteligencia artificial y computación cuántica ofrece un gran potencial para superar la resistencia y diseñar inhibidores selectivos para mutaciones complejas de KRAS, aunque persisten retos técnicos y experimentales.",
+      "bottomLineEn": "Combining AI and quantum computing offers high potential to overcome resistance and design selective inhibitors for complex KRAS mutations, though technical and experimental challenges remain.",
+      "relevance": "Emergente",
+      "pmid": "43211997",
+      "url": "https://doi.org/10.1016/j.ejps.2026.107753",
+      "source": "Eur J Pharm Sci",
       "date": "2026-Dec-18",
       "topicId": "kras"
     }
