@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T14:32:39.636Z",
+  "count": 1,
+  "cards": [
+    {
+      "tumorType": "Tumores neuroendocrinos (NET)",
+      "headlineEs": "DLL3 como diana terapéutica prometedora en carcinomas neuroendocrinos extrapulmonares",
+      "headlineEn": "DLL3 as a promising therapeutic target in extrapulmonary neuroendocrine carcinomas",
+      "studyType": "Revisión clínica",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "DLL3 se expresa ampliamente en epNEC.",
+          "en": "DLL3 is widely expressed in epNEC."
+        },
+        {
+          "icon": "target",
+          "es": "Las terapias dirigidas contra DLL3 incluyen anticuerpos conjugados (ADCs) y biespecíficos secuestradores de linfocitos T.",
+          "en": "DLL3-targeted therapies include ADCs and T-cell engagers (TcEs)."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "Existen desafíos como la falta de estandarización en la medición de DLL3 y la baja inclusión en ensayos clínicos.",
+          "en": "Challenges include lack of standardized DLL3 testing and low clinical trial accrual."
+        }
+      ],
+      "bottomLineEs": "DLL3 surge como una diana terapéutica viable para epNEC mediante nuevas modalidades como ADCs y biespecíficos, aunque se requiere investigación colaborativa.",
+      "bottomLineEn": "DLL3 emerges as a viable therapeutic target for epNEC using novel modalities like ADCs and TcEs, though collaborative research is needed.",
+      "relevance": "Emergente",
+      "pmid": "43198441",
+      "url": "https://doi.org/10.1016/j.ctrv.2026.103255",
+      "source": "Cancer Treat Rev",
+      "date": "2026-Dec-10",
+      "topicId": "net"
+    }
+  ]
+}
