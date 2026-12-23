@@ -1,191 +1,13 @@
 {
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T13:40:49.716Z",
-  "count": 5,
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T13:18:21.334Z",
+  "count": 4,
   "cards": [
     {
-      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
-      "headlineEs": "Inmunofenotipado de cuatro marcadores en biopsias por USE-PAAF para subtipificación pronóstica del PDAC metastásico",
-      "headlineEn": "Four-marker immunophenotyping in EUS-FNAB biopsies for prognostic subtyping of metastatic PDAC",
-      "studyType": "Estudio de cohorte prospectivo",
-      "trialName": null,
-      "n": "160",
-      "primaryMetricLabelEs": "Mediana de supervivencia global (OS)",
-      "primaryMetricLabelEn": "Median overall survival (OS)",
-      "arms": [
-        {
-          "name": "Clasificación clásica",
-          "value": "10.5 meses",
-          "months": 10.5,
-          "highlight": true
-        },
-        {
-          "name": "Clasificación transicional",
-          "value": "8.5 meses",
-          "months": 8.5,
-          "highlight": false
-        },
-        {
-          "name": "Clasificación basal",
-          "value": "6.0 meses",
-          "months": 6,
-          "highlight": false
-        }
-      ],
-      "hr": "2.09 (Basal vs Clásico para OS)",
-      "pfs": "6.2 meses (Clásico), 4.2 meses (Transicional), 2.8 meses (Basal)",
-      "facts": [
-        {
-          "icon": "dna",
-          "es": "Clasificador inmunohistoquímico de 4 marcadores: GATA6, HNF4α, KRT17 y CK5/6.",
-          "en": "Four-marker immunohistochemical classifier: GATA6, HNF4α, KRT17, and CK5/6."
-        },
-        {
-          "icon": "users",
-          "es": "Cohorte prospectiva de 160 pacientes con adenocarcinoma ductal de páncreas metastásico de novo.",
-          "en": "Prospective cohort of 160 patients with de novo metastatic pancreatic ductal adenocarcinoma."
-        },
-        {
-          "icon": "target",
-          "es": "El subtipo basal se asoció con metástasis multisitio y peor respuesta al tratamiento.",
-          "en": "Basal-like subtype associated with multisite metastasis and poorer treatment response."
-        },
-        {
-          "icon": "shield-check",
-          "es": "Aplicable y reproducible en muestras tisulares derivadas de PAAF guiada por ecoendoscopia (EUS-FNAB).",
-          "en": "Applicable and reproducible in EUS-FNAB derived tissue samples."
-        }
-      ],
-      "bottomLineEs": "El inmunofenotipado de cuatro marcadores mediante PAAF por ecoendoscopia permite identificar subtipos moleculares pronósticos en el PDAC metastásico, asociándose el fenotipo basal a una supervivencia significativamente menor.",
-      "bottomLineEn": "Four-marker immunophenotyping via EUS-FNAB identifies prognostic molecular subtypes in metastatic PDAC, with the basal-like phenotype associated with significantly shorter survival.",
-      "relevance": "Emergente",
-      "pmid": "43224915",
-      "url": "https://doi.org/10.1002/dc.70241",
-      "source": "Diagn Cytopathol",
-      "date": "2026-Dec-21",
-      "topicId": "pdac"
-    },
-    {
       "tumorType": "Vía biliar (BTC)",
-      "headlineEs": "La integración temprana de cuidados paliativos mejora la calidad de vida y reduce síntomas en cáncer HPB",
-      "headlineEn": "Early integrated palliative care improves quality of life and reduces symptom burden in HPB cancer",
-      "studyType": "Ensayos clínicos aleatorizados (RCT)",
-      "trialName": null,
-      "n": "270",
-      "primaryMetricLabelEs": "Puntuación de distrés por síntomas (TSDS)",
-      "primaryMetricLabelEn": "Total Symptom Distress Score (TSDS)",
-      "arms": [
-        {
-          "name": "Cuidados paliativos tempranos integrados",
-          "nameEn": "Early integrated palliative care",
-          "value": "TSDS bajó de 28.4 a 17.4",
-          "months": 2,
-          "highlight": true
-        },
-        {
-          "name": "Tratamiento estándar (paliativos a petición)",
-          "nameEn": "Standard treatment (on-demand palliative care)",
-          "value": "TSDS sin cambios significativos (31.4 a 30.4)",
-          "months": 2,
-          "highlight": false
-        }
-      ],
-      "hr": null,
-      "pfs": null,
-      "facts": [
-        {
-          "icon": "users",
-          "es": "270 adultos con cáncer hepatobiliopancreático de nuevo diagnóstico en India.",
-          "en": "270 adults with newly diagnosed hepato-pancreato-biliary cancer in India."
-        },
-        {
-          "icon": "target",
-          "es": "Mejora significativa en calidad de vida global y reducción del distrés de síntomas a los 2 meses.",
-          "en": "Significant improvement in global quality of life and reduction in symptom distress at 2 months."
-        },
-        {
-          "icon": "shield-check",
-          "es": "Preservación de la función física con el modelo integrado frente al deterioro en el grupo control.",
-          "en": "Preservation of physical functioning with the integrated model versus decline in the control group."
-        }
-      ],
-      "bottomLineEs": "La integración temprana de cuidados paliativos junto con el tratamiento estándar en tumores hepatobiliopancreáticos proporciona beneficios sostenidos en la calidad de vida y el control de síntomas, apoyando su implementación desde el diagnóstico.",
-      "bottomLineEn": "Early integration of palliative care alongside standard treatment in hepato-pancreato-biliary cancers yields sustained benefits in quality of life and symptom control, supporting its implementation from diagnosis.",
-      "relevance": "Práctica clínica",
-      "pmid": "43223675",
-      "url": "https://doi.org/10.1136/spcare-2026-006711",
-      "source": "BMJ Support Palliat Care",
-      "date": "2026-Dec-21",
-      "topicId": "biliary"
-    },
-    {
-      "tumorType": "Hepatocarcinoma (HCC)",
-      "headlineEs": "Incidencia y factores de riesgo asociados de carcinoma hepatocelular en personas con VIH: revisión sistemática y metaanálisis",
-      "headlineEn": "Incidence and Associated Risk Factors of Hepatocellular Carcinoma in People With HIV: A Systematic Review and Meta-analysis",
-      "studyType": "Meta-análisis / Systematic Review",
-      "trialName": null,
-      "n": "153071",
-      "primaryMetricLabelEs": "Incidencia global de HCC (por 1000 años-persona)",
-      "primaryMetricLabelEn": "Global HCC incidence (per 1000 person-years)",
-      "arms": [
-        {
-          "name": "VIH monoinfección / HIV monoinfection",
-          "value": "0.12 / 1000 PY",
-          "months": null,
-          "highlight": false
-        },
-        {
-          "name": "HCV coinfección / HCV coinfection",
-          "value": "1.72 / 1000 PY",
-          "months": null,
-          "highlight": false
-        },
-        {
-          "name": "HBV coinfección / HBV coinfection",
-          "value": "2.01 / 1000 PY",
-          "months": null,
-          "highlight": false
-        },
-        {
-          "name": "Infección triple / Triple infection",
-          "value": "4.52 / 1000 PY",
-          "months": null,
-          "highlight": false
-        }
-      ],
-      "hr": null,
-      "pfs": null,
-      "facts": [
-        {
-          "icon": "users",
-          "es": "Incluyó 13 estudios con 153 071 personas con VIH y 855 casos de HCC.",
-          "en": "Included 13 studies comprising 153,071 people with HIV and 855 HCC cases."
-        },
-        {
-          "icon": "target",
-          "es": "La cirrosis relacionada con VHC confirió el mayor riesgo (15.40 por 1000 años-persona).",
-          "en": "HCV-related cirrhosis conferred the highest risk (15.40 per 1000 person-years)."
-        },
-        {
-          "icon": "dna",
-          "es": "La enfermedad hepática asociada a disfunción metabólica (MASLD) aumentó la incidencia de HCC (1.70 por 1000 años-persona).",
-          "en": "MASLD was associated with elevated HCC incidence (1.70 per 1000 person-years)."
-        }
-      ],
-      "bottomLineEs": "El riesgo de HCC en personas con VIH está impulsado por la enfermedad hepática subyacente (hepatitis víricas, MASLD y cirrosis) más que por el VIH en sí, respaldando estrategias de vigilancia basadas en el fenotipo.",
-      "bottomLineEn": "HCC risk in people with HIV is driven by underlying liver disease rather than HIV itself, supporting phenotype-based surveillance strategies.",
-      "relevance": "Práctica clínica",
-      "pmid": "43225570",
-      "url": "https://doi.org/10.1093/ofid/ofag811",
-      "source": "Open Forum Infect Dis",
-      "date": "2026-Dec",
-      "topicId": "hcc"
-    },
-    {
-      "tumorType": "Tumores neuroendocrinos (NET)",
-      "headlineEs": "La imagen por razón redox óptica (ORR) distingue los márgenes tumorales en PanNETs ex-vivo",
-      "headlineEn": "Optical redox ratio (ORR) imaging distinguishes tumor margins in PanNETs ex-vivo",
-      "studyType": "Estudio piloto / Preclínico",
+      "headlineEs": "Revisión práctica sobre vigilancia endoscópica en colangitis esclerosante primaria con enfermedad inflamatoria intestinal",
+      "headlineEn": "Practical review on endoscopic surveillance in primary sclerosing cholangitis with inflammatory bowel disease",
+      "studyType": "Revisión narrativa estructurada / Structured Narrative Review",
       "trialName": null,
       "n": null,
       "primaryMetricLabelEs": null,
@@ -195,66 +17,142 @@
       "pfs": null,
       "facts": [
         {
+          "icon": "users",
+          "es": "Población: pacientes con colangitis esclerosante primaria y enfermedad inflamatoria intestinal (PSC-IBD).",
+          "en": "Population: patients with primary sclerosing cholangitis and inflammatory bowel disease (PSC-IBD)."
+        },
+        {
           "icon": "target",
-          "es": "Modelo xenoinjerto en ratones utilizando células tumorales humanas BON-1 de PanNET.",
-          "en": "Xenograft mouse model using human BON-1 PanNET tumor cells."
+          "es": "La vigilancia colorrectal presenta la mejor relación beneficio-riesgo en PSC-IBD.",
+          "en": "Colorectal surveillance demonstrates the clearest benefit-to-risk ratio in PSC-IBD."
         },
         {
-          "icon": "dna",
-          "es": "Evaluación de la razón redox óptica (ORR) definida como NADH/FAD mediante imagen multifotónica sin tinciones.",
-          "en": "Evaluation of optical redox ratio (ORR) defined as NADH/FAD using label-free multiphoton imaging."
-        },
-        {
-          "icon": "shield-check",
-          "es": "Identificación exitosa de márgenes en tejido fresco; la fijación tisular impide notablemente su diferenciación.",
-          "en": "Successful margin identification in fresh tissue; tissue fixation notably impairs differentiation."
+          "icon": "alert-triangle",
+          "es": "La adquisición de tejido durante la CPRE sigue siendo el punto más débil para descartar malignidad biliar.",
+          "en": "Tissue acquisition during ERCP remains the weakest link in excluding biliary malignancy."
         }
       ],
-      "bottomLineEs": "La imagen por razón redox óptica (ORR) en tejido fresco muestra potencial para definir intraoperatoriamente los márgenes en tumores neuroendocrinos pancreáticos (PanNET).",
-      "bottomLineEn": "Optical redox ratio (ORR) imaging in fresh tissue shows potential for intraoperative margin definition in pancreatic neuroendocrine tumors (PanNETs).",
-      "relevance": "Preclínico",
-      "pmid": "43225890",
-      "url": "https://doi.org/10.1117/1.BIOS.3.4.045006",
-      "source": "Biophotonics Discov",
-      "date": "2026-Oct",
-      "topicId": "net"
+      "bottomLineEs": "En PSC-IBD, se debe priorizar la vigilancia colorrectal y usar la CPRE de forma terapéutica más que diagnóstica, reconociendo que la vigilancia biliar actual es una estrategia de espera.",
+      "bottomLineEn": "In PSC-IBD, colorectal surveillance should be prioritized and ERCP applied therapeutically rather than diagnostically, recognizing current biliary surveillance as a holding strategy.",
+      "relevance": "Práctica clínica",
+      "pmid": "43229803",
+      "url": "https://doi.org/10.7759/cureus.120066",
+      "source": "Cureus",
+      "date": "2026-Nov",
+      "topicId": "biliary"
     },
     {
-      "tumorType": "Vías moleculares · KRAS",
-      "headlineEs": "Inmortalización de células ductales pancreáticas primarias mediante edición génica combinatorial dirigida por CRISPR/Cas9",
-      "headlineEn": "Immortalization of primary pancreatic ductal cells via combinatorial CRISPR/Cas9 targeted gene editing",
-      "studyType": "Estudio preclínico in vitro",
-      "trialName": null,
-      "n": "6 líneas celulares (de 3 pacientes)",
-      "primaryMetricLabelEs": "Eficiencia NHEJ",
-      "primaryMetricLabelEn": "NHEJ efficiency",
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Clasificación multiómica y firma de aprendizaje automático para el pronóstico y perfil inmune en HCC",
+      "headlineEn": "Multi-omics classification and machine learning prognostic signature for HCC immune profiles",
+      "studyType": "Análisis multiómico y bioinformático",
+      "trialName": "TCGA-LIHC & Validation Cohorts",
+      "n": "TCGA + 10 cohorts",
+      "primaryMetricLabelEs": "Índice C promedio",
+      "primaryMetricLabelEn": "Average C-index",
       "arms": [],
       "hr": null,
       "pfs": null,
       "facts": [
         {
           "icon": "dna",
-          "es": "Vectors multiplexados dirigidos a genes impulsores clave (KRAS, CDKN2A, TP53, SMAD4) mediante Golden Gate assembly.",
-          "en": "Multiplexed vectors targeting key driver genes (KRAS, CDKN2A, TP53, SMAD4) using Golden Gate assembly."
+          "es": "Integración multiómica de datos transcriptómicos, epigenéticos y genómicos.",
+          "en": "Multi-omics integration of transcriptomic, epigenetic, and genomic data."
         },
         {
           "icon": "target",
-          "es": "Eficiencia de unión de extremos no homólogos (NHEJ) observada de hasta el 26%.",
-          "en": "Observed non-homologous end joining (NHEJ) efficiency of up to 26%."
+          "es": "Identificación de dos subtipos moleculares (CS1 y CS2) con distintos perfiles inmunes.",
+          "en": "Identification of two molecular subtypes (CS1 and CS2) with distinct immune profiles."
         },
         {
           "icon": "shield-check",
-          "es": "Las líneas celulares inmortalizadas mantuvieron un fenotipo epitelial ductal con pérdida de función en CDKN2A y TP53.",
-          "en": "Immortalized cell lines maintained a duct epithelial phenotype with loss of function in CDKN2A and TP53."
+          "es": "Modelo CMLS basado en 14 genes con un índice C promedio de 0.751.",
+          "en": "CMLS model based on 14 genes with an average C-index of 0.751."
         }
       ],
-      "bottomLineEs": "La edición génica combinatorial permite modelar los procesos carcinogénicos tempranos en células ductales pancreáticas.",
-      "bottomLineEn": "Combinatorial gene editing enables modeling of early carcinogenic processes in pancreatic ductal cells.",
+      "bottomLineEs": "El modelo CMLS basado en multiómica estratifica eficazmente a los pacientes con HCC en grupos de riesgo pronóstico y perfil inmune.",
+      "bottomLineEn": "The multi-omics-based CMLS model effectively stratifies HCC patients into prognostic risk and immune profile groups.",
+      "relevance": "Emergente",
+      "pmid": "43229873",
+      "url": "https://doi.org/10.1007/s12672-026-05955-5",
+      "source": "Discov Oncol",
+      "date": "2026-Dec",
+      "topicId": "hcc"
+    },
+    {
+      "tumorType": "Tumores neuroendocrinos (NET)",
+      "headlineEs": "Revisión sistemática sobre el manejo del carcinoma neuroendocrino de cérvix en estadios tempranos",
+      "headlineEn": "Scoping review on the management of early-stage neuroendocrine carcinoma of the cervix",
+      "studyType": "Scoping Review",
+      "trialName": null,
+      "n": "14 estudios",
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Incluyó 14 estudios de cohortes retrospectivas, registros y revisiones en estadios FIGO IA1-IB2 y IIA1.",
+          "en": "Included 14 retrospective cohort studies, registries, and reviews in FIGO stages IA1-IB2 and IIA1."
+        },
+        {
+          "icon": "dna",
+          "es": "Marcadores inmunohistoquímicos principales: sinaptofisina (84.8%) y CD56 (84.5%).",
+          "en": "Main immunohistochemical markers: synaptophysin (84.8%) and CD56 (84.5%)."
+        },
+        {
+          "icon": "pill",
+          "es": "El tratamiento multimodal con cirugía, linfadenectomía y quimioterapia con etopósido-platino mostró mejores resultados.",
+          "en": "Multimodal treatment with surgery, lymphadenectomy, and etoposide-platinum chemotherapy showed improved outcomes."
+        }
+      ],
+      "bottomLineEs": "El manejo óptimo del carcinoma neuroendocrino de cérvix en estadio temprano es multimodal, combinando cirugía radical, evaluación ganglionar y quimioterapia sistémica basada en platino.",
+      "bottomLineEn": "Optimal management of early-stage cervical neuroendocrine carcinoma is multimodal, combining radical surgery, nodal evaluation, and platinum-based systemic chemotherapy.",
+      "relevance": "Práctica clínica",
+      "pmid": "43228043",
+      "url": "https://doi.org/10.1016/j.jogoh.2026.103360",
+      "source": "J Gynecol Obstet Hum Reprod",
+      "date": "2026-Dec-22",
+      "topicId": "net"
+    },
+    {
+      "tumorType": "Vías moleculares · KRAS",
+      "headlineEs": "El perfil multiómico revela programas funcionales específicos según la variante de KRAS en células pancreáticas",
+      "headlineEn": "Multiomic profiling reveals variant-specific functional programs of KRAS in pancreatic cells",
+      "studyType": "Estudio preclínico / Multi-omic profiling",
+      "trialName": null,
+      "n": "25 KRAS constructs and 6 PDAC alleles",
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Evaluación de 25 constructos de KRAS y 6 alelos asociados a PDAC en células epiteliales pancreáticas y HEK293.",
+          "en": "Evaluation of 25 KRAS constructs and 6 PDAC-associated alleles in pancreatic epithelial cells and HEK293."
+        },
+        {
+          "icon": "target",
+          "es": "Las variantes se agrupan en un espectro: altamente activas (inmuno/estroma), intermedias y de baja respuesta transcripcional.",
+          "en": "Variants group along a spectrum: highly active (immune/stromal), intermediate, and low-transcriptional-response."
+        },
+        {
+          "icon": "pill",
+          "es": "Los alelos tipo G12D muestran programas proinflamatorios, mientras que los tipo G12R activan TGF-β y fibrosis.",
+          "en": "G12D-like alleles show pro-inflammatory programs, whereas G12R-like alleles activate TGF-β and fibrosis."
+        }
+      ],
+      "bottomLineEs": "Este análisis multiómico sistemático define programas moleculares específicos para cada mutación de KRAS, vinculándolos con redes de señalización inmune y estromal intrínsecas del epitelio.",
+      "bottomLineEn": "This systematic multiomic analysis defines mutation-specific KRAS molecular programs, linking them to epithelial-intrinsic immune and stromal signaling networks.",
       "relevance": "Preclínico",
-      "pmid": "43223890",
-      "url": "https://doi.org/10.1038/s41389-026-00680-8",
-      "source": "Oncogenesis",
-      "date": "2026-Dec-21",
+      "pmid": "43227396",
+      "url": "https://doi.org/10.1158/2767-9764.CRC-26-0579",
+      "source": "Cancer Res Commun",
+      "date": "2026-Dec-22",
       "topicId": "kras"
     }
   ]

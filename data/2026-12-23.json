@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T13:18:21.334Z",
+  "count": 4,
+  "cards": [
+    {
+      "tumorType": "Vía biliar (BTC)",
+      "headlineEs": "Revisión práctica sobre vigilancia endoscópica en colangitis esclerosante primaria con enfermedad inflamatoria intestinal",
+      "headlineEn": "Practical review on endoscopic surveillance in primary sclerosing cholangitis with inflammatory bowel disease",
+      "studyType": "Revisión narrativa estructurada / Structured Narrative Review",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Población: pacientes con colangitis esclerosante primaria y enfermedad inflamatoria intestinal (PSC-IBD).",
+          "en": "Population: patients with primary sclerosing cholangitis and inflammatory bowel disease (PSC-IBD)."
+        },
+        {
+          "icon": "target",
+          "es": "La vigilancia colorrectal presenta la mejor relación beneficio-riesgo en PSC-IBD.",
+          "en": "Colorectal surveillance demonstrates the clearest benefit-to-risk ratio in PSC-IBD."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "La adquisición de tejido durante la CPRE sigue siendo el punto más débil para descartar malignidad biliar.",
+          "en": "Tissue acquisition during ERCP remains the weakest link in excluding biliary malignancy."
+        }
+      ],
+      "bottomLineEs": "En PSC-IBD, se debe priorizar la vigilancia colorrectal y usar la CPRE de forma terapéutica más que diagnóstica, reconociendo que la vigilancia biliar actual es una estrategia de espera.",
+      "bottomLineEn": "In PSC-IBD, colorectal surveillance should be prioritized and ERCP applied therapeutically rather than diagnostically, recognizing current biliary surveillance as a holding strategy.",
+      "relevance": "Práctica clínica",
+      "pmid": "43229803",
+      "url": "https://doi.org/10.7759/cureus.120066",
+      "source": "Cureus",
+      "date": "2026-Nov",
+      "topicId": "biliary"
+    },
+    {
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Clasificación multiómica y firma de aprendizaje automático para el pronóstico y perfil inmune en HCC",
+      "headlineEn": "Multi-omics classification and machine learning prognostic signature for HCC immune profiles",
+      "studyType": "Análisis multiómico y bioinformático",
+      "trialName": "TCGA-LIHC & Validation Cohorts",
+      "n": "TCGA + 10 cohorts",
+      "primaryMetricLabelEs": "Índice C promedio",
+      "primaryMetricLabelEn": "Average C-index",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Integración multiómica de datos transcriptómicos, epigenéticos y genómicos.",
+          "en": "Multi-omics integration of transcriptomic, epigenetic, and genomic data."
+        },
+        {
+          "icon": "target",
+          "es": "Identificación de dos subtipos moleculares (CS1 y CS2) con distintos perfiles inmunes.",
+          "en": "Identification of two molecular subtypes (CS1 and CS2) with distinct immune profiles."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Modelo CMLS basado en 14 genes con un índice C promedio de 0.751.",
+          "en": "CMLS model based on 14 genes with an average C-index of 0.751."
+        }
+      ],
+      "bottomLineEs": "El modelo CMLS basado en multiómica estratifica eficazmente a los pacientes con HCC en grupos de riesgo pronóstico y perfil inmune.",
+      "bottomLineEn": "The multi-omics-based CMLS model effectively stratifies HCC patients into prognostic risk and immune profile groups.",
+      "relevance": "Emergente",
+      "pmid": "43229873",
+      "url": "https://doi.org/10.1007/s12672-026-05955-5",
+      "source": "Discov Oncol",
+      "date": "2026-Dec",
+      "topicId": "hcc"
+    },
+    {
+      "tumorType": "Tumores neuroendocrinos (NET)",
+      "headlineEs": "Revisión sistemática sobre el manejo del carcinoma neuroendocrino de cérvix en estadios tempranos",
+      "headlineEn": "Scoping review on the management of early-stage neuroendocrine carcinoma of the cervix",
+      "studyType": "Scoping Review",
+      "trialName": null,
+      "n": "14 estudios",
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Incluyó 14 estudios de cohortes retrospectivas, registros y revisiones en estadios FIGO IA1-IB2 y IIA1.",
+          "en": "Included 14 retrospective cohort studies, registries, and reviews in FIGO stages IA1-IB2 and IIA1."
+        },
+        {
+          "icon": "dna",
+          "es": "Marcadores inmunohistoquímicos principales: sinaptofisina (84.8%) y CD56 (84.5%).",
+          "en": "Main immunohistochemical markers: synaptophysin (84.8%) and CD56 (84.5%)."
+        },
+        {
+          "icon": "pill",
+          "es": "El tratamiento multimodal con cirugía, linfadenectomía y quimioterapia con etopósido-platino mostró mejores resultados.",
+          "en": "Multimodal treatment with surgery, lymphadenectomy, and etoposide-platinum chemotherapy showed improved outcomes."
+        }
+      ],
+      "bottomLineEs": "El manejo óptimo del carcinoma neuroendocrino de cérvix en estadio temprano es multimodal, combinando cirugía radical, evaluación ganglionar y quimioterapia sistémica basada en platino.",
+      "bottomLineEn": "Optimal management of early-stage cervical neuroendocrine carcinoma is multimodal, combining radical surgery, nodal evaluation, and platinum-based systemic chemotherapy.",
+      "relevance": "Práctica clínica",
+      "pmid": "43228043",
+      "url": "https://doi.org/10.1016/j.jogoh.2026.103360",
+      "source": "J Gynecol Obstet Hum Reprod",
+      "date": "2026-Dec-22",
+      "topicId": "net"
+    },
+    {
+      "tumorType": "Vías moleculares · KRAS",
+      "headlineEs": "El perfil multiómico revela programas funcionales específicos según la variante de KRAS en células pancreáticas",
+      "headlineEn": "Multiomic profiling reveals variant-specific functional programs of KRAS in pancreatic cells",
+      "studyType": "Estudio preclínico / Multi-omic profiling",
+      "trialName": null,
+      "n": "25 KRAS constructs and 6 PDAC alleles",
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Evaluación de 25 constructos de KRAS y 6 alelos asociados a PDAC en células epiteliales pancreáticas y HEK293.",
+          "en": "Evaluation of 25 KRAS constructs and 6 PDAC-associated alleles in pancreatic epithelial cells and HEK293."
+        },
+        {
+          "icon": "target",
+          "es": "Las variantes se agrupan en un espectro: altamente activas (inmuno/estroma), intermedias y de baja respuesta transcripcional.",
+          "en": "Variants group along a spectrum: highly active (immune/stromal), intermediate, and low-transcriptional-response."
+        },
+        {
+          "icon": "pill",
+          "es": "Los alelos tipo G12D muestran programas proinflamatorios, mientras que los tipo G12R activan TGF-β y fibrosis.",
+          "en": "G12D-like alleles show pro-inflammatory programs, whereas G12R-like alleles activate TGF-β and fibrosis."
+        }
+      ],
+      "bottomLineEs": "Este análisis multiómico sistemático define programas moleculares específicos para cada mutación de KRAS, vinculándolos con redes de señalización inmune y estromal intrínsecas del epitelio.",
+      "bottomLineEn": "This systematic multiomic analysis defines mutation-specific KRAS molecular programs, linking them to epithelial-intrinsic immune and stromal signaling networks.",
+      "relevance": "Preclínico",
+      "pmid": "43227396",
+      "url": "https://doi.org/10.1158/2767-9764.CRC-26-0579",
+      "source": "Cancer Res Commun",
+      "date": "2026-Dec-22",
+      "topicId": "kras"
+    }
+  ]
+}
