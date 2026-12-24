@@ -1,158 +1,203 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T13:18:21.334Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T13:28:14.326Z",
   "count": 4,
   "cards": [
     {
-      "tumorType": "Vía biliar (BTC)",
-      "headlineEs": "Revisión práctica sobre vigilancia endoscópica en colangitis esclerosante primaria con enfermedad inflamatoria intestinal",
-      "headlineEn": "Practical review on endoscopic surveillance in primary sclerosing cholangitis with inflammatory bowel disease",
-      "studyType": "Revisión narrativa estructurada / Structured Narrative Review",
+      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
+      "headlineEs": "Gemcitabina y nab-paclitaxel bisemanal en cáncer pancreático avanzado: revisión sistemática.",
+      "headlineEn": "Biweekly gemcitabine and nab-paclitaxel in advanced pancreatic cancer: a systematic review.",
+      "studyType": "Revisión sistemática",
       "trialName": null,
-      "n": null,
-      "primaryMetricLabelEs": null,
-      "primaryMetricLabelEn": null,
-      "arms": [],
+      "n": "5 estudios (incl. cohorte de 1,303 pacientes)",
+      "primaryMetricLabelEs": "Mediana de supervivencia global (OS)",
+      "primaryMetricLabelEn": "Median overall survival (OS)",
+      "arms": [
+        {
+          "name": "Esquema bisemanal (dosis estándar)",
+          "value": "9.1 - 10 meses",
+          "months": 10,
+          "highlight": true
+        },
+        {
+          "name": "Esquema modificado en ancianos",
+          "value": "7.6 meses",
+          "months": 7.6,
+          "highlight": false
+        }
+      ],
       "hr": null,
-      "pfs": null,
+      "pfs": "4.8–5.4 meses",
       "facts": [
         {
           "icon": "users",
-          "es": "Población: pacientes con colangitis esclerosante primaria y enfermedad inflamatoria intestinal (PSC-IBD).",
-          "en": "Population: patients with primary sclerosing cholangitis and inflammatory bowel disease (PSC-IBD)."
-        },
-        {
-          "icon": "target",
-          "es": "La vigilancia colorrectal presenta la mejor relación beneficio-riesgo en PSC-IBD.",
-          "en": "Colorectal surveillance demonstrates the clearest benefit-to-risk ratio in PSC-IBD."
-        },
-        {
-          "icon": "alert-triangle",
-          "es": "La adquisición de tejido durante la CPRE sigue siendo el punto más débil para descartar malignidad biliar.",
-          "en": "Tissue acquisition during ERCP remains the weakest link in excluding biliary malignancy."
-        }
-      ],
-      "bottomLineEs": "En PSC-IBD, se debe priorizar la vigilancia colorrectal y usar la CPRE de forma terapéutica más que diagnóstica, reconociendo que la vigilancia biliar actual es una estrategia de espera.",
-      "bottomLineEn": "In PSC-IBD, colorectal surveillance should be prioritized and ERCP applied therapeutically rather than diagnostically, recognizing current biliary surveillance as a holding strategy.",
-      "relevance": "Práctica clínica",
-      "pmid": "43229803",
-      "url": "https://doi.org/10.7759/cureus.120066",
-      "source": "Cureus",
-      "date": "2026-Nov",
-      "topicId": "biliary"
-    },
-    {
-      "tumorType": "Hepatocarcinoma (HCC)",
-      "headlineEs": "Clasificación multiómica y firma de aprendizaje automático para el pronóstico y perfil inmune en HCC",
-      "headlineEn": "Multi-omics classification and machine learning prognostic signature for HCC immune profiles",
-      "studyType": "Análisis multiómico y bioinformático",
-      "trialName": "TCGA-LIHC & Validation Cohorts",
-      "n": "TCGA + 10 cohorts",
-      "primaryMetricLabelEs": "Índice C promedio",
-      "primaryMetricLabelEn": "Average C-index",
-      "arms": [],
-      "hr": null,
-      "pfs": null,
-      "facts": [
-        {
-          "icon": "dna",
-          "es": "Integración multiómica de datos transcriptómicos, epigenéticos y genómicos.",
-          "en": "Multi-omics integration of transcriptomic, epigenetic, and genomic data."
-        },
-        {
-          "icon": "target",
-          "es": "Identificación de dos subtipos moleculares (CS1 y CS2) con distintos perfiles inmunes.",
-          "en": "Identification of two molecular subtypes (CS1 and CS2) with distinct immune profiles."
+          "es": "Evaluación de 5 estudios retrospectivos que analizan el régimen bisemanal (días 1 y 15).",
+          "en": "Evaluation of 5 retrospective studies analyzing the biweekly regimen (days 1 and 15)."
         },
         {
           "icon": "shield-check",
-          "es": "Modelo CMLS basado en 14 genes con un índice C promedio de 0.751.",
-          "en": "CMLS model based on 14 genes with an average C-index of 0.751."
+          "es": "Perfil de seguridad favorable con menor tasa de neutropenia grado ≥3 y neuropatía periférica.",
+          "en": "Favorable safety profile with lower rates of grade ≥3 neutropenia and peripheral neuropathy."
+        },
+        {
+          "icon": "clock",
+          "es": "Eficacia comparable a los datos históricos del ensayo fase III MPACT y NAPOLI 3.",
+          "en": "Efficacy comparable to historical data from the phase III MPACT and NAPOLI 3 trials."
         }
       ],
-      "bottomLineEs": "El modelo CMLS basado en multiómica estratifica eficazmente a los pacientes con HCC en grupos de riesgo pronóstico y perfil inmune.",
-      "bottomLineEn": "The multi-omics-based CMLS model effectively stratifies HCC patients into prognostic risk and immune profile groups.",
-      "relevance": "Emergente",
-      "pmid": "43229873",
-      "url": "https://doi.org/10.1007/s12672-026-05955-5",
-      "source": "Discov Oncol",
-      "date": "2026-Dec",
-      "topicId": "hcc"
+      "bottomLineEs": "El esquema bisemanal de gemcitabina y nab-paclitaxel muestra una eficacia equiparable al régimen estándar con mejor tolerabilidad en práctica real.",
+      "bottomLineEn": "Biweekly gemcitabine and nab-paclitaxel demonstrates comparable efficacy to the standard regimen with improved tolerability in real-world practice.",
+      "relevance": "Práctica clínica",
+      "pmid": "43235353",
+      "url": "https://doi.org/10.1186/s12885-026-17023-w",
+      "source": "BMC Cancer",
+      "date": "2026-Oct-6",
+      "topicId": "pdac"
     },
     {
-      "tumorType": "Tumores neuroendocrinos (NET)",
-      "headlineEs": "Revisión sistemática sobre el manejo del carcinoma neuroendocrino de cérvix en estadios tempranos",
-      "headlineEn": "Scoping review on the management of early-stage neuroendocrine carcinoma of the cervix",
-      "studyType": "Scoping Review",
-      "trialName": null,
-      "n": "14 estudios",
-      "primaryMetricLabelEs": null,
-      "primaryMetricLabelEn": null,
-      "arms": [],
+      "tumorType": "Páncreas · otros tumores",
+      "headlineEs": "Descriptor de aprendizaje radiómico basado en grafos (GrRAiL) para caracterizar la heterogeneidad tumoral en patologías confusas",
+      "headlineEn": "Graph-radiomic learning (GrRAiL) descriptor to characterize imaging heterogeneity in confounding tumor pathologies",
+      "studyType": "Estudio multicéntrico de imagen y radiómica",
+      "trialName": "GrRAiL",
+      "n": "947",
+      "primaryMetricLabelEs": "Precisión en test",
+      "primaryMetricLabelEn": "Test accuracy",
+      "arms": [
+        {
+          "name": "IPMN pancreático (Test / Validación)",
+          "value": "79% / 85%",
+          "months": null,
+          "highlight": true
+        },
+        {
+          "name": "Glioblastoma (Test / Validación)",
+          "value": "78% / 89%",
+          "months": null,
+          "highlight": false
+        },
+        {
+          "name": "Metástasis cerebral (Test / Validación)",
+          "value": "74% / 84%",
+          "months": null,
+          "highlight": false
+        }
+      ],
       "hr": null,
       "pfs": null,
       "facts": [
         {
           "icon": "users",
-          "es": "Incluyó 14 estudios de cohortes retrospectivas, registros y revisiones en estadios FIGO IA1-IB2 y IIA1.",
-          "en": "Included 14 retrospective cohort studies, registries, and reviews in FIGO stages IA1-IB2 and IIA1."
-        },
-        {
-          "icon": "dna",
-          "es": "Marcadores inmunohistoquímicos principales: sinaptofisina (84.8%) y CD56 (84.5%).",
-          "en": "Main immunohistochemical markers: synaptophysin (84.8%) and CD56 (84.5%)."
-        },
-        {
-          "icon": "pill",
-          "es": "El tratamiento multimodal con cirugía, linfadenectomía y quimioterapia con etopósido-platino mostró mejores resultados.",
-          "en": "Multimodal treatment with surgery, lymphadenectomy, and etoposide-platinum chemotherapy showed improved outcomes."
-        }
-      ],
-      "bottomLineEs": "El manejo óptimo del carcinoma neuroendocrino de cérvix en estadio temprano es multimodal, combinando cirugía radical, evaluación ganglionar y quimioterapia sistémica basada en platino.",
-      "bottomLineEn": "Optimal management of early-stage cervical neuroendocrine carcinoma is multimodal, combining radical surgery, nodal evaluation, and platinum-based systemic chemotherapy.",
-      "relevance": "Práctica clínica",
-      "pmid": "43228043",
-      "url": "https://doi.org/10.1016/j.jogoh.2026.103360",
-      "source": "J Gynecol Obstet Hum Reprod",
-      "date": "2026-Dec-22",
-      "topicId": "net"
-    },
-    {
-      "tumorType": "Vías moleculares · KRAS",
-      "headlineEs": "El perfil multiómico revela programas funcionales específicos según la variante de KRAS en células pancreáticas",
-      "headlineEn": "Multiomic profiling reveals variant-specific functional programs of KRAS in pancreatic cells",
-      "studyType": "Estudio preclínico / Multi-omic profiling",
-      "trialName": null,
-      "n": "25 KRAS constructs and 6 PDAC alleles",
-      "primaryMetricLabelEs": null,
-      "primaryMetricLabelEn": null,
-      "arms": [],
-      "hr": null,
-      "pfs": null,
-      "facts": [
-        {
-          "icon": "dna",
-          "es": "Evaluación de 25 constructos de KRAS y 6 alelos asociados a PDAC en células epiteliales pancreáticas y HEK293.",
-          "en": "Evaluation of 25 KRAS constructs and 6 PDAC-associated alleles in pancreatic epithelial cells and HEK293."
+          "es": "Evaluado en 947 sujetos de tres cohortes multiinstitucionales.",
+          "en": "Evaluated in 947 subjects across three multi-institutional cohorts."
         },
         {
           "icon": "target",
-          "es": "Las variantes se agrupan en un espectro: altamente activas (inmuno/estroma), intermedias y de baja respuesta transcripcional.",
-          "en": "Variants group along a spectrum: highly active (immune/stromal), intermediate, and low-transcriptional-response."
+          "es": "GrRAiL cuantifica la heterogeneidad intralesional mediante mediciones radiómicas por vóxel y teoría de grafos.",
+          "en": "GrRAiL quantifies intralesional heterogeneity using per-voxel radiomic measurements and graph theory."
         },
         {
-          "icon": "pill",
-          "es": "Los alelos tipo G12D muestran programas proinflamatorios, mientras que los tipo G12R activan TGF-β y fibrosis.",
-          "en": "G12D-like alleles show pro-inflammatory programs, whereas G12R-like alleles activate TGF-β and fibrosis."
+          "icon": "shield-check",
+          "es": "Superó consistentemente a las redes neuronales de grafos y a la radiómica tradicional en precisión de prueba (>10% mejora).",
+          "en": "Consistently outperformed graph neural networks and traditional radiomics in test accuracy (>10% improvement)."
         }
       ],
-      "bottomLineEs": "Este análisis multiómico sistemático define programas moleculares específicos para cada mutación de KRAS, vinculándolos con redes de señalización inmune y estromal intrínsecas del epitelio.",
-      "bottomLineEn": "This systematic multiomic analysis defines mutation-specific KRAS molecular programs, linking them to epithelial-intrinsic immune and stromal signaling networks.",
-      "relevance": "Preclínico",
-      "pmid": "43227396",
-      "url": "https://doi.org/10.1158/2767-9764.CRC-26-0579",
+      "bottomLineEs": "El descriptor GrRAiL mejora significativamente la diferenciación entre lesiones benignas confusas y neoplasias malignas (incluyendo IPMN pancreáticos) en resonancia magnética.",
+      "bottomLineEn": "The GrRAiL descriptor significantly improves the differentiation between confounding benign lesions and malignant neoplasms (including pancreatic IPMNs) on MRI.",
+      "relevance": "Emergente",
+      "pmid": "43218641",
+      "url": "https://doi.org/10.1038/s41698-026-01649-x",
+      "source": "NPJ Precis Oncol",
+      "date": "2026-Sep-11",
+      "topicId": "panc_other"
+    },
+    {
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Eficacia y seguridad de TKI a dosis bajas, nivolumab más ipilimumab y QMT en HCC avanzado pretratado",
+      "headlineEn": "Efficacy and safety of low-dose TKIs, nivolumab plus ipilimumab, and TACE in pretreated advanced HCC",
+      "studyType": "Estudio retrospectivo del mundo real (Real-world retrospective study)",
+      "trialName": null,
+      "n": "29",
+      "primaryMetricLabelEs": "Supervivencia libre de progresión (PFS)",
+      "primaryMetricLabelEn": "Progression-free survival (PFS)",
+      "arms": [],
+      "hr": null,
+      "pfs": "6.0 meses",
+      "facts": [
+        {
+          "icon": "users",
+          "es": "29 pacientes con HCC avanzado y alta carga tumoral (82.8% estadio BCLC C).",
+          "en": "29 patients with advanced HCC and high tumor burden (82.8% BCLC stage C)."
+        },
+        {
+          "icon": "target",
+          "es": "Tasa de respuesta objetiva (ORR) por mRECIST del 34.5% y tasa de control de la enfermedad (DCR) del 75.9%.",
+          "en": "Objective response rate (ORR) by mRECIST of 34.5% and disease control rate (DCR) of 75.9%."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Perfil de seguridad favorable: solo 17.2% de eventos adversos relacionados con el tratamiento (TRAEs) y sin grados ≥3.",
+          "en": "Favorable safety profile: only 17.2% treatment-related adverse events (TRAEs) with no grade ≥3."
+        }
+      ],
+      "bottomLineEs": "La combinación de TKI a dosis bajas, nivolumab/ipilimumab y quimioembolización transarterial (TACE) mostró actividad antitumoral prometedora y un perfil de seguridad manejable en pacientes pretratados con HCC avanzado.",
+      "bottomLineEn": "The combination of low-dose TKIs, nivolumab/ipilimumab, and TACE showed promising antitumor activity and a manageable safety profile in pretreated advanced HCC patients.",
+      "relevance": "Emergente",
+      "pmid": "43236813",
+      "url": "https://doi.org/10.2147/JHC.S653060",
+      "source": "J Hepatocell Carcinoma",
+      "date": "2026",
+      "topicId": "hcc"
+    },
+    {
+      "tumorType": "Vías moleculares · KRAS",
+      "headlineEs": "Las alteraciones de KRAS se asocian a peor supervivencia libre de progresión con quimioinmunoterapia en cáncer de vías biliares avanzado.",
+      "headlineEn": "KRAS alterations are associated with shorter progression-free survival with chemo-immunotherapy in advanced biliary tract cancer.",
+      "studyType": "Estudio retrospectivo",
+      "trialName": null,
+      "n": "236",
+      "primaryMetricLabelEs": "Supervivencia libre de progresión (PFS)",
+      "primaryMetricLabelEn": "Progression-free survival (PFS)",
+      "arms": [
+        {
+          "name": "KRAS alterado / KRAS-altered",
+          "value": "5.6 meses / months",
+          "months": 5.6,
+          "highlight": false
+        },
+        {
+          "name": "KRAS silvestre / KRAS-wild type",
+          "value": "11 meses / months",
+          "months": 11,
+          "highlight": true
+        }
+      ],
+      "hr": "2.06 (IC95% 1.36–3.12)",
+      "pfs": "9.1 meses (IC95% 7.5-11)",
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Cohorte de 236 pacientes con cáncer de vías biliares avanzado tratados en primera línea con gemcitabina, cisplatino y durvalumab.",
+          "en": "Cohort of 236 patients with advanced biliary tract cancer treated with first-line gemcitabine, cisplatin, and durvalumab."
+        },
+        {
+          "icon": "dna",
+          "es": "Las alteraciones de KRAS se presentaron en el 17% de los casos y se asociaron de forma independiente con menor PFS (HR 2.06).",
+          "en": "KRAS alterations occurred in 17% of cases and were independently associated with shorter PFS (HR 2.06)."
+        },
+        {
+          "icon": "target",
+          "es": "La presencia de metástasis hepáticas también se asoció a peor PFS, mientras que una mayor albúmina basal se asoció a mayor PFS.",
+          "en": "Liver metastases were also associated with shorter PFS, whereas higher baseline albumin correlated with longer PFS."
+        }
+      ],
+      "bottomLineEs": "El cáncer de vías biliares con alteraciones de KRAS presenta resultados subóptimos con el estándar actual (GCD), justificando el desarrollo de terapias dirigidas a RAS.",
+      "bottomLineEn": "KRAS-altered biliary tract cancer shows suboptimal outcomes with current standard-of-care (GCD), supporting the evaluation of RAS-targeted therapies.",
+      "relevance": "Práctica clínica",
+      "pmid": "43233436",
+      "url": "https://doi.org/10.1158/2767-9764.CRC-26-0801",
       "source": "Cancer Res Commun",
-      "date": "2026-Dec-22",
+      "date": "2026-Dec-23",
       "topicId": "kras"
     }
   ]
