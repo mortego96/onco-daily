@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T13:16:42.365Z",
+  "count": 4,
+  "cards": [
+    {
+      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
+      "headlineEs": "Prevalencia de Claudin 18.2 en adenocarcinoma ductal de páncreas resecado y efecto de la quimioterapia neoadyuvante.",
+      "headlineEn": "Claudin 18.2 expression in resected pancreatic ductal adenocarcinoma and effect of neoadjuvant chemotherapy.",
+      "studyType": "Estudio retrospectivo",
+      "trialName": null,
+      "n": "35",
+      "primaryMetricLabelEs": "Prevalencia global de CLDN18.2",
+      "primaryMetricLabelEn": "Overall CLDN18.2 prevalence",
+      "arms": [
+        {
+          "name": "Quimioterapia neoadyuvante / Neoadjuvant chemotherapy",
+          "value": "3/17 (18%)",
+          "months": null,
+          "highlight": false
+        },
+        {
+          "name": "Cirugía inicial / Upfront surgery",
+          "value": "7/18 (39%)",
+          "months": null,
+          "highlight": true
+        }
+      ],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "35 pacientes con PDAC resecado (17 post-quimioterapia neoadyuvante, 18 con cirugía inicial).",
+          "en": "35 resected PDAC patients (17 post-neoadjuvant chemotherapy, 18 upfront surgery)."
+        },
+        {
+          "icon": "target",
+          "es": "Expresión de CLDN18.2 detectada en el 29% de los tumores (14% con expresión moderada-fuerte 2+/3+).",
+          "en": "CLDN18.2 expression detected in 29% of tumors (14% with moderate-strong 2+/3+ staining)."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Sin asociación significativa entre la expresión de CLDN18.2 y la supervivencia global o libre de recurrencia.",
+          "en": "No significant association between CLDN18.2 expression and overall or recurrence-free survival."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "Reducción numérica aparente de la expresión tras la quimioterapia neoadyuvante que requiere validación prospectiva.",
+          "en": "Apparent numerical reduction in expression following neoadjuvant chemotherapy warrants prospective validation."
+        }
+      ],
+      "bottomLineEs": "Claudin 18.2 se expresa en una minoría de los PDAC resecados, no muestra valor pronóstico y su aparente reducción tras la quimioterapia neoadyuvante requiere validación prospectiva.",
+      "bottomLineEn": "Claudin 18.2 is expressed in a minority of resected PDACs, lacks prognostic value, and its apparent reduction after neoadjuvant chemotherapy requires prospective validation.",
+      "relevance": "Emergente",
+      "pmid": "43241180",
+      "url": "https://doi.org/10.1016/j.pathol.2026.11.003",
+      "source": "Pathology",
+      "date": "2026-Nov-23",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Vía biliar (BTC)",
+      "headlineEs": "La medicina de precisión y la inmunoterapia transforman el tratamiento del cáncer de vías biliares avanzado",
+      "headlineEn": "Precision medicine and immunotherapy transform advanced biliary tract cancer treatment",
+      "studyType": "Revisión / Estado del arte",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": "Supervivencia",
+      "primaryMetricLabelEn": "Survival",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "shield-check",
+          "es": "Gemcitabina-cisplatino combinado con inhibidores de puntos de control (durvalumab o pembrolizumab) es el nuevo estándar de primera línea.",
+          "en": "Gemcitabine-cisplatin plus immune checkpoint inhibitors (durvalumab or pembrolizumab) is the new first-line standard."
+        },
+        {
+          "icon": "dna",
+          "es": "Identificación de alteraciones accionables como fusiones FGFR2, mutaciones IDH1, amplificación HER2, BRAF V600E y KRAS G12C.",
+          "en": "Identification of actionable alterations including FGFR2 fusions, IDH1 mutations, HER2 amplification, BRAF V600E, and KRAS G12C."
+        },
+        {
+          "icon": "target",
+          "es": "La secuenciación de nueva generación (ADN y ARN) es esencial para guiar terapias dirigidas en la práctica clínica moderna.",
+          "en": "Next-generation sequencing (DNA and RNA) is essential to guide targeted therapies in modern clinical practice."
+        }
+      ],
+      "bottomLineEs": "El tratamiento del cáncer avanzado de vías biliares evoluciona hacia la medicina de precisión, combinando quimioterapia con inmunoterapia en primera línea y terapias dirigidas según biomarcadores genómicos.",
+      "bottomLineEn": "Advanced biliary tract cancer management is shifting toward precision medicine, combining chemo-immunotherapy in first-line and biomarker-driven targeted agents.",
+      "relevance": "Práctica clínica",
+      "pmid": "43241046",
+      "url": "https://doi.org/10.1016/j.bpg.2026.102114",
+      "source": "Best Pract Res Clin Gastroenterol",
+      "date": "2026-Dec",
+      "topicId": "biliary"
+    },
+    {
+      "tumorType": "Tumores neuroendocrinos (NET)",
+      "headlineEs": "Revisión clínica y terapéutica de neoplasias neuroendocrinas gastroenteropancreáticas (GEP-NENs)",
+      "headlineEn": "Clinical and therapeutic review of gastroenteropancreatic neuroendocrine neoplasms (GEP-NENs)",
+      "studyType": "Revisión",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Aumento global constante en la prevalencia y distribución de las GEP-NENs.",
+          "en": "Constant global increase in prevalence and distribution of GEP-NENs."
+        },
+        {
+          "icon": "target",
+          "es": "Clasificación basada en la guía de la OMS 2022 diferenciando NET bien diferenciados y NEC poco diferenciados.",
+          "en": "Classification based on 2022 WHO guidelines differentiating well-differentiated NETs and poorly differentiated NECs."
+        },
+        {
+          "icon": "pill",
+          "es": "Abanico terapéutico que incluye análogos de somatostatina (SSAs), terapias dirigidas, PRRT y quimioterapia.",
+          "en": "Therapeutic landscape including somatostatin analogs (SSAs), targeted therapies, PRRT, and cytotoxic chemotherapy."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Abordaje individualizado y esencial mediante equipos multidisciplinarios (MDTs) especializados.",
+          "en": "Individualized approach relying on specialized multidisciplinary teams (MDTs)."
+        }
+      ],
+      "bottomLineEs": "Las GEP-NENs requieren un manejo multidisciplinario y personalizado, integrando biomarcadores, imagen avanzada y terapias sistémicas en evolución.",
+      "bottomLineEn": "GEP-NENs require personalized multidisciplinary management, integrating biomarkers, advanced imaging, and evolving systemic therapies.",
+      "relevance": "Práctica clínica",
+      "pmid": "43241059",
+      "url": "https://doi.org/10.1016/j.bpg.2026.102176",
+      "source": "Best Pract Res Clin Gastroenterol",
+      "date": "2026-Dec",
+      "topicId": "net"
+    },
+    {
+      "tumorType": "Vías moleculares · KRAS",
+      "headlineEs": "Reutilización de fármacos como estrategia emergente en cánceres con mutación KRAS",
+      "headlineEn": "Drug repurposing as an emerging strategy in KRAS-mutant cancers",
+      "studyType": "Revisión preclínica",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "KRAS es un oncogén impulsor clave en cáncer de pulmón, páncreas y colorrectal.",
+          "en": "KRAS is a major oncogenic driver in lung, pancreatic, and colorectal cancers."
+        },
+        {
+          "icon": "pill",
+          "es": "Se evalúan agentes reutilizados como cloroquina, estatinas e inhibidores de desubiquitinasas.",
+          "en": "Repurposed agents like chloroquine, statins, and deubiquitinase inhibitors are evaluated."
+        },
+        {
+          "icon": "shield-check",
+          "es": "La evidencia de apoyo es principalmente preclínica y requiere validación clínica.",
+          "en": "Supporting evidence is predominantly preclinical and requires clinical validation."
+        }
+      ],
+      "bottomLineEs": "La reutilización de fármacos ofrece una estrategia mecanicista diversa para abordar las necesidades no cubiertas en tumores con KRAS, aunque se requiere validación clínica.",
+      "bottomLineEn": "Drug repurposing offers a mechanistically diverse strategy to address unmet needs in KRAS tumors, though clinical validation is required.",
+      "relevance": "Preclínico",
+      "pmid": "43238198",
+      "url": "https://doi.org/10.3390/cells15242296",
+      "source": "Cells",
+      "date": "2026-Dec-17",
+      "topicId": "kras"
+    }
+  ]
+}
