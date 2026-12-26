@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T12:37:35.712Z",
+  "count": 5,
+  "cards": [
+    {
+      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
+      "headlineEs": "Validación externa multicéntrica de modelos radiómicos con FDG-PET en adenocarcinoma pancreático",
+      "headlineEn": "Multicenter external validation of an FDG-PET-radiomic model for pancreatic adenocarcinoma",
+      "studyType": "Validación externa retrospectiva",
+      "trialName": null,
+      "n": "42",
+      "primaryMetricLabelEs": "Índice de concordancia (C-index)",
+      "primaryMetricLabelEn": "Concordance index (C-index)",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Revisión retrospectiva de 42 pacientes con adenocarcinoma pancreático localmente avanzado irresecable.",
+          "en": "Retrospective review of 42 patients with unresectable locally advanced pancreatic cancer."
+        },
+        {
+          "icon": "target",
+          "es": "Validación de modelos radiómicos basados en [18F]FDG-PET para predecir la supervivencia libre de recaída a distancia.",
+          "en": "Validation of [18F]FDG-PET radiomic models to predict distant relapse-free survival."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Los modelos basados en características radiómicas simples (primer orden) demostraron ser fiables y generalizables.",
+          "en": "Models based on simple first-order radiomic features proved reliable and generalizable."
+        }
+      ],
+      "bottomLineEs": "Los modelos radiómicos de FDG-PET basados en características simples de primer orden muestran una capacidad robusta y generalizable para predecir la supervivencia libre de recaída a distancia en el cáncer de páncreas localmente avanzado.",
+      "bottomLineEn": "FDG-PET radiomic models based on simple first-order features show robust and generalizable capacity to predict distant relapse-free survival in locally advanced pancreatic cancer.",
+      "relevance": "Emergente",
+      "pmid": "43242360",
+      "url": "https://doi.org/10.1177/03008916261515504",
+      "source": "Tumori",
+      "date": "2026-Dec-26",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Vía biliar (BTC)",
+      "headlineEs": "Predicción preoperatoria de metástasis ganglionares en colangiocarcinoma mediante modelo multimodal de PET/CT con [18F]FDG, radiómica y deep learning",
+      "headlineEn": "Preoperative prediction of lymph node metastasis in cholangiocarcinoma using a [18F]FDG PET/CT-based radiomics and deep learning model",
+      "studyType": "Estudio retrospectivo multicéntrico",
+      "trialName": null,
+      "n": "236",
+      "primaryMetricLabelEs": "Área bajo la curva (AUC)",
+      "primaryMetricLabelEn": "Area Under the Curve (AUC)",
+      "arms": [
+        {
+          "name": "Modelo XGBoost (Validación externa)",
+          "value": "AUC 0.952",
+          "months": null,
+          "highlight": true
+        },
+        {
+          "name": "PET/CT estándar (Validación externa)",
+          "value": "AUC inferior",
+          "months": null,
+          "highlight": false
+        }
+      ],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "236 pacientes con colangiocarcinoma confirmado histológicamente en dos centros.",
+          "en": "236 patients with pathologically confirmed cholangiocarcinoma across two centers."
+        },
+        {
+          "icon": "target",
+          "es": "Integración de variables clínicas, radiómica y características de deep learning en PET/CT.",
+          "en": "Integration of clinical variables, radiomic features, and deep learning features in PET/CT."
+        },
+        {
+          "icon": "shield-check",
+          "es": "El modelo XGBoost superó significativamente al PET/CT convencional en la validación externa (AUC 0.952).",
+          "en": "XGBoost model significantly outperformed conventional PET/CT in external validation (AUC 0.952)."
+        }
+      ],
+      "bottomLineEs": "Un modelo basado en XGBoost que integra características de radiómica y deep learning de [18F]FDG PET/CT mejora la precisión en la predicción preoperatoria de metástasis ganglionares en colangiocarcinoma.",
+      "bottomLineEn": "An XGBoost-based model integrating radiomics and deep learning features from [18F]FDG PET/CT improves preoperative prediction of lymph node metastasis in cholangiocarcinoma.",
+      "relevance": "Emergente",
+      "pmid": "43241656",
+      "url": "https://doi.org/10.1016/j.ejrad.2026.113414",
+      "source": "Eur J Radiol",
+      "date": "2026-Dec-23",
+      "topicId": "biliary"
+    },
+    {
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Nanopartículas biomiméticas dirigidas contra GPC3 remodelan las barreras estromales e inmunitarias en el carcinoma hepatocelular",
+      "headlineEn": "GPC3-Targeted Biomimetic Nanoparticles Remodel Stromal and Immune Barriers in Hepatocellular Carcinoma",
+      "studyType": "Estudio preclínico",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Nanoplataforma biomimética (CJ@GCM) con membrana derivada de fibroblastos asociados al cáncer (CAFs) con CAR dirigido a GPC3.",
+          "en": "Biomimetic nanoplatform (CJ@GCM) featuring a GPC3-targeted CAR-expressing cancer-associated fibroblast (CAF) membrane."
+        },
+        {
+          "icon": "pill",
+          "es": "Encapsula nanopartículas de CuS y JQ1 para combinar terapia fototérmica/quimodinámica (PTT/CDT) y modulación estromal.",
+          "en": "Encapsulates CuS nanoparticles and JQ1 to combine photothermal/chemodynamic therapy (PTT/CDT) and stromal modulation."
+        },
+        {
+          "icon": "target",
+          "es": "Reduce la activación de CAFs, la matriz extracelular, la expresión de PD-L1 y promueve la muerte celular inmunogénica (ICD).",
+          "en": "Reduces CAF activation, extracellular matrix, PD-L1 expression, and promotes immunogenic cell death (ICD)."
+        }
+      ],
+      "bottomLineEs": "Las nanopartículas biomiméticas CJ@GCM combinan direccionamiento a GPC3, remodelación estromal y terapia fototérmica/quimodinámica, ofreciendo una estrategia multimodal prometedora para el tratamiento del HCC.",
+      "bottomLineEn": "CJ@GCM biomimetic nanoparticles combine GPC3-targeting, stromal remodeling, and photothermal/chemodynamic therapy, offering a promising multimodal strategy for HCC treatment.",
+      "relevance": "Preclínico",
+      "pmid": "43241996",
+      "url": "https://doi.org/10.1002/advs.79433",
+      "source": "Adv Sci (Weinh)",
+      "date": "2026-Dec-25",
+      "topicId": "hcc"
+    },
+    {
+      "tumorType": "Tumores neuroendocrinos (NET)",
+      "headlineEs": "Terapia con radionúclidos dirigida en GEP-NETs: De emisores beta a terapias alfa de próxima generación",
+      "headlineEn": "Targeted radionuclide therapy for GEP-NETs: From beta-emitters to next-generation alpha therapies",
+      "studyType": "Revisión clínica",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "target",
+          "es": "La terapia con receptores de péptidos (PRRT) con [177Lu]Lu-DOTATATE es un tratamiento establecido para GEP-NETs progresivos.",
+          "en": "Peptide receptor radionuclide therapy (PRRT) with [177Lu]Lu-DOTATATE is established for progressive GEP-NETs."
+        },
+        {
+          "icon": "pill",
+          "es": "La terapia dirigida alfa (TAT) con emisores como 212Pb, 213Bi y 225Ac ofrece mayor transferencia lineal de energía (LET).",
+          "en": "Targeted alpha therapy (TAT) using emitters like 212Pb, 213Bi, and 225Ac delivers higher linear energy transfer (LET)."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Los estudios clínicos iniciales y en humanos muestran señales preliminares de actividad y seguridad manejable.",
+          "en": "Early clinical and first-in-human studies report preliminary activity signals and manageable safety profiles."
+        }
+      ],
+      "bottomLineEs": "Las terapias alfa dirigidas representan una estrategia emergente prometedora para superar las limitaciones de los emisores beta en GEP-NETs.",
+      "bottomLineEn": "Targeted alpha therapies represent a promising emerging strategy to overcome the limitations of beta-emitters in GEP-NETs.",
+      "relevance": "Emergente",
+      "pmid": "43241048",
+      "url": "https://doi.org/10.1016/j.bpg.2026.102118",
+      "source": "Best Pract Res Clin Gastroenterol",
+      "date": "2026-Dec",
+      "topicId": "net"
+    },
+    {
+      "tumorType": "Vías moleculares · KRAS",
+      "headlineEs": "Enterocolitis similar a enfermedad inflamatoria intestinal en el síndrome linfoproliferativo autoinmune asociado a RAS (RALD)",
+      "headlineEn": "Inflammatory bowel disease-like enterocolitis in Ras-associated autoimmune lymphoproliferative syndrome-like disease",
+      "studyType": "Estudio de cohorte / Cohort study",
+      "trialName": null,
+      "n": "4",
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Cohorte de 4 pacientes con enterocolitis similar a EII asociada a RALD y mutaciones en KRAS/NRAS.",
+          "en": "Cohort of 4 patients with RALD-associated IBD-like enterocolitis and KRAS/NRAS mutations."
+        },
+        {
+          "icon": "dna",
+          "es": "Presenta solapamiento clínico con EII convencional, requiriendo pruebas genéticas para diagnóstico definitivo.",
+          "en": "Shows clinical overlap with conventional IBD, requiring genetic testing for definitive diagnosis."
+        },
+        {
+          "icon": "pill",
+          "es": "Las terapias biológicas (vedolizumab y ustekinumab) mostraron resultados favorables en 3 pacientes.",
+          "en": "Biologic therapies (vedolizumab and ustekinumab) showed favorable outcomes in 3 patients."
+        }
+      ],
+      "bottomLineEs": "En EII de inicio muy temprano con autoinmunidad, el cribado de mutaciones somáticas en KRAS es clave para el diagnóstico de enterocolitis por RALD.",
+      "bottomLineEn": "In very early-onset IBD with autoimmunity, screening for KRAS somatic mutations is key to diagnosing RALD-associated enterocolitis.",
+      "relevance": "Emergente",
+      "pmid": "43231621",
+      "url": "https://doi.org/10.1093/ibd/izag283",
+      "source": "Inflamm Bowel Dis",
+      "date": "2026-Dec-23",
+      "topicId": "kras"
+    }
+  ]
+}
