@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T12:49:53.715Z",
+  "count": 2,
+  "cards": [
+    {
+      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
+      "headlineEs": "YTHDF1 promueve la malignidad y modula la inmunidad en el adenocarcinoma de páncreas",
+      "headlineEn": "YTHDF1 promotes malignancy and modulates immunity in pancreatic ductal adenocarcinoma",
+      "studyType": "Estudio preclínico",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "La proteína de unión a ARN YTHDF1 se encuentra sobreexpresada en PDAC y se asocia con peor supervivencia.",
+          "en": "The RNA-binding protein YTHDF1 is overexpressed in PDAC and associated with poor survival."
+        },
+        {
+          "icon": "shield-check",
+          "es": "La ablación de YTHDF1 inhibió la proliferación, invasión y migración celular, reduciendo la resistencia a gemcitabina y cisplatino.",
+          "en": "YTHDF1 ablation inhibited proliferation, invasion, and migration, reducing resistance to gemcitabine and cisplatin."
+        },
+        {
+          "icon": "users",
+          "es": "En modelos murino inmunocompetentes, el silenciamiento de YTHDF1 retrasó el crecimiento tumoral e incrementó la infiltración de linfocitos CD8+.",
+          "en": "In immunocompetent mouse models, YTHDF1 knockdown delayed tumor growth and increased CD8+ T-cell infiltration."
+        }
+      ],
+      "bottomLineEs": "YTHDF1 impulsa la progresión tumoral y modula el microambiente inmunitario en el PDAC, perfilándose como una potencial diana terapéutica.",
+      "bottomLineEn": "YTHDF1 drives tumor progression and modulates the immune microenvironment in PDAC, emerging as a potential therapeutic target.",
+      "relevance": "Preclínico",
+      "pmid": "43243213",
+      "url": "https://doi.org/10.1016/j.bbamcr.2026.120260",
+      "source": "Biochim Biophys Acta Mol Cell Res",
+      "date": "2026-Dec-26",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Vía biliar (BTC)",
+      "headlineEs": "Revisión sistemática sobre neoplasias hepáticas primarias en enfermedades metabólicas hereditarias",
+      "headlineEn": "Systemic review on primary liver neoplasms in inherited metabolic diseases",
+      "studyType": "Revisión sistemática / Systematic review",
+      "trialName": null,
+      "n": "114",
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Se incluyeron 114 publicaciones únicas que evalúan neoplasias hepáticas primarias en errores innatos del metabolismo.",
+          "en": "114 unique publications evaluating primary liver neoplasms in inherited metabolic diseases were included."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Asociaciones establecidas en tirosinemia tipo 1, glucogenosis, porfirias hepáticas agudas y hemocromatosis por HFE.",
+          "en": "Established associations in hereditary tyrosinemia type 1, glycogen storage diseases, acute hepatic porphyrias, and HFE-hemochromatosis."
+        },
+        {
+          "icon": "target",
+          "es": "Identificación de grupos de riesgo emergentes como hipobetalipoproteinemia familiar por APOB y trastornos del espectro Zellweger.",
+          "en": "Identification of emerging risk groups such as APOB-related familial hypobetalipoproteinemia and Zellweger spectrum disorders."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "Señales tumorales raras observadas en déficit de TALDO1, DGUOK, ARG1, acidemias orgánicas y Niemann-Pick C1.",
+          "en": "Rare tumor signals observed in TALDO1, DGUOK, ARG1 deficiencies, organic acidemias, and Niemann-Pick C1."
+        }
+      ],
+      "bottomLineEs": "Los nódulos hepáticos en enfermedades metabólicas no deben asumirse benignos; se requiere vigilancia específica y evaluación de malignidad ante cambios.",
+      "bottomLineEn": "Hepatic nodules in metabolic diseases should not be assumed benign; disease-specific surveillance and malignancy assessment are warranted.",
+      "relevance": "Práctica clínica",
+      "pmid": "43240470",
+      "url": "https://doi.org/10.1016/j.ymgme.2026.110770",
+      "source": "Mol Genet Metab",
+      "date": "2026-Dec-17",
+      "topicId": "biliary"
+    }
+  ]
+}
