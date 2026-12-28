@@ -58,8 +58,8 @@ export function validaCaso(c, refs) {
       const ok = new Set(ev.filter((r) => Object.hasOwn(refs, r)).flatMap((r) => (cifras(refs[r]).match(/\d+(?:\.\d+)?/g) || []).map(Number)));
       for (const x of resultados(o.f)) if (!ok.has(x)) mal(`${w}: la cifra ${x} no figura en los estudios que cita`);
     }
-    if (!q.o.some((o) => o?.ev?.length)) mal(`${k}: ninguna opción cita un estudio`);
   }
+  if (!D.some((k) => n[k].o?.some?.((o) => o?.ev?.length))) mal("ninguna decisión cita un estudio");
   if (e.length) return e;
   // Todas las rutas terminan, sin bucles, y todos los nodos se usan.
   const vis = new Set(), pila = new Set();
