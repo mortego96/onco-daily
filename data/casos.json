@@ -336,7 +336,168 @@
     }
    },
    "creado": "2026-12-28"
+  },
+  {
+   "id": "g-2026-12-28-3",
+   "tum": "Vía biliar",
+   "quien": "J. M., 61 años, varón",
+   "motivo": "Colangiocarcinoma intrahepático avanzado",
+   "ea": "Dolor en hipocondrio derecho y pérdida de peso de 4 kg en dos meses.",
+   "ap": "Colelitiasis asintomática. No fumador.",
+   "hoIni": "Colangiocarcinoma intrahepático metastásico, estadio IV.",
+   "labs": {
+    "Bilirrubina total": "1,1 mg/dL",
+    "AST": "45 U/L",
+    "ALT": "52 U/L",
+    "Fosfatasa alcalina": "310 U/L",
+    "Albúmina": "3,8 g/dL"
+   },
+   "ecog": 1,
+   "esquema": "hígado, lesiones múltiples",
+   "ini": "uno",
+   "n": {
+    "uno": {
+     "t": "d",
+     "h": "Primera línea",
+     "p": "El paciente presenta un colangiocarcinoma intrahepático metastásico con buen estado general. Se solicita perfil molecular completo, que aún no está disponible. ¿Qué actitud inicial adopta?",
+     "in": {
+      "d": 1,
+      "ho": "Se inicia tratamiento de primera línea sin esperar perfil molecular."
+     },
+     "o": [
+      {
+       "l": "Iniciar cisplatino y gemcitabina con durvalumab",
+       "v": 3,
+       "f": "La combinación de durvalumab con cisplatino y gemcitabina demostró una mediana de SG de 12,9 frente a 11,3 meses (TOPAZ-1).",
+       "x": "Se inicia la inmunoneuroquimioterapia con buena tolerancia inicial. El paciente completa los ciclos previstos sin incidencias graves.",
+       "d": 90,
+       "ho": "Completada la primera línea de tratamiento combinado.",
+       "ev": [
+        "topaz"
+       ],
+       "go": "dos"
+      },
+      {
+       "l": "Esperar el resultado molecular completo antes de iniciar tratamiento",
+       "v": 1,
+       "f": "Demorar el inicio en enfermedad avanzada sintomática puede perjudicar al paciente, dado que el beneficio de las terapias dirigidas se busca tras la primera línea.",
+       "x": "La espera prolonga los síntomas y empeora el estado general del paciente antes de iniciar la terapia sistémica.",
+       "d": 21,
+       "ho": "Retraso en el inicio del tratamiento sistémico.",
+       "ev": [],
+       "go": "dos"
+      },
+      {
+       "l": "Iniciar cisplatino y gemcitabina en monoterapia sin inmunoterapia",
+       "v": 2,
+       "f": "Es una opción aceptable, aunque la adición de durvalumab aporta beneficio en la supervivencia global según TOPAZ-1.",
+       "x": "Se inicia doblete de quimioterapia clásica con adecuada tolerancia.",
+       "d": 90,
+       "ho": "Quimioterapia de primera línea finalizada.",
+       "ev": [
+        "topaz"
+       ],
+       "go": "dos"
+      }
+     ]
+    },
+    "dos": {
+     "t": "d",
+     "h": "Progresión y resultados",
+     "p": "Tras nueve meses de tratamiento, se objetiva progresión radiológica. El perfil molecular muestra una fusión de FGFR2. El paciente mantiene ECOG 0. ¿Qué opción terapéutica selecciona?",
+     "in": {
+      "d": 300,
+      "ho": "Reevaluación tras progresión con hallazgo de fusión FGFR2."
+     },
+     "o": [
+      {
+       "l": "Iniciar pemigatinib en segunda línea",
+       "v": 3,
+       "f": "Pemigatinib muestra actividad en colangiocarcinoma con alteración de FGFR2 tras fallo de primera línea (FIGHT-202).",
+       "x": "Se pauta pemigatinib y se monitoriza la aparición de hiperfosfatemia como toxicidad esperada.",
+       "d": 30,
+       "ho": "Inicio de terapia dirigida frente a FGFR2.",
+       "ev": [
+        "f202"
+       ],
+       "go": "tres"
+      },
+      {
+       "l": "Administrar FOLFOX como segunda línea estándar",
+       "v": 1,
+       "f": "FOLFOX es la pauta de referencia sin diana (ABC-06), pero desaprovecha la alteración molecular identificada.",
+       "x": "Se administra FOLFOX con modesta eficacia clínica.",
+       "d": 120,
+       "ho": "Segunda línea con quimioterapia convencional.",
+       "ev": [
+        "abc06"
+       ],
+       "go": "tres"
+      },
+      {
+       "l": "Mantener la misma quimioterapia de primera línea",
+       "v": 0,
+       "f": "Readministrar un esquema que acaba de progresar carece de base científica y supone un riesgo evitable.",
+       "x": "El tumor continúa creciendo sin control clínico.",
+       "d": 30,
+       "ho": "Progresión tumoral incontrolada.",
+       "ev": [],
+       "go": "tres"
+      }
+     ]
+    },
+    "tres": {
+     "t": "d",
+     "h": "Toxicidad y manejo",
+     "p": "A las cuatro semanas de iniciar pemigatinib, el paciente acude con hiperfosfatemia grado 3 asintomática (fosfato sérico de 6,2 mg/dL). ¿Cómo maneja esta complicación?",
+     "in": {
+      "d": 30,
+      "ho": "Aparición de hiperfosfatemia grado 3 secundaria a inhibición de FGFR2."
+     },
+     "o": [
+      {
+       "l": "Iniciar restricción dietética de fósforo, añadir un quelante y mantener la dosis de pemigatinib",
+       "v": 3,
+       "f": "La hiperfosfatemia es un efecto on-target previsible que se maneja con quelantes y dieta, evitando suspender el fármaco si es posible.",
+       "x": "El nivel de fósforo desciende de forma controlada y el paciente continúa con el tratamiento dirigido.",
+       "d": 15,
+       "ho": "Control de la toxicidad analítica sin interrumpir la terapia.",
+       "ev": [
+        "f202"
+       ],
+       "go": "cuatro"
+      },
+      {
+       "l": "Suspender permanentemente pemigatinib de inmediato",
+       "v": 0,
+       "f": "La hiperfosfatemia grado 3 es un efecto farmacológico esperado y manejable que no requiere la suspensión definitiva del fármaco.",
+       "x": "Se pierde la oportunidad de un tratamiento potencialmente eficaz por una toxicidad controlable.",
+       "d": 15,
+       "ho": "Abandono innecesario de la terapia dirigida.",
+       "ev": [],
+       "go": "cuatro"
+      },
+      {
+       "l": "Reducir la dosis de pemigatinib sin añadir quelantes",
+       "v": 2,
+       "f": "Reducir dosis es una medida aceptable, aunque el manejo inicial suele incluir quelantes antes de modificar la intensidad de dosis.",
+       "x": "Se ajusta la dosis y se estabiliza el ionograma.",
+       "d": 15,
+       "ho": "Ajuste de dosis por toxicidad.",
+       "ev": [
+        "f202"
+       ],
+       "go": "cuatro"
+      }
+     ]
+    },
+    "cuatro": {
+     "t": "f",
+     "p": "Ante un colangiocarcinoma avanzado con alteraciones accionables, la secuenciación molecular es clave para guiar las líneas posteriores, manejando de forma proactiva las toxicidades específicas como la hiperfosfatemia en las terapias dirigidas a FGFR2."
+    }
+   },
+   "creado": "2026-12-28"
   }
  ],
- "actualizado": "2026-12-28T12:26:01.126Z"
+ "actualizado": "2026-12-28T12:35:21.840Z"
 }
