@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Consulta HPB</title>
+<meta name="robots" content="noindex">
+<script>if(/[?&]app=1/.test(location.search)){document.documentElement.classList.add("emb");document.documentElement.dataset.theme="light"}</script>
+<meta name="claude:search" content="Simulador clínico en español de una consulta de oncología hepatobiliopancreática y neuroendocrina, con TC reales de casos publicados y fichas de 47 ensayos de referencia. El usuario atiende veinte pacientes virtuales, cada uno con varias versiones, mira las imágenes en un visor con zoom y comparación, pide pruebas, elige tratamientos y recibe feedback con referencias. Secciones: Inicio, Consulta (modos guiado, experto y comité), Estudios (biblioteca con hazard ratios), Repaso (preguntas espaciadas, prueba de progreso y calibración) y Validar (valoración ciega por expertos). Sala de lectura oscura con el visor a la izquierda, decisiones a la derecha y barra de navegación granate. Se abre en un inicio con los pacientes en tarjetas. También: casos clínicos interactivos, paciente virtual, comité de tumores.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#160a0d);--ink:light-dark(#1d1113,#f6eeed);--mut:light-dark(#66545a,#bca9ab);--line:light-dark(#e3d9d9,#40292e);--soft:light-dark(#f8f2f1,#22130f);--sel:light-dark(#fbe9eb,#3b1820);--ox:#4c1520;--ox2:#371019;--bile:#d5d84a;--act:light-dark(#8c1f33,#f08a98);--on:light-dark(#fff,#2a070d);--v3:light-dark(#14655a,#6fd0bf);--v2:light-dark(#626400,#d5d84a);--v1:light-dark(#a04a00,#ffae66);--v0:light-dark(#b0152a,#ff8b93);--rail:92px;--pie:0px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip;padding-left:var(--rail);padding-bottom:var(--pie)}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.12;text-wrap:balance}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;border-radius:8px;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--act);outline-offset:2px}h2:focus{outline:0}
+a{color:var(--act);text-underline-offset:3px}button[disabled]{opacity:.5;cursor:default}
+/* navegación */
+.rail{position:fixed;inset:0 auto 0 0;width:var(--rail);z-index:5;background:var(--ox);color:#f3d9dc;display:flex;flex-direction:column;gap:4px;padding:16px 8px;padding-left:max(8px,env(safe-area-inset-left,0px))}
+.rail :focus-visible{outline-color:var(--bile)}.rail h1{font-size:17px;line-height:1.05;color:#fff;text-align:center;margin-bottom:16px}
+.rail button{position:relative;background:none;border:0;display:grid;justify-items:center;gap:3px;padding:9px 2px 7px;font-size:13px;font-weight:500;line-height:1.2;border-radius:10px;transition:background .15s}.rail button:hover{background:#ffffff17}
+.rail svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.rail button[aria-current=page]{background:var(--bile);color:#26090f;font-weight:700}
+#rn:empty{display:none}#rn:not(:empty){position:absolute;top:4px;right:14px;background:#fff;color:#4c1520;border-radius:9px;padding:0 6px;font-size:13px;font-weight:700;line-height:18px}
+@media(max-width:899px){:root{--rail:0px;--pie:calc(66px + env(safe-area-inset-bottom,0px))}.rail{inset:auto 0 0 0;width:auto;flex-direction:row;padding:5px 6px calc(5px + env(safe-area-inset-bottom,0px))}.rail h1{display:none}.rail button{flex:1;padding:6px 0 5px}#rn:not(:empty){right:calc(50% - 26px)}}
+/* piezas comunes */
+.in{padding-inline:max(16px,3vw)}
+.go{background:var(--act);color:var(--on);border:0;padding:0 22px;font-weight:600;transition:filter .15s}.go:hover{filter:brightness(1.12)}.sec{background:none;border:1px solid var(--mut);padding:0 16px}.sec:hover{background:var(--soft)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;align-items:center}.wait{color:var(--mut);font-size:15px}
+.lv{font-weight:700}.l3{color:var(--v3)}.l2{color:var(--v2)}.l1{color:var(--v1)}.l0{color:var(--v0)}
+.src{font-size:14px;color:var(--mut)}.src a{margin-right:12px;display:inline-block}
+details{margin-top:12px}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;color:var(--act);list-style:none}summary::-webkit-details-marker{display:none}summary::before{content:"+";width:20px;font-size:20px;flex:none}details[open]>summary::before{content:"−"}
+textarea{width:100%;font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;min-height:190px;background:var(--soft);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:12px}
+input[type=search],input[type=text]{min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);padding:0 14px;width:min(320px,100%)}
+.fil{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 6px;align-items:center}.fil button,.seg4 button{background:none;border:1px solid var(--line);padding:0 14px;font-size:15px}.fil button:hover,.seg4 button:hover{border-color:var(--act)}.fil button[aria-pressed=true],.seg4 button[aria-pressed=true]{background:var(--act);color:var(--on);border-color:var(--act);font-weight:600}.fil input{margin-left:auto}@media(max-width:760px){.fil input{margin-left:0;width:100%}}
+.tb{overflow-x:auto;margin-top:10px}.tb table{border-collapse:collapse;width:100%;font-size:15px}.tb th,.tb td{text-align:left;border-top:1px solid var(--line);padding:8px 14px 8px 0;vertical-align:top}.tb th{font-weight:600;color:var(--mut);font-size:14px;border-top:0}
+/* inicio */
+.her{background:var(--ox2);color:#fff;color-scheme:dark;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);min-height:min(500px,66vh)}
+.her>div{padding:clamp(24px,4vw,56px) max(16px,3vw);align-self:center}.her p{color:#f1d3d6}.her h2{font-size:clamp(30px,3.7vw,50px);margin:8px 0 12px;line-height:1.05}.her .go{background:var(--bile);color:#26090f}.her .sec{border-color:#ffffff66}.her .sec:hover{background:#ffffff14}
+.her figure{margin:0;position:relative;background:#000;overflow:hidden;min-height:240px}.her img,.her figure>svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.her figure>svg{background:#2b0d14}.her text{display:none}.her figcaption{position:absolute;right:0;bottom:0;background:#000c;font-size:13px;padding:4px 10px}.her figcaption a{color:#fff}
+.her .seg4{margin-top:8px}.her .seg4 button{border-color:#ffffff55;color:#fff}.her .seg4 button[aria-pressed=true]{background:#fff;color:#4c1520;border-color:#fff}.her label{display:block;font-weight:600;margin-top:26px}.her .d{font-size:15px;margin-top:8px}
+@media(max-width:760px){.her{grid-template-columns:minmax(0,1fr)}.her figure{order:-1;min-height:min(38vh,300px)}}
+.mar{background:var(--ox);color:#fff;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px}.mar button{text-align:left;background:none;border:0;border-radius:0;padding:18px max(16px,3vw);line-height:1.3}.mar button:hover{background:#ffffff12}.mar button+button{border-left:1px solid #ffffff2b}.mar b{display:block;font-size:30px;font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}.mar span{color:#f1d3d6;font-size:15px}.mar :focus-visible,.mar:focus-visible{outline-color:var(--bile);outline-offset:-3px}
+.mar i{display:block;height:5px;border-radius:3px;background:#ffffff2e;margin-top:10px;overflow:hidden}.mar i u{display:block;height:100%;background:var(--bile)}
+@media(max-width:560px){.mar button{padding:12px 10px}.mar b{font-size:22px}.mar span{font-size:13px;display:block}}
+.sec1{padding-block:30px 48px}.sec1>h2{font-size:clamp(24px,2.6vw,32px)}.sec1 h3{font-size:19px;margin:26px 0 10px}
+.gr{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:12px}
+.pc{display:grid;grid-template-columns:104px minmax(0,1fr);text-align:left;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:0;overflow:hidden;line-height:1.3;transition:border-color .15s,transform .15s}.pc:hover{border-color:var(--act);transform:translateY(-2px)}
+.pc>img,.pc>svg{width:104px;height:100%;min-height:118px;max-height:150px;object-fit:cover;background:#2b0d14;display:block}.pc>img{background:#000}.pc text{display:none}
+.pc>span{padding:11px 13px;display:grid;gap:3px;align-content:start}.pc b{font-weight:600}.pc small{font-size:14px;color:var(--mut)}.pc .vs{display:flex;gap:4px;margin-top:5px;align-items:center;font-size:13px;color:var(--mut)}.vs i{width:26px;height:7px;border-radius:4px;background:var(--line);overflow:hidden}.vs i u{display:block;height:100%;background:var(--v3)}.pc em{font-style:normal;font-weight:600;color:var(--act);font-size:14px}
+/* consulta */
+.ws{display:grid;grid-template-columns:minmax(0,1.16fr) minmax(0,1fr);align-items:start}
+.sala{color-scheme:dark;background:#120709;color:#f6eeed;position:sticky;top:0;height:100vh;height:100dvh;display:flex;flex-direction:column;padding:16px max(14px,1.5vw) 14px;gap:10px;overflow-y:auto}.sala :focus-visible{outline-color:var(--bile)}
+.pac{display:flex;flex-wrap:wrap;gap:6px 26px;justify-content:space-between;align-items:end}.pac h2{font-size:clamp(21px,2vw,28px)}.who{color:var(--mut);font-size:15px}
+.kpi{display:flex;gap:22px;margin:0}.kpi dt{font-size:13px;color:var(--mut)}.kpi dd{margin:0;font-size:19px;font-weight:700;line-height:1.2;white-space:nowrap}
+.pacs{background:#000;border-radius:12px;overflow:hidden;flex:1;min-height:270px;display:flex;flex-direction:column;position:relative}
+.est{display:flex;gap:6px;padding:8px;overflow-x:auto;background:#1e1012;flex:none}
+.est button{flex:none;display:flex;gap:9px;align-items:center;background:none;border:1px solid #513a3d;padding:3px 11px 3px 4px;font-size:14px;line-height:1.2;text-align:left}.est button:hover{border-color:#a98b8f}
+.est img,.est i{width:46px;height:38px;object-fit:cover;border-radius:5px;background:#4c1520;display:block}.est i svg{width:100%;height:100%}.est i text{display:none}.est small{display:block;color:#bca9ab;font-size:13px}
+.est button[aria-pressed=true]{background:var(--bile);color:#1c1800;border-color:var(--bile)}.est button[aria-pressed=true] small{color:#443f00}
+.lz{flex:1;min-height:0;display:grid;grid-template-rows:minmax(0,1fr);grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;overflow:hidden;touch-action:pan-y}
+.lz.z{cursor:grab;touch-action:none}.lz figure{margin:0;overflow:hidden;position:relative;height:100%}.lz img{width:100%;height:100%;object-fit:contain;display:block;user-select:none;transform-origin:center}
+.lz figcaption{position:absolute;left:8px;bottom:6px;font-size:13px;background:#000b;padding:2px 7px;border-radius:4px}.lz svg{width:100%;height:100%;display:block;background:radial-gradient(#3b131c,#1d080d)}.lz text{font:600 14px "Schibsted Grotesk",sans-serif;fill:#fff}
+.tl{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:7px 8px;background:#1e1012;font-size:14px;flex:none}.tl button{background:#38262a;border:0;padding:0 10px;min-width:42px}.tl button:hover{background:#523a3f}.tl button[aria-pressed=true]{background:var(--bile);color:#1c1800}
+.tl label{display:flex;gap:8px;align-items:center;margin-left:auto}.tl input{width:74px;height:44px;accent-color:var(--bile)}
+.pie{font-size:15px;line-height:1.4;flex:none}.pie small{display:block;color:var(--mut);font-size:13px;margin-top:2px}
+.pacs.full{position:fixed;inset:0;z-index:9;border-radius:0}
+.lab{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:0 16px;margin:0;flex:none}.lab div{border-top:1px solid var(--line);padding:6px 0 0}.lab dt{font-size:13px;color:var(--mut)}.lab dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.3}.lab s{display:block;text-decoration:none;font-weight:400;font-size:13px;color:var(--mut)}.lab .nv{border-top-color:var(--bile)}.lab .nv dd{color:var(--bile)}.lab svg{display:block;width:100%;height:20px;margin-top:2px;overflow:visible}.lab polyline{fill:none;stroke:currentColor;stroke-width:2;vector-effect:non-scaling-stroke}
+.dec{padding:14px max(16px,2.2vw) 48px;max-width:820px}
+.ag{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:12px;border-bottom:1px solid var(--line)}.ag button{background:none;border:1px solid var(--line);padding:0 14px;font-size:15px}.ag button:hover{border-color:var(--act)}.ag #aj{margin-left:auto;color:var(--act);font-weight:600}
+.rec{display:flex;overflow-x:auto;padding:14px 0 4px;margin:0;list-style:none;scrollbar-width:thin}.rec li{flex:1 0 116px;max-width:170px;overflow-wrap:anywhere;position:relative}.rec li::before{content:"";position:absolute;top:14px;left:0;right:0;height:2px;background:var(--line)}.rec li:first-child::before{left:14px}.rec li:last-child::before{right:auto;width:14px}
+.rec button,.rec span{display:block;width:100%;background:none;border:0;padding:29px 10px 0 0;text-align:left;font-size:14px;line-height:1.25;position:relative;min-height:62px}.rec small{display:block;color:var(--mut);font-size:13px}.rec button:hover{color:var(--act)}
+.rec i{position:absolute;left:0;top:4px;width:22px;height:22px;border-radius:50%;background:var(--bg);border:2px solid var(--mut);display:grid;place-items:center;font:700 13px/1 "Schibsted Grotesk",sans-serif;color:var(--bg)}.rec i.l3{background:var(--v3);border-color:var(--v3)}.rec i.l2{background:var(--v2);border-color:var(--v2)}.rec i.l1{background:var(--v1);border-color:var(--v1)}.rec i.l0{background:var(--v0);border-color:var(--v0)}.rec span{font-weight:600}.rec span i{border:6px solid var(--act)}
+.ctx{color:var(--mut);font-size:15px;margin-top:14px}
+.q{margin-top:18px}.q h2{font-size:clamp(24px,2.1vw,30px);font-weight:700}.q>p{margin-top:9px}
+.opts{display:grid;gap:9px;margin-top:18px}
+.opt{display:flex;gap:13px;align-items:center;text-align:left;width:100%;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:13px 15px;line-height:1.35;transition:background .15s,border-color .15s}.opt:hover:not([disabled]){border-color:var(--act);background:var(--soft)}
+.opt i{flex:none;width:28px;height:28px;border-radius:50%;background:var(--soft);border:1px solid var(--line);display:grid;place-items:center;font:600 14px/1 "Schibsted Grotesk",sans-serif;color:var(--mut)}.opt[role=checkbox] i{border-radius:7px}.opt:hover:not([disabled]) i{border-color:var(--act);color:var(--act)}
+.opt[aria-checked=true]{border-color:var(--act);background:var(--sel)}.opt[aria-checked=true] i{background:var(--act)!important;border-color:var(--act);color:var(--on)!important}
+.opt small{flex:none;margin-left:auto;color:var(--mut);font-size:14px;white-space:nowrap}
+.pick{font-weight:600;font-size:18px}
+.ver{margin-top:16px;border-radius:12px;background:var(--soft);display:grid;gap:12px;padding:0 18px 16px;overflow:hidden}
+.esc{margin:0 -18px;padding:13px 18px;background:var(--c);color:light-dark(#fff,#1a0a0d);display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:space-between}.esc b{font-size:21px;line-height:1.15}.esc span{display:flex;gap:4px}.esc i{width:26px;height:8px;border-radius:4px;background:currentColor;opacity:.28}.esc i.s{opacity:1}
+.chs{display:grid;gap:7px}
+.ch{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:1px 14px;align-items:center;text-align:left;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:9px 13px;line-height:1.35}.ch:hover{border-color:var(--act)}.ch b{font-weight:700;color:var(--act)}.ch span{font-size:14px;font-variant-numeric:tabular-nums;grid-column:1}.ch .fx{grid-column:2;grid-row:1/3}.ch.sf>*{grid-column:1/-1}
+.ch.gd{padding:13px 15px}.ch.gd span.c{grid-column:1/-1;font-size:15px;color:var(--mut);margin-top:5px}
+.apl{border-top:1px solid var(--line);padding-top:10px}.apl b{font-weight:600}.ni{white-space:nowrap}
+.res{display:grid;margin-top:14px}.res>div{border-top:1px solid var(--line);padding:10px 0;display:grid;gap:3px}.res .r1{display:flex;gap:2px 14px;flex-wrap:wrap;justify-content:space-between}.res b{font-weight:600}.res .w{color:var(--mut);font-size:15px}
+.sim{font-size:15px}.res .sim{border-left:2px solid var(--line);padding-left:10px;margin-top:4px}.pru{justify-self:start;background:none;border:1px solid var(--line);padding:0 14px;font-size:15px;margin-top:6px}.pru:hover{border-color:var(--act)}
+.ho{list-style:none;margin:0;padding:0 0 0 16px;border-left:2px solid var(--line);font-size:15px}.ho li{padding:0 0 12px;position:relative}.ho li::before{content:"";position:absolute;left:-22px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--act)}.ho b{font-weight:600;color:var(--act)}
+.aviso{font-size:14px;color:var(--mut);margin-top:26px;border-top:1px solid var(--line);padding-top:12px}.aviso button{background:none;border:0;padding:0;color:var(--act);text-decoration:underline;text-underline-offset:3px;font-size:14px}
+.fin{display:flex;gap:20px;align-items:center;margin-top:18px}.ani{flex:none;width:124px;height:124px;border-radius:50%;background:conic-gradient(var(--act) calc(var(--p)*1%),var(--line) 0);display:grid;place-items:center}.ani b{width:98px;height:98px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-size:30px}
+.dd{margin:0;border-bottom:1px solid var(--line)}.dd summary{color:var(--ink);gap:4px 10px;padding:6px 0}.dd summary span:first-child{flex:1}.dd[open]{padding-bottom:16px}.big{flex:none;font-size:52px;font-weight:700;line-height:1}
+.mip{border:1px solid var(--line);border-radius:10px;padding:11px 15px;margin-top:14px;font-size:15px;overflow-wrap:anywhere}.mip b{font-weight:600}
+.plan label,.va label{font-weight:600;display:block;margin:18px 0 6px}.plan textarea,.va textarea{min-height:96px}.seg4{display:flex;flex-wrap:wrap;gap:6px}
+.vot{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px}.vt2{display:flex;align-items:center;gap:2px}.vt2 button{width:44px;background:none;border:1px solid var(--line);font-size:19px}.vt2 output{min-width:30px;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+.bv{display:grid;grid-template-columns:minmax(0,1fr) 40px;gap:3px 10px;font-size:15px;align-items:center}.bv i{height:10px;background:var(--act);border-radius:0 4px 4px 0;display:block}.bv span{grid-column:1/-1;line-height:1.3}.bv b{font-variant-numeric:tabular-nums}
+@media(max-width:899px){.ws{grid-template-columns:minmax(0,1fr)}.sala{position:static;height:auto;padding-bottom:16px;overflow:visible}.pacs:not(.full){flex:none;height:min(50vh,104vw);min-height:310px}.dec{max-width:none}.fija{position:sticky;bottom:var(--pie);background:var(--bg);padding:10px 0;z-index:2;border-top:1px solid var(--line)}.fija .go{flex:1}}
+@media(max-width:480px){.tl label{margin-left:0;flex:1}.tl input{flex:1}.kpi{gap:18px}.lab{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:900px) and (max-height:760px){.sala{height:auto;min-height:100vh}.pacs{min-height:360px}}
+/* estudios */
+.vw{padding-block:30px 48px}.vw>h2{font-size:clamp(28px,3.2vw,42px)}.vw>p{margin-top:8px;max-width:70ch;color:var(--mut)}
+.lst h3{font-size:20px;margin:28px 0 4px}
+.eh,.et{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(200px,1fr) 176px;gap:4px 24px;align-items:center;width:100%}.eh{font-size:13px;color:var(--mut);padding:4px 8px}.et{text-align:left;background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:12px 8px}.et:hover{background:var(--soft)}.et b{font-weight:700}.et:hover b{color:var(--act)}.et .p{display:block;color:var(--mut);font-size:15px;line-height:1.35}.et .v{font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.35}.et .v small{display:block;font-size:13px;color:var(--mut);font-weight:400}
+@media(max-width:760px){.eh{display:none}.et{grid-template-columns:minmax(0,1fr) 150px}.et .n{grid-column:1/-1}}
+.fx{position:relative;height:26px}.fx i{position:absolute;display:block}.fx .u{left:var(--u);top:0;bottom:0;border-left:1px dashed var(--mut)}.fx .c{top:12px;height:3px;background:var(--act);border-radius:2px}.fx .m{width:13px;height:13px;margin:-6px 0 0 -6px;top:13.5px;background:var(--act);border-radius:3px}.fx .m.sin{background:var(--bg);border:2px solid var(--act)}.fx .g{width:3px;height:26px;top:0;margin-left:-1px;background:var(--v1);border-radius:2px}
+dialog{border:0;padding:0;margin:0 0 0 auto;height:100dvh;max-height:none;width:min(620px,100vw);max-width:none;background:var(--bg);color:var(--ink)}dialog.ancho{width:min(1060px,100vw)}dialog::backdrop{background:#14060acc}
+dialog[open]{animation:ent .2s ease-out}@keyframes ent{from{transform:translateX(40px);opacity:0}}
+.dh{position:sticky;top:0;z-index:2;background:var(--ox);color:#fff;padding:12px 24px;display:flex;gap:14px;align-items:center;justify-content:space-between}.dh b{font-size:17px}.dh button{background:none;border:1px solid #ffffff66;padding:0 14px}.dh :focus-visible{outline-color:var(--bile)}
+.db{padding:24px 24px 48px}.db h2{font-size:27px}.db h3{font-size:18px;margin:24px 0 8px}.db>p{margin-top:8px}.fc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 40px;align-items:start}@media(max-width:800px){.fc{grid-template-columns:minmax(0,1fr)}.db{padding:20px 16px 40px}.dh{padding-inline:16px}}
+.con{font-size:20px;line-height:1.35;font-weight:600;margin-top:12px!important;color:var(--act);max-width:46ch}
+.pi{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:16px 0 0;font-size:15px}.pi dt{color:var(--mut)}.pi dd{margin:0}
+.med{display:grid;gap:16px}.med .t{font-size:15px;font-weight:600}.br{display:grid;grid-template-columns:minmax(0,1fr) 84px;gap:2px 10px;align-items:center;font-size:14px;margin-top:4px}.br span{grid-column:1/-1;color:var(--mut);line-height:1.25}.br i{display:block;height:14px;border-radius:0 4px 4px 0;background:var(--act)}.br i.k{background:var(--mut);opacity:.65}.br i.nr{background:repeating-linear-gradient(90deg,var(--act) 0 8px,transparent 8px 12px)}.br b{font-variant-numeric:tabular-nums;font-weight:600}
+.cien{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 24px;margin-top:6px}.cien p{font-size:14px;line-height:1.3;color:var(--mut)}.cien b{font-size:26px;color:var(--ink);display:block;line-height:1.15}.pun{display:grid;grid-template-columns:repeat(10,1fr);gap:3px;max-width:190px;margin-top:7px}.pun i{aspect-ratio:1;border-radius:50%;background:var(--line)}.pun i.s{background:var(--act)}.k .pun i.s{background:var(--mut)}
+.efs{display:grid;gap:10px;margin-top:4px}.efs>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;font-size:15px}.efs .fx{grid-column:1/-1}.efs b{font-variant-numeric:tabular-nums;font-weight:600}
+.eje{position:relative;height:20px;font-size:13px;color:var(--mut)}.eje span{position:absolute;transform:translateX(-50%)}.lad{display:flex;justify-content:space-between;gap:16px;font-size:13px;color:var(--mut)}
+.ojo{background:var(--soft);border-radius:12px;padding:14px 18px 16px;margin-top:20px}.ojo h3{margin-top:0}
+.pre{margin-top:4px}.pre .opts{margin-top:10px}.opt.ok{border-color:var(--v3);background:var(--soft)}.opt.no{border-color:var(--v0);background:var(--soft)}.opt.ok i{background:var(--v3);color:var(--bg)}.opt.no i{background:var(--v0);color:var(--bg)}.opt[disabled]{cursor:default;color:var(--ink);opacity:1}.exp{margin-top:12px}
+/* repaso, validar, agenda */
+.rp .q{margin-top:20px;max-width:760px}.dos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px;align-items:start}@media(max-width:900px){.dos{grid-template-columns:minmax(0,1fr)}}.dos h3{font-size:21px;margin:0 0 6px}
+.prg{height:8px;border-radius:4px;background:var(--line);margin-top:4px;overflow:hidden;max-width:760px}.prg i{display:block;height:100%;background:var(--act);transition:width .25s}
+.cj{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:0 28px;margin:22px 0 0}.cj div{border-top:2px solid var(--act);padding:9px 0}.cj dt{color:var(--mut);font-size:15px}.cj dd{margin:0;font-size:32px;font-weight:700;line-height:1.15}
+.cal{display:grid;gap:14px;margin-top:14px}.cal div{font-size:15px}.cal i{display:block;position:relative;height:16px;background:var(--line);border-radius:4px;margin-top:4px}.cal i u{position:absolute;inset:0 auto 0 0;background:var(--act);border-radius:4px}.cal i s{position:absolute;top:-4px;bottom:-4px;width:3px;margin-left:-1px;background:var(--v1);border-radius:2px}
+.est2{margin-top:18px}.est2 input{width:100%;height:44px;accent-color:var(--act);margin:0}.est2 output{font-size:40px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}
+.jue{display:grid;gap:8px;margin-top:10px}.jue button{display:block;width:100%;text-align:left;background:none;border:1px solid var(--line);border-radius:10px;padding:12px 15px;line-height:1.4}.jue b{display:block;font-weight:600}.jue span{color:var(--mut);font-size:15px}.jue button:hover{border-color:var(--act)}.jue button[aria-pressed=true]{border-color:var(--act);background:var(--sel)}
+.va h3{font-size:20px;margin:30px 0 6px}.va .paso{max-width:860px}.va .ho{margin-top:14px}.vo{border-top:1px solid var(--line);padding:13px 0;display:grid;gap:8px}.vo b{font-weight:600}
+.min{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.min figure{margin:0;width:min(270px,100%);font-size:14px;color:var(--mut);line-height:1.35}.min img{width:100%;height:180px;object-fit:contain;background:#000;border-radius:10px;display:block;margin-bottom:5px}
+.pls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:0 44px}
+.pl{display:grid;gap:0}.pl button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 14px;text-align:left;background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:10px 6px;line-height:1.35}.pl button:hover{background:var(--soft)}.pl b{font-weight:600}.pl span{color:var(--mut);font-size:14px}.pl .es{grid-row:1/3;grid-column:2;align-self:center;text-align:right}.pl button[aria-current=true]{background:var(--soft)}.pl .es b{color:var(--act);display:block}
+.foot{background:var(--soft);border-top:1px solid var(--line);padding-block:28px 36px}.foot h2{font-size:22px}.foot p{max-width:78ch;margin-top:8px}.refs{columns:2;column-gap:44px;margin-top:8px;font-size:15px}@media(max-width:700px){.refs{columns:1}}.refs div{break-inside:avoid;margin-bottom:18px}.refs h3{font-size:16px;margin-bottom:4px}.refs a{display:block;padding:4px 0}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.rv{border:1px solid var(--v1);border-radius:10px;padding:11px 15px;margin-top:14px;font-size:15px}.rv b{color:var(--v1)}.rv .row{margin-top:8px}.pc .au{color:var(--v1)}
+/* dentro de Oncoapp: colores de la app y menú arriba en el móvil */
+.emb{--bg:#fff;--ink:#1a1a18;--mut:#5c5b57;--line:#e5e4e0;--soft:#f4f4f2;--sel:#e1f5ee;--ox:#0f6e56;--ox2:#0a4a3a;--act:#0f6e56;--on:#fff}
+.emb .sala,.emb .her{--bg:#0d1513;--ink:#f1f6f4;--mut:#a9bab4;--line:#2c3d38;--act:#7fd6bd}.emb .sala{background:#0b1210}.emb .est,.emb .tl{background:#15211d}.emb .tl button{background:#263832}.emb .est button{border-color:#3a4f48}
+.emb .her p,.emb .mar span,.emb .rail{color:#d8efe7}.emb .her .seg4 button[aria-pressed=true]{color:#0a4a3a}
+@media(max-width:899px){.emb{--pie:0px}.emb .rail{inset:0 0 auto 0;padding:4px 6px}.emb body{padding-top:62px}.emb .rec,.emb .q{scroll-margin-top:70px}}
+</style></head><body>
+<nav class="rail" id="vt" aria-label="Secciones"><h1>Consulta HPB</h1>
+<button data-v="ini"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Inicio</button>
+<button data-v="caso"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v6a4 4 0 008 0V3M10 13v2a5 5 0 0010 0v-2"/><circle cx="20" cy="11" r="2"/></svg>Consulta</button>
+<button data-v="est"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M4 8h7M7 6v4M9 16h11M15 14v4"/></svg>Estudios</button>
+<button data-v="rep"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.6-5.9M4 4v4.5h4.5M12 8v4.5l3 2"/></svg>Repaso<span id="rn"></span></button>
+<button data-v="val"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8.5 12l2.5 2.5 4.5-5"/></svg>Validar</button></nav>
+<main id="vIni" hidden></main>
+<main id="vCaso" class="ws"><div class="sala"><div class="pac"><div><p class="who" id="who"></p><h2 id="mot"></h2></div><dl class="kpi" id="kpi"></dl></div>
+<div class="pacs" id="pacs"><div class="est" id="est" role="group" aria-label="Estudios de imagen"></div><div class="lz" id="lz"></div>
+<div class="tl" id="tl"><button id="zm" aria-label="Alejar">−</button><button id="zp" aria-label="Acercar">+</button><button id="iv" aria-pressed="false">Invertir</button><button id="cmp" aria-pressed="false">Comparar</button><button id="rz" aria-label="Restablecer imagen" title="Restablecer">↺</button><button id="fu" aria-pressed="false">Ampliar</button><label>Contraste<input type="range" id="ct2" min="60" max="220" value="100"></label></div></div>
+<p class="pie" id="pie"></p><dl class="lab" id="labs"></dl></div>
+<div class="dec"><div class="ag" id="ag"></div><ol class="rec" id="rec" aria-label="Recorrido del caso"></ol><div id="rv"></div><p class="ctx" id="ea"></p><div class="q" id="q" aria-live="polite"></div><details id="hd" open><summary>Historia oncológica</summary><ul class="ho" id="ho"></ul></details><p class="aviso">Paciente ficticio, para entrenamiento. No sustituye a la guía ni al comité. <button id="lim">Límites y fuentes</button></p></div></main>
+<main class="in vw" id="vEst" hidden><h2>Estudios de referencia</h2><p>Los 47 estudios que sostienen las decisiones de la consulta. Cada ficha recoge el diseño, el resultado, lo que cambia en la práctica y dónde hay que leer con cautela.</p><div class="fil"><span id="fil" role="group" aria-label="Filtrar por tumor" style="display:contents"></span><input type="search" id="eb" placeholder="Buscar ensayo o fármaco" aria-label="Buscar ensayo o fármaco"></div><div class="lst" id="lst"></div></main>
+<main class="in vw" id="vRep" hidden><div class="rp" id="rp" aria-live="polite"></div></main>
+<main class="in vw" id="vVal" hidden><div id="va"></div></main>
+<dialog id="dlg" aria-labelledby="dt"><div class="dh"><b id="dt"></b><button id="dx">Cerrar</button></div><div class="db" id="db"></div></dialog>
+<section class="foot" id="foot"><div class="in"><h2>Límites y fuentes</h2>
+<p>Pacientes ficticios, para entrenamiento: no sustituye a la guía, la ficha técnica ni al comité. Las imágenes son reales y proceden de otros pacientes, publicados con licencia CC BY 4.0. Se parecen al caso, pero medidas y tratamientos no coinciden del todo. No sirven para diagnóstico.</p>
+<details><summary>Cómo se ha hecho y qué falta por contrastar</summary><p>El nivel de cada opción es una propuesta redactada a partir de guías y ensayos. No la ha validado todavía ningún comité de expertos: para eso está la sección Validar.</p><p>Los tiempos hasta la progresión se sortean con la mediana del ensayo citado, entre los percentiles 10 y 90 de una curva exponencial. Sirven para que cada partida sea distinta; no predicen nada.</p>
+<p>Los grados ESMO de vía biliar y de páncreas metastásico (2025) proceden del texto completo. Los de páncreas localizado, vía biliar resecable y hepatocarcinoma están tomados de sus adaptaciones Pan-Asia, de acceso abierto, que pueden diferir en algún matiz de la guía europea. La guía ESMO de tumores neuroendocrinos es de 2020, anterior a NETTER-2, CABINET y COMPETE. Las guías ENETS de 2023 se leyeron a través de un resumen automático de su texto completo: comprueba el grado exacto antes de citarlo.</p><p>Los pasos de manejo de síntomas y toxicidad (opioides, compresión medular, ajuste de dosis, reintroducción de fármacos) responden a práctica clínica general cuando no llevan cita. Revísalos con tu protocolo local antes de usar el simulador en docencia.</p>
+<p>No se han podido consultar a texto completo las guías originales enlazadas de 2020, 2022, 2023 y hepatocarcinoma 2025, ni la de toxicidad inmunomediada. La actualización de daraxonrasib de 2026 se leyó a través de un resumen. Las cifras de los ensayos proceden de sus resúmenes. Las medianas de SLP usadas para el sorteo en TOPAZ-1, KEYNOTE-966 e HIMALAYA no figuran en ellos y se han contrastado con crónicas de congreso y una revisión. La de CheckMate 9DW sigue pendiente.</p>
+<p>Las fichas de Estudios se han escrito a partir de los resúmenes de PubMed y sus cifras se han cotejado con ellos. En 13 se ha añadido un apartado con datos del texto completo, consultado en PubMed Central. No sustituyen a leer el artículo: los criterios de inclusión completos, los subgrupos y buena parte de la toxicidad no están en un resumen. Las secciones de cautela y las preguntas son lectura propia, no de los autores.</p>
+</details><details><summary>Bibliografía e imágenes</summary><div class="refs" id="refs"></div></details></div></section>
+
+<script src="casos.js"></script><script src="estudios.js"></script><script src="casos2.js"></script><script src="textos.js"></script>
+<script type="module" src="extra.js"></script>
+<script type="module">{
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const LV=['Riesgo evitable','Discutible','Aceptable','De elección'];
+let S={cur:'c1',ui:2,modo:'now',runs:{},vista:'ini',rep:{},fil:'todos',hechas:{},jue:'gui',cal:{},test:[],val:{n:'',r:{}},jur:{},rev:{}},sel=new Set();
+const val=(x,s)=>typeof x==='function'?x(s):x;
+const rnd=(seed,k)=>{let h=(seed^Math.imul(k+1,2654435761))>>>0;h=Math.imul(h^h>>>15,2246822507)>>>0;h=Math.imul(h^h>>>13,3266489909)>>>0;return((h^h>>>16)>>>0)/4294967296};
+const cas=id=>CASOS.find(c=>c.id===id);
+const nuevo=(id,prev)=>{const ks=Object.keys(cas(id).vars),seed=Math.random()*4294967296>>>0,h=S.hechas[id]||{},li=ks.filter(k=>h[k]==null&&k!==prev);let v=li.length?li[seed%li.length]:ks[seed%ks.length];if(prev&&!li.length)v=ks[(ks.indexOf(prev)+1)%ks.length];return S.runs[id]={v,seed,d0:Date.now(),picks:[],ver:true,plan:{},votos:{}}};
+const run=()=>S.runs[S.cur]||nuevo(S.cur);
+const meses=d=>{const m=d/30.4;return (m<10?m.toFixed(1).replace('.',','):Math.round(m))+(m.toFixed(1)==='1.0'?' mes':' meses')};
+const fecha=(r,t)=>{const d=new Date(r.d0+t*864e5);return String(d.getMonth()+1).padStart(2,'0')+'/'+d.getFullYear()};
+const orden=(r,nid,n)=>{const a=[...Array(n).keys()];let b=0;for(const c of nid)b=b*31+c.charCodeAt()|0;for(let i=n-1;i>0;i--){const j=Math.floor(rnd(r.seed^b,i)*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+
+function lab(st,o){for(const[k,v]of Object.entries(o||{})){(st.labs[k]??=[]);if(st.labs[k].at(-1)!==v)st.labs[k].push(v)}}
+function ho(st,x){x=val(x,st);if(x)st.ho.push([st.t,x])}
+function entra(st,c,nid){st.node=nid;st.nota='';const n=c.n[nid];
+  if(n.prog){if(st.pend){const p=st.pend,u=.1+.8*rnd(st.seed,st.k*7+3),dd=p.m*30.4*(-Math.log(u)/Math.LN2),t=Math.max(st.t+14,p.t+dd);st.nota=`Progresión simulada a los ${meses(t-p.t)} de iniciar la línea (mediana ${p.r?'del ensayo':'supuesta'}: ${String(p.m).replace('.',',')} meses).`;st.t=t;st.pend=null}else st.t+=90}
+  const i=n.in;if(i){st.t+=val(i.d,st)||0;lab(st,val(i.lab,st));Object.assign(st.les,val(i.les,st));if(i.ecog!=null)st.ecog=i.ecog;ho(st,i.ho)}st.vis.push([nid,st.t])}
+function aplica(st,x){lab(st,val(x.lab,st));Object.assign(st.les,val(x.les,st));if(x.ecog!=null)st.ecog=x.ecog}
+function juega(r,c,hasta){
+  const st={v:r.v,seed:r.seed,k:0,t:0,f:{},labs:{},ecog:c.ecog,les:{...c.les},ho:[],pend:null,log:[],vis:[],node:null};
+  lab(st,c.labs);ho(st,c.hoIni);entra(st,c,c.ini);
+  for(const p of r.picks.slice(0,hasta)){st.k++;const n=c.n[st.node],e={n:st.node,h:val(n.h,st),p:val(n.p,st),nota:st.nota,t0:st.t,k:st.k-1};
+    if(n.t==='p'){const it=n.i.map((x,i)=>({...x,i,on:p.includes(i),vis:!x.if||x.if(st)})).filter(x=>x.vis);
+      let d=0,md=0,mk=0,ex=0;e.its=it.map(x=>{const q=val(x.n,st),o={l:x.l,on:x.on,q,r:val(x.r,st),w:x.w,m:val(x.m,st),d:x.d,bg:x.bg};if(x.on&&!x.bg)d=Math.max(d,x.d);if(!x.on&&q===2){mk++;o.md=val(x.md,st)||0;md+=o.md}if(x.on&&q===0)ex++;return o});
+      st.t+=d+md;e.lv=Math.max(0,3-mk-(ex?1:0));e.mk=mk;e.ex=ex;e.pts=Math.max(0,3-mk-.5*ex);e.ev=n.ev||[];ho(st,n.ho);aplica(st,n);e.x=''}
+    else{const o=n.o[p];e.l=val(o.l,st);e.lv=e.pts=val(o.v,st);e.f=val(o.f,st);e.x=val(o.x,st);e.ev=val(o.ev,st)||[];e.i=p;e.pf=val(o.pfs,st);e.alt=n.o.map((q,i)=>i===p?0:{i,x:val(q.x,st),pf:val(q.pfs,st),l:val(q.l,st),lv:val(q.v,st),f:val(q.f,st),ev:val(q.ev,st)||[]}).filter(Boolean).sort((a,b)=>b.lv-a.lv);
+      const h=val(o.ho,st),pf=val(o.pfs,st),set=val(o.set,st);Object.assign(st.f,set);
+      if(pf)st.pend={m:pf[0],r:pf[1],t:st.t+(o.d||0)};st.t+=val(o.d,st)||0;ho(st,h);aplica(st,o)}
+    e.dt=st.t-e.t0;st.log.push(e);const g=val((n.t==='p'?n:n.o[p]).go,st);
+    if(p===r.picks[r.picks.length-1]&&st.k===r.picks.length&&r.ver===false){st.espera=e;return st}
+    entra(st,c,g)}
+  return st}
+
+function anatomia(l,c){const L=l.t||[],li=L.map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff1d6" stroke="#2a0a10" stroke-width="2"/><circle cx="${x-r*.25}" cy="${y-r*.3}" r="${r*.45}" fill="#fff"/>`).join('');
+ const desc=`${L.length?L.length+(L.length>1?' lesiones visibles':' lesión visible'):'Sin tumor visible'}${l.stent?', prótesis biliar':''}${l.asc?', ascitis':''}`;
+ return `<svg viewBox="20 30 500 385" role="img" aria-label="Esquema anatómico. ${desc}"><defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="${l.cirr?'#a8614a':'#b8494f'}"/><stop offset="1" stop-color="${l.cirr?'#7d3f33':'#8b2b38'}"/></linearGradient><linearGradient id="pg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f3c78d"/><stop offset="1" stop-color="#d9995a"/></linearGradient></defs>
+ ${l.asc?'<path d="M30 250C60 420 460 425 505 250C440 330 120 330 30 250Z" fill="#d5d84a" opacity=".28"/>':''}
+ <path d="M345 60C405 45 458 92 444 142C428 192 345 208 272 202C288 184 332 176 346 150C356 128 334 98 345 60Z" fill="#c4798a" opacity=".55"/>
+ <ellipse cx="488" cy="158" rx="24" ry="44" fill="#7d3a5e"/>
+ <path d="M326 412V215" stroke="#e2463f" stroke-width="11" stroke-linecap="round"/>
+ <path d="M292 412C296 340 298 300 296 262C290 225 262 190 236 164M296 262C340 246 410 232 470 178" stroke="#5f86d6" stroke-width="11" fill="none" stroke-linecap="round"/>
+ ${l.qx?'':'<path d="M276 204C232 200 204 226 206 276C208 326 238 350 306 346" stroke="#df9a8c" stroke-width="24" fill="none" stroke-linecap="round"/>'}
+ <path d="${l.qx?'M318 262C350 258 384 256 420 240C450 225 460 205 447 195C431 186 405 205 375 212C350 217 330 219 316 224Z':'M238 256C233 300 248 327 276 323C297 320 290 290 306 274C332 260 384 258 420 240C450 225 460 205 447 195C431 186 405 205 375 212C340 218 310 220 285 230C260 236 241 240 238 256Z'}" fill="url(#pg)" stroke="#a8672f" stroke-width="1.5"/>
+ <path d="M32 122C40 50 150 26 260 46C332 56 372 76 374 100C342 126 300 130 266 151C236 180 190 206 140 226C82 246 36 226 32 172Z" fill="url(#hg)" stroke="#5d1622" stroke-width="2"/>
+ <path d="M44 118C56 66 150 42 250 58" stroke="#fff" stroke-width="5" opacity=".22" fill="none" stroke-linecap="round"/>
+ ${l.cirr?'<g fill="#fff" opacity=".12">'+[[80,90],[120,75],[165,70],[210,80],[255,85],[300,90],[70,140],[180,160],[220,140],[90,205],[140,195],[335,92]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="13"/>`).join('')+'</g>':''}
+ ${l.tpv?'<path d="M236 164C222 150 200 142 172 138" stroke="#fff1d6" stroke-width="9" fill="none" stroke-linecap="round" stroke-dasharray="13 5"/>':''}
+ <path d="M190 138C210 146 226 154 238 170C250 200 ${l.qx?'256 215 262 236':'256 250 256 296'}M290 112C268 128 250 146 238 170" stroke="#b9bd2f" stroke-width="${l.bile?13:7}" fill="none" stroke-linecap="round"/>
+ ${l.qx?'':`<path d="M172 200C190 196 202 212 198 232C194 250 176 254 168 240C160 226 158 204 172 200Z" fill="#8f9a22" stroke="#5f6712" stroke-width="1.5"/>`}
+ ${l.stent?'<path d="M240 176C250 204 256 250 255 292" stroke="#e8edf2" stroke-width="7" fill="none" stroke-dasharray="4 3"/>':''}
+ ${l.ileo?'<path d="M70 392C70 350 112 352 112 376C112 402 156 400 156 372C156 348 198 350 198 378C198 404 236 402 238 382" stroke="#df9a8c" stroke-width="19" fill="none" stroke-linecap="round"/>':''}
+ ${li}
+ <text x="24" y="48">Hígado</text><text x="404" y="286" >Páncreas</text>${l.ileo?'<text x="70" y="338">Íleon</text>':''}${l.stent?'<text x="112" y="290">Prótesis</text>':''}${l.asc?'<text x="60" y="352">Ascitis</text>':''}${l.tpv?'<text x="292" y="172" text-anchor="start">Trombo portal</text>':''}</svg>`}
+
+let AN=0;const ana=(l,o)=>{const k=++AN;let x=anatomia(l).replace(/(id="|#)(hg|pg)(?=[")])/g,`$1$2${k}`);return o?x.replace(/role="img" aria-label="[^"]*"/,'aria-hidden="true"'):x};
+const url=u=>u.startsWith('http')?u:'https://doi.org/'+u,A=(u,t)=>`<a href="${url(u)}" target="_blank" rel="noopener">${E(t)}</a>`;
+const nu=x=>String(x).replace('.',',');
+const eid=k=>EST_ALIAS[k]||k,gr=k=>REF[k][2],anio=k=>REF[k][0].match(/\d{4}$/)?.[0]||'';
+const n2=x=>x.toFixed(String(x).split('.')[1]?.length>2?3:2).replace('.',',');
+const ic=f=>f[3]!=null?` <span class="ni">(${n2(f[3])}-${n2(f[4])})</span>`:'';
+const lin=k=>{const e=ENS[k],m=(e.uni||e.med)[0],f=e.ef[0];return !m?`${f[0]}: ${f[1]} ${n2(f[2])}`:e.uni?`${m[0]} ${nu(m[2])} %`:`${m[0]} ${m[2]==null?'no alcanzada':nu(m[2])} frente a ${nu(m[3])}${m[1]==='%'?' %':m[1]?' '+m[1]:''}${f&&f[0].split(/[, ]/)[0]===m[0].split(/[, ]/)[0]?`; ${f[1]} ${n2(f[2])}`:''}`};
+const conHR=e=>e.ef[0]&&e.ef[0][3]!=null;
+const chip=k=>{const e=ENS[k];return `<button class="ch ${conHR(e)?'':'sf'}" data-f="${k}"><b>${E(e.N)}</b><span>${E(lin(k))}</span>${conHR(e)?bosque(e.ef[0]):''}</button>`};
+const grande=k=>{const e=ENS[k];return `<button class="ch gd ${conHR(e)?'':'sf'}" data-f="${k}"><b>${E(e.N)}</b><span>${E(lin(k))}</span>${conHR(e)?bosque(e.ef[0]):''}<span class="c">${E(e.ca)}</span></button>`};
+const cita=ks=>{const es=[...new Set(ks.map(eid))].filter(k=>ENS[k]),g=ks.filter(k=>!ENS[eid(k)]);return `${es.length?`<div class="chs">${es.map((k,i)=>i?chip(k):grande(k)).join('')}</div>`:''}${g.length?`<p class="src">${g.map(k=>A(REF[k][1],REF[k][0])).join('')}</p>`:''}`};
+/* fichas */
+const cien=e=>{const u=e.uni?.[0],m=u?null:e.med.find(x=>x[1]==='%'&&x[2]!=null&&x[3]!=null);if(!u&&!m)return'';const P=(v,n,k)=>`<div class="${k}"><p><b>${Math.round(v)} de 100</b>${E(n)} (${nu(v)} %${u?`; IC 95 %: ${nu(u[3])}-${nu(u[4])}`:''})</p><div class="pun" aria-hidden="true">${Array.from({length:100},(_,i)=>i<Math.round(v)?'<i class="s"></i>':'<i></i>').join('')}</div></div>`;return `<h3>${E((u||m)[0])}, de cada 100 pacientes</h3><div class="cien">${P((u||m)[2],e.a,'')}${m?P(m[3],e.b,'k'):''}</div>`};
+const LO=Math.log(.15),HI=Math.log(3),px=v=>100*(Math.log(Math.min(3,Math.max(.15,v)))-LO)/(HI-LO);
+const bosque=(f,g)=>`<div class="fx" style="--u:${px(1)}%"><i class="u"></i>${f?`${f[3]!=null?`<i class="c" style="left:${px(f[3])}%;width:${px(f[4])-px(f[3])}%"></i>`:''}<i class="m${f[3]==null?' sin':''}" style="left:${px(f[2])}%"></i>`:''}${g?`<i class="g" style="left:${px(g)}%"></i>`:''}</div>`;
+const eje=()=>`<div class="eje" aria-hidden="true">${[.2,.5,1,2].map(v=>`<span style="left:${px(v)}%">${nu(v)}</span>`).join('')}</div>`;
+function barras(e){const mx=Math.max(...e.med.filter(m=>m[1]==='meses').flatMap(m=>[m[2]||0,m[3]||0]));
+  return (e.uni||[]).map(m=>`<div><div class="t">${E(m[0])}</div><div class="br"><i style="width:${m[2]}%"></i><b>${nu(m[2])} %</b><span>IC 95 %: ${nu(m[3])}-${nu(m[4])}</span></div></div>`).join('')+e.med.map(m=>{const w=v=>m[1]==='%'?v:m[1]==='meses'?100*v/mx:100*v/3,u=m[1]==='%'?' %':m[1]==='meses'?' m':'';
+   return `<div><div class="t">${E(m[0])}</div>${[[e.a,m[2],''],[e.b,m[3],'k']].filter(x=>x[0]&&x[1]!==undefined).map(([n,v,c])=>`<div class="br"><span>${E(n)}</span><i class="${v==null?'nr':c}" style="width:${v==null?100:Math.max(.6,w(v))}%"></i><b>${v==null?'no alcanzada':nu(v)+u}</b></div>`).join('')}</div>`}).join('')}
+const pico=(e,k)=>`<dl class="pi"><dt>Población</dt><dd>${E(e.po)}</dd><dt>Diseño</dt><dd>${E(e.di)}, ${e.n} pacientes</dd><dt>${e.b?'Compara':'Evalúa'}</dt><dd>${E(e.a)}${e.b?' frente a '+E(e.b[0]==='P'&&e.b.startsWith('Placebo')?e.b[0].toLowerCase()+e.b.slice(1):e.b):''}</dd><dt>Objetivo primario</dt><dd>${E(e.pr)}</dd></dl>`;
+const efectos=e=>e.ef.length?`<h3>${e.ef[0][1]==='RR'?'Riesgo relativo':'Hazard ratio'}</h3><div class="efs">${e.ef.map(f=>`<div><span>${E(f[0])}</span><b>${n2(f[2])}${ic(f)}</b>${bosque(f)}${f[5]||f[3]==null?`<span class="lad" style="grid-column:1/-1">${f[5]||'IC no incluido en el resumen'}</span>`:''}</div>`).join('')}</div>${eje()}<div class="lad"><span>Favorece a ${E(e.a)}</span><span style="text-align:right">Favorece a ${E(e.b)}</span></div>`:'';
+const enlaces=k=>{const e=ENS[k],ks=Object.keys(REF).filter(q=>eid(q)===k);return `<p class="src" style="margin-top:18px">${ks.map(q=>A(REF[q][1],REF[q][0])).join('')}${e.lk?A(e.lk[1],e.lk[0]):''}${e.pm2&&ks.length<2?A('https://pubmed.ncbi.nlm.nih.gov/'+(k==='topaz'?e.pm:e.pm2)+'/',k==='topaz'?'TOPAZ-1, análisis primario, 2022':'Segundo análisis'):''}</p>`};
+let RSP={};
+const baraja=(k,n)=>orden({seed:RSP[k]??=Math.random()*4294967296>>>0},k,n);
+function pregunta(k,resp,pre){const q=ENS[k].q,o=baraja(k,3);return `<div class="opts">${o.map((i,j)=>`<button class="opt ${resp==null?'':i===0?'ok':i===resp?'no':''}" ${resp==null?'':'disabled'} data-${pre}="${i}"><i>${resp!=null&&i===0?'✓':resp===i?'✕':j+1}</i><span>${E(q[1][i])}</span></button>`).join('')}</div>${resp==null?'':`<div class="exp" tabindex="-1"><p><b class="lv ${resp===0?'l3':'l0'}">${resp===0?'Correcto.':'No.'}</b> ${E(q[2])}</p></div>`}`}
+let FI=null;
+const EPA=['No','Solo en parte','Sí'];
+function aplic(c,nid,st){const f=APL[c.id]?.[nid];if(!f)return'';const z=f(st);if(!z)return'';const[k,v,t]=z;return `<div class="apl"><b>¿Habría entrado en ${E(ENS[k].N)}? <span class="lv l${[0,1,3][v]}">${EPA[v]}.</span></b> ${E(t)}</div>`}
+function ficha(k,resp){const e=ENS[k];FI=k;$('dt').textContent=`${e.N}, ${anio(k)}`;
+  $('dlg').classList.add('ancho');$('db').innerHTML=`<h2>${E(e.h)}</h2><p class="con">${E(e.ca)}</p><div class="fc"><div>${pico(e,k)}${efectos(e)}${(m=>m.length?`<h3>${e.uni?'Otros resultados':'Resultados'}</h3><div class="med">${barras({...e,uni:null,med:m})}</div>`:'')(e.med.filter(x=>e.uni||x!==e.med.find(y=>y[1]==='%'&&y[2]!=null&&y[3]!=null)))}</div><div>${cien(e)}<h3>Seguridad</h3><p>${E(e.tx)}</p>${FT[k]?`<h3>En el texto completo</h3><p>${E(FT[k])}</p>`:''}<div class="ojo"><h3>Léelo con cautela</h3><p>${E(e.oj)}</p></div></div></div><div class="pre"><h3>Ponte a prueba</h3><p>${E(e.q[0])}</p><div id="fq">${pregunta(k,resp,'fq')}</div></div>${enlaces(k)}<p class="wait">Cotejado en diciembre de 2026 con el ${FT[k]?'resumen y el texto completo':'resumen de PubMed'}.</p>`;
+  if(!$('dlg').open)$('dlg').showModal();$('dlg').scrollTop=0}
+const versiones=c=>Object.keys(c.vars).length;
+function agenda(){const tot=CASOS.reduce((a,c)=>a+versiones(c),0),h=CASOS.reduce((a,c)=>a+Object.keys(S.hechas[c.id]||{}).length,0);FI=null;$('dlg').classList.remove('ancho');$('dt').textContent='Pacientes';
+  $('db').innerHTML=`<h2>${CASOS.length} pacientes, ${tot} versiones</h2><p style="color:var(--mut)">Has completado ${h} de ${tot}. Cada paciente cambia de biología, función o hallazgos según la versión.</p>${[...new Set(CASOS.map(c=>c.tum))].map(t=>`<h3>${E(t)}</h3><div class="pl">${CASOS.filter(c=>c.tum===t).map(c=>{const d=Object.values(S.hechas[c.id]||{}),q=S.runs[c.id],cu=q?.picks.length&&(()=>{const x=juega(q,c);return x.espera||c.n[x.node].t!=='f'})();return `<button data-c="${c.id}" ${c.id===S.cur?'aria-current="true"':''}><b>${E(c.motivo)}</b><span>${E(c.quien)}</span><span class="es">${cu?'En curso':d.length?`<b>${Math.max(...d)} %</b>`:'Sin empezar'}<br>${d.length} de ${versiones(c)} versiones</span></button>`}).join('')}</div>`).join('')}`;$('dlg').showModal();$('dlg').scrollTop=0}
+function decision(i){const c=cas(S.cur),st=juega({...run(),ver:true},c),e=st.log[i];if(!e)return;FI=null;$('dlg').classList.remove('ancho');$('dt').textContent='Decisión '+(i+1);
+  $('db').innerHTML=`<h2>${E(e.h)}</h2><p>${E(e.p)}</p>${resultado(e,S.modo==='now',c,st)}`;$('dlg').showModal();$('dlg').scrollTop=0}
+/* biblioteca */
+function estudios2(){const bus=$('eb').value.trim().toLowerCase(),va=k=>{const e=ENS[k];return !bus||[e.N,e.h,e.po,e.a,e.b,e.ca].join(' ').toLowerCase().includes(bus)};const fs=['todos',...EST_G];$('fil').innerHTML=fs.map(f=>`<button data-g="${f}" aria-pressed="${S.fil===f}">${f[0].toUpperCase()+f.slice(1)}</button>`).join('');
+  $('lst').innerHTML=(EST_G.filter(g=>(S.fil==='todos'||S.fil===g)&&Object.keys(ENS).some(k=>gr(k)===g&&va(k))).map(g=>`<h3>${g[0].toUpperCase()+g.slice(1)}</h3><div class="eh"><span>Ensayo y pregunta</span><span>A la izquierda de la línea, favorece al tratamiento estudiado</span><span>Efecto principal (IC 95 %)</span></div>${Object.keys(ENS).filter(k=>gr(k)===g&&va(k)).map(k=>{const e=ENS[k],f=e.ef[0],u=e.uni?.[0]||e.med[0];return `<button class="et" data-f="${k}"><span class="n"><b>${E(e.N)}</b> <span class="p" style="display:inline">${anio(k)}</span><span class="p">${E(e.h)}</span></span>${f?bosque(f):`<span class="p">${e.b?'Sin hazard ratio publicado en el resumen':'Un solo brazo, sin comparación'}</span>`}<span class="v">${f?`${f[1]} ${n2(f[2])}${ic(f)}<small>${E(f[0])}${f[5]?', '+f[5]:''}</small>`:e.uni?`${nu(u[2])} % (${nu(u[3])}-${nu(u[4])})<small>${E(u[0])}</small>`:`${nu(u[2])}${u[1]==='%'?' %':''} frente a ${nu(u[3])}${u[1]==='%'?' %':''}<small>${E(u[0])}</small>`}</span></button>`}).join('')}`).join('')||'<p style="margin-top:20px">Ningún estudio coincide con esa búsqueda.</p>')+'<p class="wait" style="margin-top:18px;max-width:70ch">No compares unos ensayos con otros: cambian la población, el control y la época. El gráfico sirve para ver el tamaño y la precisión de cada efecto.</p>'}
+/* repaso: cajas de Leitner */
+const DIAS=[0,1,3,7,21,60],HOY=()=>Math.floor(Date.now()/864e5);
+const ITEMS=Object.keys(ENS).flatMap(k=>['m:'+k,...(ENS[k].ef[0]?.[3]!=null&&k!=='drop'?['h:'+k]:[])]);
+const toca=()=>ITEMS.filter(i=>S.rep[i]&&S.rep[i].d<=HOY());
+let R=null;
+function anota(i,ok){const p=S.rep[i];if(p&&p.d>HOY()&&ok)return;const b=ok?Math.min(5,(p?.b||0)+1):0;S.rep[i]={b,d:HOY()+(ok?DIAS[b]:0),n:(p?.n||0)+1};guarda()}
+function sesion(ks){let l;const mix=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]),ok=i=>S.fil==='todos'||gr(i.slice(2))===S.fil;
+  if(ks)l=mix(ks.flatMap(k=>ITEMS.filter(i=>i.slice(2)===k))).slice(0,10);else l=[...mix(toca().filter(ok)),...mix(ITEMS.filter(i=>!S.rep[i]&&ok(i)))].slice(0,8);
+  if(!l.length)l=mix(ITEMS.filter(ok)).slice(0,8);R={l,i:0,ok:0,r:null,g:1,m:[]};S.vista='rep';pinta(1)}
+function repaso(foco){const h=x=>$('rp').innerHTML=x;
+  if(TS)return prueba();if(!R){const t=toca().length,v=ITEMS.filter(i=>S.rep[i]).length,f=ITEMS.filter(i=>S.rep[i]?.b>=3).length;
+    h(`<h2 tabindex="-1" style="font-size:clamp(28px,3.2vw,42px)">Repaso de los estudios</h2><div class="dos" style="margin-top:20px"><div><p style="color:var(--mut)">Tandas de 8 preguntas. Lo que falles vuelve el mismo día; lo que aciertes, a los 1, 3, 7, 21 y 60 días.</p><dl class="cj"><div><dt>Para hoy</dt><dd>${t}</dd></div><div><dt>Vistas</dt><dd>${v} de ${ITEMS.length}</dd></div><div><dt>Afianzadas</dt><dd>${f}</dd></div></dl><div class="fil" role="group" aria-label="Tumor">${['todos',...EST_G].map(g=>`<button data-g="${g}" aria-pressed="${S.fil===g}">${g[0].toUpperCase()+g.slice(1)}</button>`).join('')}</div><div class="row"><button class="go" id="ini">Empezar una tanda</button></div></div><div>${progreso()}</div><div>${calibra()}</div></div>`)}
+  else if(R.i>=R.l.length){h(`<h2 tabindex="-1">Tanda terminada</h2><div class="row"><span class="big">${R.ok} de ${R.l.length}</span><span>respuestas correctas</span></div>${R.m.length?`<h3 style="margin:24px 0 8px">Para volver a leer</h3><div class="chs">${[...new Set(R.m)].map(chip).join('')}</div>`:''}<div class="row"><button class="go" id="ini">Otra tanda</button><button class="sec" id="fin">Terminar</button></div>`)}
+  else{const it=R.l[R.i],k=it.slice(2),e=ENS[k],f=e.ef[0],hr=it[0]==='h',d=R.r!=null;
+    h(`<div class="prg" role="progressbar" aria-label="Avance" aria-valuemin="0" aria-valuemax="${R.l.length}" aria-valuenow="${R.i}"><i style="width:${100*(R.i+(d?1:0))/R.l.length}%"></i></div><div class="q"><p class="wait" style="margin:14px 0 6px">${E(e.N)}, ${anio(k)}</p><h2 tabindex="-1">${hr?`¿Qué hazard ratio obtuvo en ${E(f[0].replace(/ \(.*/,''))}?`:E(e.q[0])}</h2>${hr||d?pico(e,k):`<p style="margin-top:8px">${E(e.h)}</p>`}
+    ${hr?`<div class="est2"><output id="go">${nu(R.g.toFixed(2))}</output><input type="range" id="gu" aria-label="Tu estimación del hazard ratio" min="-160" max="60" value="${Math.round(100*Math.log(R.g))}" ${d?'disabled':''}><div class="lad"><span>Más beneficio</span><span>Perjuicio</span></div></div>${d?`<div class="exp" tabindex="-1"><p><b class="lv ${R.r===0?'l3':'l1'}">${R.r===0?'Dentro del intervalo.':'Fuera del intervalo.'}</b> El resultado fue ${n2(f[2])}, con intervalo de ${n2(f[3])} a ${n2(f[4])}${f[5]?` (${f[5]})`:''}. ${E(lin(k).split(';')[0])}.</p><div style="margin-top:10px">${bosque(f,R.g)}${eje()}<p class="wait">La marca vertical naranja es tu estimación.</p></div></div>`:''}`:pregunta(k,R.r,'rq')}
+    <div class="row">${d?`<button class="go" id="sig">${R.i+1<R.l.length?'Siguiente':'Ver resultado'}</button><button class="sec" data-f="${k}">Ver la ficha</button>`:hr?'<button class="go" id="ve">Comprobar</button>':''}<button class="sec" id="fin">Salir</button></div></div>`)}
+  if(foco){$('rp').querySelector(R&&R.r!=null?'.exp':'h2')?.focus({preventScroll:true});if(!(R&&R.r!=null))scrollTo(0,0)}}
+function responde(v){const i=R.l[R.i];R.r=v;if(v===0)R.ok++;else R.m.push(i.slice(2));anota(i,v===0);pinta(1)}
+const falladas=st=>[...new Set(st.log.filter(e=>e.pts<3).flatMap(e=>(e.alt?e.alt.filter(a=>a.lv===3).flatMap(a=>a.ev):e.ev||[]).map(eid)).filter(k=>ENS[k]))];
+const esc=v=>`<div class="esc" style="--c:var(--v${v})"><b>${LV[v]}</b><span aria-hidden="true">${[0,1,2,3].map(i=>`<i class="${i<=v?'s':''}"></i>`).join('')}</span></div>`;
+const niv=v=>`<span class="lv l${v}">${LV[v]}</span>`;
+const d1=x=>x<10?nu(x.toFixed(1)):String(Math.round(x));
+const curva=pf=>pf?`Mediana hasta la progresión: ${nu(pf[0])} meses (${pf[1]?E(REF[pf[1]][0]):'supuesta'}). El simulador sortea entre ${d1(pf[0]*.152)} y ${d1(pf[0]*3.32)} meses.`:'';
+const alt=e=>`<details><summary>Las demás opciones y qué habría pasado</summary><div class="res" style="margin-top:0">${e.alt.map(a=>`<div><div class="r1"><b>${E(a.l)}</b>${niv(a.lv)}</div><span class="w">${E(a.f)}</span>${a.x||a.pf?`<span class="sim">En el simulador: ${E(a.x||'')} ${curva(a.pf)}</span>`:''}<button class="pru" data-b="${e.k}:${a.i}">Probar esta opción</button></div>`).join('')}</div></details>`;
+/* plan propio, votos y valoración de expertos */
+const JUE={gui:['Guiado','Ves las opciones y decides.'],exp:['Experto','Escribes tu plan y tu seguridad antes de ver las opciones.'],com:['Comité','El grupo vota antes de ver el feedback.']};
+const SEG=[['Dudo',50],['Probable',70],['Bastante seguro',85],['Seguro',95]];
+const mio=e=>{const p=run().plan?.[e.k];return p?`<p class="mip"><b>Tu plan:</b> «${E(p.t)}». <b>Seguridad: ${p.q} %.</b></p>`:''};
+function votado(e,c){const v=run().votos?.[e.k],t=v&&Object.values(v).reduce((a,b)=>a+b,0);if(!t)return'';const n=c.n[e.n],l={[e.i]:e.l};for(const a of e.alt)l[a.i]=a.l;
+  return `<div class="mip"><b>Votación, ${t} ${t===1?'voto':'votos'}</b><div class="bv">${Object.entries(v).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]).map(([i,x])=>`<span>${E(l[i])}</span><i style="width:${100*x/t}%"></i><b>${x}</b>`).join('')}</div></div>`}
+let VD=null;
+function decisiones(){if(VD)return VD;const L=[],M={};for(const c of CASOS.filter(c=>!c.auto))for(const v of Object.keys(c.vars)){const r={v,seed:7,d0:Date.UTC(2026,11,1),picks:[],ver:true};
+  for(let z=0;z<40;z++){const st=juega(r,c),n=c.n[st.node];if(n.t==='f')break;if(n.t==='p'){r.picks.push(n.i.map((x,i)=>i).filter(i=>(!n.i[i].if||n.i[i].if(st))&&val(n.i[i].n,st)!==0));continue}
+   const o=n.o.map(x=>val(x.l,st)),lv=n.o.map(x=>val(x.v,st)),sg=JSON.stringify([c.id,st.node,o,lv,val(n.h,st),val(n.p,st),st.ho.map(x=>x[1]),st.labs,st.ecog]);let d=L.find(x=>x.sg===sg);
+   if(!d){d={k:c.id+'|'+st.node+'|'+v,sg,c,v,r:{...r,picks:[...r.picks]},h:val(n.h,st),p:val(n.p,st),o,lv};L.push(d)}M[c.id+'|'+st.node+'|'+v]=d.k;r.picks.push(lv.indexOf(Math.max(...lv)))}}
+  return VD={L,M,K:Object.fromEntries(L.map(d=>[d.k,d]))}}
+const jueces=()=>({...S.jur,...(Object.keys(S.val.r).length?{[S.val.n||'Tú']:S.val.r}:{})});
+const notas=(k,i)=>Object.values(jueces()).map(r=>r[k]?.o?.[i]).filter(x=>x!=null);
+const gris=d=>d.o.some((_,i)=>{const x=notas(d.k,i);return x.length>1&&Math.max(...x)-Math.min(...x)>1});
+const med=x=>x.reduce((a,b)=>a+b,0)/x.length;
+function experto(e,c){const D=decisiones(),d=D.K[D.M[c.id+'|'+e.n+'|'+run().v]];if(!d||!d.o.length)return'';const x=notas(d.k,e.i);if(!x.length||e.i>=d.o.length)return'';
+  return `<div class="apl"><b>${x.length===1?'Un experto':x.length+' expertos'} sobre tu opción:</b> ${[3,2,1,0].map(l=>[l,x.filter(y=>y===l).length]).filter(y=>y[1]).map(([l,m])=>`${m} ${LV[l].toLowerCase()}`).join(', ')}.${gris(d)?' <b>Zona gris:</b> hay desacuerdo entre expertos en esta decisión.':''}</div>`}
+function resultado(e,fb,c,st){
+  if(e.its){const on=e.its.filter(x=>x.on),off=e.its.filter(x=>!x.on&&x.q===2);
+    return `${mio(e)}${on.length?'':'<p>No has marcado nada.</p>'}<div class="res">${off.map(x=>`<div><div class="r1"><b>${E(x.l)}</b><span class="lv l0">No lo pediste</span></div><span>${E(x.m)}${x.md?` Retraso: ${x.md} días.`:''}</span>${fb?`<span class="w">${E(x.w)}</span>`:''}</div>`).join('')}${on.map(x=>`<div><div class="r1"><b>${E(x.l)}</b>${fb?`<span class="lv l${[0,2,3][x.q]}">${['No aportaba','Útil','Imprescindible'][x.q]}</span>`:''}</div><span>${E(x.r)}</span>${fb?`<span class="w">${E(x.w)}</span>`:''}</div>`).join('')}</div>${fb?cita(e.ev):''}`}
+  return `<p class="pick">${E(e.l)}</p>${e.x?`<p>${E(e.x)}</p>`:''}${mio(e)}${votado(e,c)}${fb?`<div class="ver">${esc(e.lv)}<p>${E(e.f)}</p>${cita(e.ev)}${e.pf?`<p class="sim">${curva(e.pf)}</p>`:''}${experto(e,c)}${aplic(c,e.n,st)}</div>${alt(e)}`:''}`}
+const nota=st=>Math.round(100*st.log.reduce((a,e)=>a+e.pts,0)/(3*(st.log.length||1)));
+function historia(c,r,st){return `${c.quien}\nMC/ ${c.motivo}\nAP/ ${c.ap}\nHO/\n${st.ho.map(([t,x])=>`- ${fecha(r,t)}: ${x}`).join('\n')}\nSA/ ECOG ${st.ecog}. ${Object.entries(st.labs).map(([k,v])=>k+' '+v.at(-1)).join('; ')}.`}
+
+/* inicio */
+const curso=c=>{const q=S.runs[c.id];if(!q?.picks.length)return false;const x=juega(q,c);return !!x.espera||c.n[x.node].t!=='f'};
+const foto=(c,g)=>{const t=(TC[c.id]||[])[0];return t?`<img src="tc/${t.img}.jpg" alt="" ${g?'':'loading="lazy"'}>`:ana(c.les,1)};
+let FP={t:'todos',b:''};
+function tarjetas(){const f=FP.b.toLowerCase(),ok=c=>(FP.t==='todos'||c.tum===FP.t)&&(!f||(c.motivo+' '+c.tum+' '+c.ea+' '+c.quien).toLowerCase().includes(f)),l=CASOS.filter(ok);
+  return l.length?[...new Set(l.map(c=>c.tum))].map(t=>`<h3>${E(t)}</h3><div class="gr">${l.filter(c=>c.tum===t).map(c=>{const h=S.hechas[c.id]||{},ks=Object.keys(c.vars),n=ks.filter(k=>h[k]!=null).length;return `<button class="pc" data-c="${c.id}">${foto(c)}<span><b>${E(c.motivo)}</b><small>${E(c.quien)}</small>${c.auto&&S.rev[c.id]!=='ok'?'<small class="au">Generado por IA, sin revisar</small>':''}<span class="vs">${ks.map(k=>`<i><u style="width:${h[k]!=null?100:0}%"></u></i>`).join('')}${n} de ${ks.length}</span>${curso(c)?'<em>En curso</em>':n?`<em>Mejor nota: ${Math.max(...Object.values(h))} %</em>`:''}</span></button>`}).join('')}</div>`).join(''):'<p style="margin-top:20px">Ningún paciente coincide con esa búsqueda.</p>'}
+function inicio(){const en=curso(cas(S.cur)),falta=c=>Object.keys(S.hechas[c.id]||{}).length<versiones(c),c=en?cas(S.cur):falta(cas(S.cur))?cas(S.cur):CASOS.find(falta)||cas(S.cur),t=(TC[c.id]||[])[0],tot=CASOS.reduce((a,c)=>a+versiones(c),0),h=CASOS.reduce((a,c)=>a+Object.keys(S.hechas[c.id]||{}).length,0),hoy=toca().length,ec=S.runs[c.id]?.picks.length||0,cal=Object.values(S.cal);
+  $('vIni').innerHTML=`<section class="her"><div><p>${en?`En curso, ${ec} ${ec===1?'decisión tomada':'decisiones tomadas'}`:'Siguiente paciente'}</p><h2>${E(c.motivo)}</h2><p>${E(c.quien)}. ${E(c.ea)}</p><div class="row"><button class="go" data-c="${c.id}">${en?'Continuar el caso':'Pasar a consulta'}</button><button class="sec" id="az">Paciente al azar</button></div><label id="ml">Cómo quieres decidir</label><div class="seg4" role="group" aria-labelledby="ml">${Object.entries(JUE).map(([k,[n]])=>`<button data-h="${k}" aria-pressed="${S.jue===k}">${n}</button>`).join('')}</div><p class="d">${JUE[S.jue][1]}</p></div><figure>${foto(c,1)}${t?`<figcaption>TC de otro paciente: ${A(FTE[t.f][1],FTE[t.f][0])}, ${A('https://creativecommons.org/licenses/by/4.0/deed.es','CC BY 4.0')}, recortada</figcaption>`:''}</figure></section>
+  <div class="mar"><button id="lsp"><b>${h} de ${tot}</b><span>versiones completadas</span><i><u style="width:${100*h/tot}%"></u></i></button><button data-v="rep"><b>${hoy||ITEMS.length-Object.keys(S.rep).length}</b><span>${hoy?'preguntas de repaso para hoy':'preguntas sin estrenar'}</span></button><button data-v="rep"><b>${cal.length?Math.round(100*cal.filter(x=>x.lv>1).length/cal.length)+' %':'Sin datos'}</b><span>aciertos en modo experto</span></button></div>
+  <section class="in sec1"><h2 id="lp">Pacientes</h2><div class="fil"><span role="group" aria-label="Filtrar por tumor" style="display:contents">${['todos',...new Set(CASOS.map(c=>c.tum))].map(g=>`<button data-tm="${g}" aria-pressed="${FP.t===g}">${g[0].toUpperCase()+g.slice(1)}</button>`).join('')}</span><input type="search" id="pb" placeholder="Buscar paciente" aria-label="Buscar paciente" value="${E(FP.b)}"></div><div id="tj">${tarjetas()}</div></section>`}
+const cifra=x=>{const m=String(x).match(/\d[\d.]*(,\d+)?/);return m?parseFloat(m[0].replace(/\./g,'').replace(',','.')):NaN};
+const chispa=v=>{const n=v.map(cifra).filter(x=>!isNaN(x));if(n.length<2)return'';const a=Math.min(...n),b=Math.max(...n);return `<svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><polyline points="${n.map((x,i)=>`${100*i/(n.length-1)},${b===a?10:18-16*(x-a)/(b-a)}`).join(' ')}"/></svg>`};
+/* visor */
+let V={k:'',i:-1,z:1,x:0,y:0,inv:false,con:100,cmp:false},EST=[],VST=null;
+const estudios=(c,r,st)=>(TC[c.id]||[]).flatMap(e=>{const v=st.vis.find(v=>v[0]===e.en);return v&&!(e.en==='reeval'&&st.f.up)&&(!e.si||e.si(st))?[{...e,d:fecha(r,v[1])}]:[]});
+function filtro(){for(const im of $('lz').querySelectorAll('img')){im.style.transform=`translate(${V.x}px,${V.y}px) scale(${V.z})`;im.style.filter=`contrast(${V.con}%) invert(${V.inv?1:0})`}
+  $('lz').classList.toggle('z',V.z>1);$('zm').disabled=V.z<=1}
+function visor(){const es=V.i<0,e=EST[V.i];
+  $('est').innerHTML=EST.map((e,i)=>`<button data-e="${i}" aria-pressed="${i===V.i}"><img src="tc/${e.img}.jpg" alt=""><span>${E(e.t)}<small>${e.d}</small></span></button>`).join('')+`<button data-e="-1" aria-pressed="${es}"><i>${ana(VST.les,1)}</i><span>Esquema<small>Situación actual</small></span></button>`;
+  const par=V.cmp&&!es&&EST.length>1?[EST[V.i===0?1:0],e].sort((a,b)=>EST.indexOf(a)-EST.indexOf(b)):[e];
+  $('lz').innerHTML=es?ana(VST.les):par.map(q=>`<figure><img src="tc/${q.img}.jpg" alt="${E(q.t+'. '+q.p)}" draggable="false">${par.length>1?`<figcaption>${E(q.t)}, ${q.d}</figcaption>`:''}</figure>`).join('');
+  $('tl').hidden=es;$('tl').style.display=es?'none':'';$('cmp').disabled=EST.length<2;$('cmp').setAttribute('aria-pressed',V.cmp);$('iv').setAttribute('aria-pressed',V.inv);$('ct2').value=V.con;
+  $('pie').innerHTML=es?(EST.length?'Esquema del estado actual del caso.':cas(S.cur).auto?'Este caso no tiene TC, solo el esquema.':'Todavía no hay TC. Aparecerá aquí cuando la pidas.'):`${par.length>1?par.map(q=>`<b>${E(q.t)}.</b> ${E(q.p)}`).join(' '):E(e.p)}<small>Imagen de otro paciente: ${[...new Set(par.map(q=>q.f))].map(f=>A(FTE[f][1],FTE[f][0])).join(' y ')}, ${A('https://creativecommons.org/licenses/by/4.0/deed.es','CC BY 4.0')}, recortada.</small>`;
+  filtro()}
+function pinta(foco){const w=S.vista;for(const[k,i]of[['ini','vIni'],['caso','vCaso'],['est','vEst'],['rep','vRep'],['val','vVal']])$(i).hidden=w!==k;$('foot').hidden=w==='caso';
+  for(const b of $('vt').querySelectorAll('button'))b.dataset.v===w?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current');$('rn').textContent=toca().length||'';
+  if(w==='ini'){inicio();return guarda()}if(w==='est'){estudios2();return guarda()}if(w==='rep'){repaso(foco);return guarda()}if(w==='val'){validar(foco);return guarda()}
+  const c=cas(S.cur),r=run(),st=juega(r,c),n=c.n[st.node],fb=S.modo==='now';
+  
+  if(!st.espera&&n.t==='f'&&!r.rama)(S.hechas[c.id]??={})[r.v]=Math.max(S.hechas[c.id]?.[r.v]??0,nota(st));
+  $('rv').innerHTML=!c.auto?'':S.rev[c.id]==='ok'?'<p class="wait" style="margin-top:12px">Caso generado por IA y revisado por ti.</p>':`<div class="rv"><b>Generado por IA, sin revisar.</b> Los estudios que cita son de la biblioteca; las puntuaciones y el manejo son una propuesta del modelo.<div class="row"><button class="pru" data-rv="ok" style="margin:0">Dar por bueno</button><button class="pru" data-rv="no" style="margin:0">Descartar caso</button></div></div>`;
+  $('ag').innerHTML=`<button id="ls" aria-haspopup="dialog">Pacientes</button><button id="nx2">Siguiente</button><button id="aj" aria-haspopup="dialog">Modo ${JUE[S.jue][0].toLowerCase()}</button>`;
+  {const m=t=>t<1?'Inicio':t<60?'Día '+Math.round(t):'Mes '+Math.round(t/30.4),pre=st.espera?st.log.slice(0,-1):st.log,fin=!st.espera&&n.t==='f';
+   $('rec').innerHTML=pre.map((e,i)=>`<li><button data-d="${i}" title="Ver esta decisión"><i class="${fb||fin?'l'+e.lv:''}">${fb||fin?i+1:''}</i>${E(e.h)}<small>${m(e.t0)}</small></button></li>`).join('')+`<li><span aria-current="step"><i></i>${fin?'Fin del caso':E(st.espera?st.espera.h:val(n.h,st))}<small>${m(st.espera?st.espera.t0:st.t)}</small></span></li>`;$('rec').hidden=!pre.length;$('rec').scrollLeft=9999}
+  $('who').textContent=c.quien;$('mot').textContent=c.motivo;$('ea').textContent=c.ea+' '+c.ap;$('ea').hidden=r.picks.length>0;
+  $('kpi').innerHTML=`<div><dt>Tiempo</dt><dd>${st.t<60?Math.round(st.t)+(Math.round(st.t)===1?' día':' días'):meses(st.t)}</dd></div><div><dt>ECOG</dt><dd>${st.ecog}</dd></div><div><dt>Decisiones</dt><dd>${st.log.length}</dd></div>`;
+  const prev=r.picks.length?juega({...r,picks:r.picks.slice(0,-1),ver:true},c).labs:null;
+  $('labs').innerHTML=Object.entries(st.labs).map(([k,v])=>`<div class="${prev&&prev[k]?.length!==v.length?'nv':''}"><dt>${E(k)}</dt><dd>${E(v.at(-1))}${v.length>1?`<s>antes ${E(v.at(-2))}</s>`:''}</dd>${chispa(v)}</div>`).join('');
+  $('ho').innerHTML=st.ho.map(([t,x])=>`<li><b>${fecha(r,t)}</b> ${E(x)}</li>`).join('');
+  EST=estudios(c,r,st);VST=st;const k=c.id+r.seed+EST.map(e=>e.img);if(k!==V.k){const nu=EST.findIndex(e=>e.en===st.node);V={k,i:EST.length?(nu>=0?nu:EST.length-1):-1,z:1,x:0,y:0,inv:V.inv,con:V.con,cmp:false}}visor();
+  const back=r.picks.length?'<button class="sec" id="bk">Deshacer</button>':'';let h='';
+  if(st.espera){const e=st.espera;h+=`<h2 tabindex="-1">${E(e.h)}</h2>${resultado(e,fb,c,st)}<div class="row fija"><button class="go" id="ct">Continuar</button>${back}</div>`}
+  else if(n.t==='f'){const t=nota(st),ks=Object.keys(c.vars);h=`<h2 tabindex="-1">Fin del caso</h2>${st.nota?`<p class="wait">${E(st.nota)}</p>`:''}<p>${E(val(n.p,st))}</p>
+   <div class="fin"><span class="ani" style="--p:${t}"><b>${t} %</b></span><span>${c.auto?'según la puntuación propuesta por la IA':'de concordancia con ESMO y los ensayos pivotales'}.${ks.length<2?'':` Esta partida: ${E(c.vars[r.v])}. Hay ${ks.length===2?'otra versión':'otras '+(ks.length-1)+' versiones'} del caso.`}${r.rama?' Has cambiado decisiones a posteriori: esta nota no cuenta en la agenda.':''}</span></div>
+   <div class="row"><button class="go" id="re">Jugar otra versión</button><button class="sec" id="nx">Siguiente paciente</button>${back}</div>
+   <details><summary>Historia para copiar</summary><textarea id="tx" readonly aria-label="Historia oncológica">${E(historia(c,r,st))}</textarea><div><button class="sec" id="cp">Copiar</button></div></details>
+   ${falladas(st).length?`<h3 style="margin:26px 0 8px">Estudios que conviene repasar</h3><div class="chs">${falladas(st).map(chip).join('')}</div><div class="row"><button class="go" id="rf">Repasar con preguntas</button></div>`:''}
+   <h3 style="margin:26px 0 0">Tus decisiones</h3>${st.log.map(e=>`<details class="dd"><summary><span>${E(e.h)}</span>${niv(e.lv)}</summary>${resultado(e.its?e:{...e,x:''},true,c,st)}</details>`).join('')}`}
+  else{h+=`<h2 tabindex="-1">${E(val(n.h,st))}</h2>${st.nota?`<p class="wait">${E(st.nota)}</p>`:''}<p>${E(val(n.p,st))}</p>`;
+   const K=r.picks.length,pl=r.plan?.[K],ciego=S.jue==='exp'&&!pl,com=S.jue==='com'&&n.t==='d',vo=r.votos?.[K]||{},L=n.t==='p'?n.i:n.o,or=orden(r,st.node,L.length).filter(i=>!L[i].if||L[i].if(st));
+   if(ciego)h+=`<div class="plan"><label for="pl">${n.t==='p'?'¿Qué pedirías y por qué?':'¿Qué harías y por qué?'}</label><textarea id="pl" maxlength="600">${E(BO.t)}</textarea><label id="sl">¿Qué seguridad tienes de acertar?</label><div class="seg4" role="group" aria-labelledby="sl">${SEG.map(([t,q])=>`<button data-q="${q}" aria-pressed="${BO.q===q}">${t}, ${q} %</button>`).join('')}</div><div class="row"><button class="go" id="vop" ${BO.q&&BO.t.trim()?'':'disabled'}>Ver las opciones</button>${back}</div></div>`;
+   else{if(pl)h+=`<p class="mip"><b>Tu plan:</b> «${E(pl.t)}». <b>Seguridad: ${pl.q} %.</b> ${n.t==='p'?'Marca ahora lo que pedirías.':'Elige la opción que más se le acerca.'}</p>`;if(com)h+='<p class="wait" style="margin-top:12px">Suma un voto por persona con + y elige después la decisión final del comité.</p>';
+   h+=`<div class="opts">${or.map((i,j)=>n.t==='p'?`<button class="opt" role="checkbox" aria-checked="${sel.has(i)}" data-i="${i}"><i>${j+1}</i><span>${E(L[i].l)}</span>${L[i].d?`<small>${L[i].d} ${L[i].d===1?'día':'días'}</small>`:''}</button>`:`${com?'<div class="vot">':''}<button class="opt" data-o="${i}"><i>${j+1}</i><span>${E(val(L[i].l,st))}</span></button>${com?`<div class="vt2"><button data-vt="${i}:-1" aria-label="Quitar un voto a la opción ${j+1}">−</button><output>${vo[i]||0}</output><button data-vt="${i}:1" aria-label="Sumar un voto a la opción ${j+1}">+</button></div></div>`:''}`).join('')}</div><div class="row ${n.t==='p'?'fija':''}">${n.t==='p'?'<button class="go" id="ok">Confirmar</button>':''}${back}</div>`;
+   const pv=n.t==='p'?[]:[...new Set(n.o.flatMap(o=>val(o.ev,st)||[]).map(eid))].filter(k=>ENS[k]);if(pv.length)h+=`<details><summary>Consultar estudios antes de decidir</summary><div class="chs">${pv.map(chip).join('')}</div></details>`}}
+  $('q').innerHTML=h;if(foco){const t=$('q').querySelector('h2');t.focus({preventScroll:true});const y=$('q').getBoundingClientRect().top;if(y<0||y>innerHeight*.55)scrollTo(0,scrollY+$($('rec').hidden?'q':'rec').getBoundingClientRect().top-(document.documentElement.classList.contains('emb')&&innerWidth<900?70:8))}
+  guarda()}
+function guarda(){try{localStorage.setItem('consulta-hpb-1',JSON.stringify(S))}catch{}}
+let BO={t:'',q:0};
+const elige=p=>{const r=run(),K=r.picks.length;r.picks.push(p);r.ver=false;sel.clear();BO={t:'',q:0};for(const o of [r.plan,r.votos])for(const i in o||{})if(+i>K)delete o[i];
+  const pl=r.plan?.[K];if(pl&&!r.rama){const c=cas(S.cur),e=juega(r,c).espera;S.cal[S.cur+'.'+r.seed+'.'+K]??={q:pl.q,lv:e.lv,h:e.h,c:S.cur}}pinta(1)};
+function ajustes(){FI=null;$('dlg').classList.remove('ancho');$('dt').textContent='Modo de juego';$('db').innerHTML=`<h2>¿Cómo quieres decidir?</h2><div class="jue">${Object.entries(JUE).map(([k,[t,d]])=>`<button data-j="${k}" aria-pressed="${S.jue===k}"><b>${t}</b><span>${d}</span></button>`).join('')}</div><h3>Feedback</h3><div class="jue"><button data-m="now" aria-pressed="${S.modo==='now'}"><b>Al decidir</b><span>Lo ves después de cada decisión.</span></button><button data-m="end" aria-pressed="${S.modo==='end'}"><b>Al final</b><span>Juegas el caso entero y lo revisas al acabar.</span></button></div>`;if(!$('dlg').open)$('dlg').showModal()}
+/* calibración y prueba de progreso */
+function calibra(){const a=Object.values(S.cal);if(!a.length)return `<h3>Tu calibración</h3><p class="wait">Juega en modo experto y aquí verás si aciertas tanto como crees.</p>`;
+  const f=a.filter(x=>x.q>=85&&x.lv<2);return `<h3>Tu calibración</h3><p class="wait">${a.length} ${a.length===1?'decisión':'decisiones'} en modo experto. Cuenta como acierto una opción aceptable o de elección.${a.length<20?' Con menos de 20 es solo orientativo.':''}</p><div class="cal">${SEG.map(([t,q])=>{const b=a.filter(x=>x.q===q),o=b.filter(x=>x.lv>1).length,p=100*o/b.length;return b.length?`<div><b>${t}, ${q} %</b>: ${o} de ${b.length} ${b.length===1?'acierto':'aciertos'} (${Math.round(p)} %)<i aria-hidden="true"><u style="width:${p}%"></u><s style="left:${q}%"></s></i></div>`:''}).join('')}</div><p class="wait" style="margin-top:8px">La barra es lo que acertaste; la marca naranja, la seguridad que declaraste.</p>${f.length?`<h4 style="margin:16px 0 0;font-size:16px">Fallos con mucha seguridad</h4><div class="tb"><table>${f.slice(-8).reverse().map(x=>`<tr><td>${E(x.h)}</td><td>${E(cas(x.c)?.motivo)}</td><td>${niv(x.lv)}</td></tr>`).join('')}</table></div>`:''}`}
+const FORMA=EST_G.flatMap(g=>{const k=Object.keys(ENS).filter(x=>gr(x)===g);return[0,1,2].map(i=>k[Math.floor((i+.5)*k.length/3)])});let TS=null;
+const dia=d=>new Date(d*864e5).toLocaleDateString('es-ES',{timeZone:'UTC',day:'numeric',month:'long',year:'numeric'});
+function progreso(){const t=S.test,u=t.at(-1);return `<h3>Prueba de progreso</h3><p class="wait">${FORMA.length} preguntas fijas, sin ver las respuestas. Hazla antes de empezar y repítela a las 4-6 semanas para medir si has aprendido.${u?` Próxima: a partir del ${dia(u.d+28)}.`:''}</p>${t.length?`<div class="tb"><table><tr><th>Fecha</th><th>Total</th>${EST_G.map(g=>`<th>${g[0].toUpperCase()+g.slice(1)}</th>`).join('')}</tr>${t.map(x=>`<tr><td>${dia(x.d)}</td><td>${x.ok} de ${FORMA.length}</td>${EST_G.map((g,i)=>`<td>${x.g[i]} de 3</td>`).join('')}</tr>`).join('')}</table></div>`:''}<div class="row"><button class="sec" id="tini">${t.length?'Repetir la prueba':'Hacer la prueba'}</button></div>`}
+function prueba(){const k=FORMA[TS.length],e=ENS[k];$('rp').innerHTML=`<div class="prg" role="progressbar" aria-label="Avance" aria-valuemin="0" aria-valuemax="${FORMA.length}" aria-valuenow="${TS.length}"><i style="width:${100*TS.length/FORMA.length}%"></i></div><div class="q"><p class="wait" style="margin:14px 0 6px">Pregunta ${TS.length+1} de ${FORMA.length}. ${E(e.N)}</p><h2 tabindex="-1">${E(e.q[0])}</h2><p style="margin-top:8px">${E(e.h)}</p>${pregunta(k,null,'tq')}<div class="row"><button class="sec" id="tfin">Salir sin guardar</button></div></div>`;$('rp').querySelector('h2').focus({preventScroll:true});scrollTo(0,0)}
+/* validación por expertos */
+let VA=null,AV='';
+const hechoV=d=>S.val.r[d.k]?.o?.filter(x=>x!=null).length===d.o.length;
+function validar(foco){const D=decisiones(),H=x=>{$('va').innerHTML=`<div class="va ${VA?'paso':''}">${x}</div>`;if(foco){$('va').querySelector('h2')?.focus({preventScroll:true});scrollTo(0,0)}};
+  if(VA){const l=D.L.filter(d=>d.c.id===VA.c),d=l[VA.i],st=juega(d.r,d.c),im=estudios(d.c,d.r,st),y=S.val.r[d.k]||{o:[]};
+   return H(`<p class="wait">${E(d.c.motivo)}. Decisión ${VA.i+1} de ${l.length}</p><h2 tabindex="-1" style="margin-top:4px">${E(d.h)}</h2><p style="margin-top:8px">${E(d.p)}</p><p class="mip">${E(d.c.quien)}. ${E(d.c.ap)} ECOG ${st.ecog}. ${E(Object.entries(st.labs).map(([k,v])=>k+' '+v.at(-1)).join('; '))}.</p><ul class="ho">${st.ho.map(([,x])=>`<li>${E(x)}</li>`).join('')}</ul>${im.length?`<div class="min">${im.slice(-3).map(q=>`<figure><img src="tc/${q.img}.jpg" alt="${E(q.t+'. '+q.p)}">${E(q.t)}. ${E(q.p)}<br>De otro paciente: ${A(FTE[q.f][1],FTE[q.f][0])}, CC BY 4.0.</figure>`).join('')}</div>`:''}
+   <h3>Valora cada opción</h3>${orden({seed:99},d.k,d.o.length).map(i=>`<div class="vo"><b id="vo${i}">${E(d.o[i])}</b><div class="seg4" role="group" aria-labelledby="vo${i}">${[3,2,1,0].map(v=>`<button data-r="${i}:${v}" aria-pressed="${y.o[i]===v}">${LV[v]}</button>`).join('')}</div></div>`).join('')}
+   <label for="vc">Comentario (opcional)</label><textarea id="vc" maxlength="500">${E(y.c||'')}</textarea><div class="row"><button class="go" id="vsg">${VA.i+1<l.length?'Siguiente decisión':'Terminar el caso'}</button>${VA.i?'<button class="sec" id="van">Anterior</button>':''}<button class="sec" id="vsa">Volver a la lista</button></div>`)}
+  const J=jueces(),nj=Object.keys(J).length,tot=D.L.filter(hechoV).length,vis=D.L.filter(d=>d.o.some((_,i)=>notas(d.k,i).length>1)),g=vis.filter(gris),lej=D.L.flatMap(d=>d.o.map((l,i)=>({d,l,i,x:notas(d.k,i)}))).filter(q=>q.x.length&&Math.abs(med(q.x)-d0(q))>=1).sort((a,b)=>Math.abs(med(b.x)-d0(b))-Math.abs(med(a.x)-d0(a)));
+  H(`<h2 tabindex="-1" style="font-size:clamp(28px,3.2vw,42px)">Validación por expertos</h2><p style="margin-top:8px;color:var(--mut);max-width:78ch">Puntúa cada opción sin ver lo que opina el simulador. Hazlo antes de jugar los casos y sigue el orden: la historia de cada decisión ya muestra el camino que el simulador eligió en las anteriores. Tus valoraciones se quedan en este navegador hasta que copies tu código y se lo envíes a quien coordine.</p>
+  <label for="vn">Tu nombre o iniciales</label><input type="text" id="vn" maxlength="40" autocomplete="off" value="${E(S.val.n)}"><p class="wait" style="margin-top:10px">Has completado ${tot} de ${D.L.length} decisiones. No hace falta hacerlas todas: reparte los casos.</p>
+  <div class="pls">${[...new Set(CASOS.map(c=>c.tum))].map(t=>`<div><h3>${E(t)}</h3><div class="pl">${CASOS.filter(c=>c.tum===t&&!c.auto).map(c=>{const l=D.L.filter(d=>d.c===c),h=l.filter(hechoV).length;return `<button data-w="${c.id}"><b>${E(c.motivo)}</b><span>${E(c.quien)}</span><span class="es">${h===l.length?'<b>Completo</b>':h+' de '+l.length}</span></button>`}).join('')}</div></div>`).join('')}</div>
+  <div class="dos"><div><h3 style="margin-top:34px">Enviar mis valoraciones</h3>${Object.keys(S.val.r).length?`<textarea id="vx" readonly aria-label="Tu código">${E(JSON.stringify({hpb:1,n:S.val.n||'Sin nombre',r:S.val.r}))}</textarea><div class="row"><button class="go" data-cp="vx">Copiar mi código</button></div>`:'<p class="wait">Aparecerá aquí tu código cuando valores la primera opción.</p>'}</div>
+  <div><h3 style="margin-top:34px">Reunir las de otros expertos</h3><label for="vi" style="font-weight:400;margin-top:0">Pega el código que te haya enviado cada uno.</label><textarea id="vi"></textarea><div class="row"><button class="sec" id="vim">Añadir</button><span class="wait" role="status">${E(AV)}</span></div>
+  ${Object.keys(S.jur).length?`<div class="tb"><table>${Object.entries(S.jur).map(([n,r])=>`<tr><td>${E(n)}</td><td>${Object.keys(r).length} decisiones</td><td><button class="pru" style="margin:0" data-qu="${E(n)}">Quitar</button></td></tr>`).join('')}</table></div>`:''}</div></div>
+  <h3>Resultados</h3>${nj<1?'<p class="wait">Todavía no hay valoraciones.</p>':`<dl class="cj" style="margin-top:4px"><div><dt>Expertos</dt><dd>${nj}</dd></div><div><dt>Decisiones con dos o más</dt><dd>${vis.length}</dd></div><div><dt>Zona gris</dt><dd>${g.length}</dd></div></dl>
+  <details><summary>Ver dónde está el desacuerdo</summary><p class="wait">Se considera zona gris cuando dos expertos se separan dos niveles o más en una misma opción.</p>${g.length?`<div class="tb"><table><tr><th>Decisión</th><th>Opción</th><th>Valoraciones</th></tr>${g.flatMap(d=>d.o.map((l,i)=>[l,notas(d.k,i),d])).filter(([,x])=>x.length>1&&Math.max(...x)-Math.min(...x)>1).map(([l,x,d])=>`<tr><td>${E(d.h)}<br><span class="wait">${E(d.c.motivo)}</span></td><td>${E(l)}</td><td>${x.map(y=>LV[y]).join(', ')}</td></tr>`).join('')}</table></div>`:'<p>Ninguno por ahora.</p>'}</details>
+  <details><summary>Ver dónde se aparta el simulador</summary><p class="wait">Verlo antes de terminar de valorar rompe el ciego. Aparecen las opciones en que la media de los expertos difiere al menos un nivel.</p>${lej.length?`<div class="tb"><table><tr><th>Decisión</th><th>Opción</th><th>Expertos</th><th>Simulador</th></tr>${lej.slice(0,60).map(q=>`<tr><td>${E(q.d.h)}<br><span class="wait">${E(q.d.c.motivo)}</span></td><td>${E(q.l)}</td><td>${q.x.map(y=>LV[y]).join(', ')}</td><td>${LV[q.d.lv[q.i]]}</td></tr>`).join('')}</table></div>`:'<p>En ninguna.</p>'}</details>
+  <details><summary>Tabla para hoja de cálculo</summary><textarea id="vt3" readonly aria-label="Tabla">${E(tabla(D,J))}</textarea><div class="row"><button class="sec" data-cp="vt3">Copiar la tabla</button></div></details>`}`)}
+const d0=q=>q.d.lv[q.i];
+function tabla(D,J){const n=Object.keys(J),t=x=>{x=String(x??'').replace(/[\t\r\n]+/g,' ');return /^[=+\-@]/.test(x)?"'"+x:x};return [['Caso','Versión','Decisión','Opción','Simulador (0-3)',...n,...n.map(x=>'Comentario '+x)],...D.L.filter(d=>n.some(x=>J[x][d.k])).flatMap(d=>d.o.map((l,i)=>[d.c.motivo,d.c.vars[d.v],d.h,l,d.lv[i],...n.map(x=>J[x][d.k]?.o?.[i]??''),...n.map(x=>i?'':J[x][d.k]?.c||'')]))].map(f=>f.map(t).join('\t')).join('\n')}
+function importa(x){const K=decisiones().K;let j;try{j=JSON.parse(x.trim())}catch{return'Ese texto no es un código válido. Cópialo entero.'}if(!j||j.hpb!==1||typeof j.r!=='object'||!j.r)return'Ese código no es de este simulador.';
+  const r={};for(const k in j.r)if(K[k]&&Array.isArray(j.r[k]?.o)){const o=K[k].o.map((_,i)=>[0,1,2,3].includes(j.r[k].o[i])?j.r[k].o[i]:null);if(o.some(v=>v!=null))r[k]={o,c:String(j.r[k].c||'').slice(0,500)}}
+  const m=Object.keys(r).length;if(!m)return'El código no contiene valoraciones de estos casos.';let n=String(j.n||'Sin nombre').slice(0,40);if(n==='__proto__')n='Sin nombre';if(n===S.val.n&&Object.keys(S.val.r).length)return'Ese nombre es el tuyo: tus valoraciones ya cuentan.';const ya=S.jur[n];S.jur[n]=r;return `${ya?'Actualizado':'Añadido'}: ${n}, ${m} ${m===1?'decisión':'decisiones'}.`}
+const zoom=z=>{V.z=Math.min(5,Math.max(1,z));if(V.z===1)V.x=V.y=0;filtro()};
+document.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;const r=run(),D=b.dataset;
+  if(D.rv){if(D.rv==='no'&&!confirm('¿Descartar este caso? Dejará de aparecer en este móvil.'))return;S.rev[S.cur]=D.rv;if(D.rv==='no'){delete S.runs[S.cur];delete S.hechas[S.cur];purga();S.cur='c1';S.vista='ini'}pinta()}
+  else if(D.h){S.jue=D.h;pinta();document.querySelector(`[data-h=${D.h}]`).focus()}
+  else if(D.tm){FP.t=D.tm;for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x===b);$('tj').innerHTML=tarjetas()}
+  else if(D.j){S.jue=D.j;pinta();ajustes();$('db').querySelector(`[data-j=${D.j}]`).focus()}
+  else if(D.m){S.modo=D.m;pinta();ajustes();$('db').querySelector(`[data-m=${D.m}]`).focus()}
+  else if(D.q){BO.q=+D.q;for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x===b);$('vop').disabled=!BO.t.trim()}
+  else if(D.vt){const[i,m]=D.vt.split(':').map(Number),K=r.picks.length,v=(r.votos??={})[K]??={};v[i]=Math.max(0,(v[i]||0)+m);b.parentNode.querySelector('output').textContent=v[i];guarda()}
+  else if(D.b){const[k,i]=D.b.split(':').map(Number);r.picks=[...r.picks.slice(0,k),i];r.ver=false;r.rama=true;sel.clear();for(const o of [r.plan,r.votos])for(const q in o||{})if(+q>=k)delete o[q];if($('dlg').open)$('dlg').close();pinta(1)}
+  else if(D.tq){TS.push(+D.tq===0);if(TS.length===FORMA.length){S.test.push({d:HOY(),ok:TS.filter(Boolean).length,g:EST_G.map((_,i)=>TS.slice(3*i,3*i+3).filter(Boolean).length)});TS=null}pinta(1)}
+  else if(D.w){VA={c:D.w,i:0};pinta(1)}
+  else if(D.r){const l=decisiones().L.filter(d=>d.c.id===VA.c)[VA.i],[i,v]=D.r.split(':').map(Number),y=S.val.r[l.k]??={o:l.o.map(()=>null),c:$('vc').value};y.o[i]=v;for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x===b);guarda()}
+  else if(D.cp){const t=$(D.cp);t.select();navigator.clipboard?.writeText(t.value).then(()=>b.textContent='Copiado',()=>b.textContent='Seleccionado: usa Ctrl+C')}
+  else if(D.qu!=null){delete S.jur[D.qu];AV='Quitado: '+D.qu+'.';pinta()}
+  else if(D.v){S.vista=D.v;VA=null;AV='';TS=null;if(D.v==='rep'&&R&&R.i>=R.l.length)R=null;pinta();scrollTo(0,0)}
+  else if(D.f){R&&S.vista==='rep'&&R.r==null&&R.i<R.l.length||ficha(D.f)}
+  else if(D.fq){const k=FI,v=+D.fq;anota('m:'+k,v===0);$('fq').innerHTML=pregunta(k,v,'fq');$('fq').querySelector('.exp').focus();$('rn').textContent=toca().length||''}
+  else if(D.rq)responde(+D.rq);
+  else if(D.g){S.fil=D.g;pinta()}
+  else if(D.d)decision(+D.d);
+  else if(b.dataset.c){BO={t:'',q:0};S.cur=b.dataset.c;S.vista='caso';sel.clear();if($('dlg').open)$('dlg').close();pinta(1);scrollTo(0,0)}
+  else if(b.dataset.e){V.i=+b.dataset.e;zoom(1);visor()}
+  else if(b.dataset.i){const i=+b.dataset.i;sel.has(i)?sel.delete(i):sel.add(i);b.setAttribute('aria-checked',sel.has(i))}
+  else if(b.dataset.o)elige(+b.dataset.o);
+  else switch(b.id){
+   case'ls':agenda();break;case'lsp':$('lp').scrollIntoView();break;case'lim':S.vista='ini';pinta();$('foot').scrollIntoView();break;case'rz':Object.assign(V,{inv:false,con:100,cmp:false});zoom(1);visor();break;case'aj':ajustes();break;
+   case'vop':(r.plan??={})[r.picks.length]={t:BO.t.trim(),q:BO.q};pinta(1);break;
+   case'tini':TS=[];for(const k of FORMA)delete RSP[k];pinta(1);break;case'tfin':TS=null;pinta(1);break;
+   case'vsg':{const l=decisiones().L.filter(d=>d.c.id===VA.c);VA.i+1<l.length?VA.i++:VA=null;pinta(1);break}
+   case'van':VA.i--;pinta(1);break;case'vsa':VA=null;pinta(1);break;
+   case'vim':AV=importa($('vi').value);pinta();break;
+   case'az':{BO={t:'',q:0};const o=CASOS.filter(c=>c.id!==S.cur&&Object.keys(S.hechas[c.id]||{}).length<versiones(c)&&!S.runs[c.id]?.picks.length),l=o.length?o:CASOS.filter(c=>c.id!==S.cur);S.cur=l[Math.random()*l.length|0].id;S.vista='caso';sel.clear();pinta();scrollTo(0,0);break}
+   case'dx':$('dlg').close();break;
+   case'ini':sesion();break;case'fin':R=null;pinta(1);break;case'sig':R.i++;R.r=null;R.g=1;pinta(1);break;
+   case've':{const f=ENS[R.l[R.i].slice(2)].ef[0];responde(R.g>=f[3]&&R.g<=f[4]?0:1);break}
+   case'rf':sesion(falladas(juega(r,cas(S.cur))));break;
+   case'ok':elige([...sel]);break;
+   case'ct':r.ver=true;pinta(1);break;
+   case'bk':{BO={t:'',q:0};const p=r.picks.pop();r.ver=true;sel=new Set(Array.isArray(p)?p:[]);pinta(1);break}
+   case're':nuevo(S.cur,r.v);pinta(1);break;
+   case'nx':case'nx2':BO={t:'',q:0};S.cur=CASOS[(CASOS.findIndex(c=>c.id===S.cur)+1)%CASOS.length].id;sel.clear();pinta(1);break;
+   case'zp':zoom(V.z*1.4);break;case'zm':zoom(V.z/1.4);break;
+   case'iv':V.inv=!V.inv;visor();break;case'cmp':V.cmp=!V.cmp;zoom(1);visor();break;
+   case'fu':amplia(!$('pacs').classList.contains('full'));break;
+   case'cp':{const t=$('tx');t.select();navigator.clipboard?.writeText(t.value).then(()=>b.textContent='Copiado',()=>b.textContent='Seleccionado: usa Ctrl+C')}}});
+function amplia(on){$('pacs').classList.toggle('full',on);$('fu').textContent=on?'Cerrar':'Ampliar';$('fu').setAttribute('aria-pressed',on);document.body.style.overflow=on?'hidden':''}
+$('ct2').addEventListener('input',e=>{V.con=+e.target.value;filtro()});
+$('lz').addEventListener('dblclick',()=>{if(V.i>=0)zoom(V.z>1?1:2.2)});
+{let d=null;const z=$('lz');z.addEventListener('wheel',e=>{if(V.i>=0&&(e.ctrlKey||V.z>1)){e.preventDefault();zoom(V.z*(e.deltaY<0?1.12:.89))}},{passive:false});z.addEventListener('pointerdown',e=>{if(V.z>1){d=[e.clientX-V.x,e.clientY-V.y];z.setPointerCapture(e.pointerId)}});z.addEventListener('pointermove',e=>{if(d){V.x=e.clientX-d[0];V.y=e.clientY-d[1];filtro()}});for(const x of['pointerup','pointercancel'])z.addEventListener(x,()=>d=null)}
+document.addEventListener('input',e=>{const T=e.target;if(T.id==='pb'){FP.b=T.value.trim();$('tj').innerHTML=tarjetas()}else if(T.id==='eb')estudios2();if(T.id==='pl'){BO.t=T.value;$('vop').disabled=!(BO.q&&BO.t.trim())}else if(T.id==='vn'){S.val.n=T.value.trim();guarda()}else if(T.id==='vc'){const d=decisiones().L.filter(x=>x.c.id===VA.c)[VA.i];(S.val.r[d.k]??={o:d.o.map(()=>null)}).c=T.value;guarda()}if(e.target.id==='gu'){R.g=Math.exp(e.target.value/100);$('go').textContent=nu(R.g.toFixed(2))}});
+$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
+document.addEventListener('keydown',e=>{if($('dlg').open)return;if(e.key==='Escape')return amplia(false);if(e.ctrlKey||e.metaKey||e.altKey||/INPUT|TEXTAREA/.test(e.target.tagName)||$('pacs').classList.contains('full'))return;
+  if(/^[1-9]$/.test(e.key)){if(S.vista==='caso'||S.vista==='rep')$(S.vista==='rep'?'rp':'q').querySelectorAll('.opt')[e.key-1]?.click()}
+  else if(e.key==='Enter'&&!/BUTTON|A|SUMMARY/.test(e.target.tagName))(S.vista==='rep'?$('sig')||$('ve')||$('ini'):S.vista==='caso'?$('ct')||$('ok'):null)?.click()});
+$('refs').innerHTML=['páncreas','vía biliar','hepatocarcinoma','neuroendocrinos'].map(g=>`<div><h3>${g[0].toUpperCase()+g.slice(1)}</h3>${Object.values(REF).filter(r=>r[2]===g).map(r=>A(r[1],r[0])).join('')}</div>`).join('')+`<div><h3>Imágenes (CC BY 4.0)</h3>${Object.values(FTE).map(f=>A(f[1],f[0])).join('')}</div>`;
+const purga=()=>{for(let i=CASOS.length;i--;)if(CASOS[i].auto&&S.rev[CASOS[i].id]==='no')CASOS.splice(i,1)};
+addEventListener('casosnuevos',()=>{purga();if(!cas(S.cur))S.cur='c1';if(S.vista==='ini')pinta()});
+const boot=d=>{try{const x=d?.S||JSON.parse(localStorage.getItem('consulta-hpb-1'));if(x){S={...S,...x};purga();if(!cas(S.cur))S.cur='c1';if(x.ui!==2){S.ui=2;S.vista='ini'}for(const id in S.runs)try{const c=cas(id);if(!c)continue;const q=juega(S.runs[id],c);if(!S.runs[id].rama&&!q.espera&&c.n[q.node].t==='f')(S.hechas[id]??={})[S.runs[id].v]??=nota(q)}catch{delete S.runs[id]}}}catch{}if(d?.sel)sel=new Set(d.sel);run();pinta()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({S,sel:[...sel]}));hot?.ready?hot.ready(boot):boot(hot?.data);
+}</script></body></html>

@@ -1,0 +1,214 @@
+{
+ "estudios": {
+  "prode4": {
+   "tum": "Páncreas",
+   "texto": "PRODIGE 4. Páncreas metastásico, ECOG 0-1, sin tratamiento previo. Aleatorizado, abierto. 342 pacientes. FOLFIRINOX frente a Gemcitabina. SG mediana 11.1 frente a 6.8 meses. SLP mediana 6.4 frente a 3.3 meses. Respuesta 31.6 frente a 9.4 %. SG HR 0.57 (IC 95 % 0.45-0.73). SLP HR 0.47 (IC 95 % 0.37-0.59). Neutropenia febril en el 5,4 % con FOLFIRINOX.. Convierte el triplete en referencia para pacientes con ECOG 0-1.. El control es gemcitabina sola. No dice nada sobre FOLFIRINOX frente a gemcitabina–nab-paclitaxel."
+  },
+  "napoli3": {
+   "tum": "Páncreas",
+   "texto": "NAPOLI 3. Páncreas metastásico, ECOG 0-1, sin tratamiento previo. Fase 3, abierto. 770 pacientes. NALIRIFOX frente a Gemcitabina–nab-paclitaxel. SG mediana 11.1 frente a 9.2 meses. Efectos adversos grado 3 o más 87 frente a 86 %. SG HR 0.83 (IC 95 % 0.7-0.99). Grado 3 o más en proporción similar. Muertes relacionadas en el 2 % de cada brazo.. Da una alternativa de triplete con comparador moderno.. El beneficio es modesto y el intervalo llega a 0,99. No hay comparación con FOLFIRINOX.. ECOG 0-1 y enfermedad medible. La adyuvancia previa valía si había terminado más de 12 meses antes. Redujo dosis el 60 % con NALIRIFOX y el 54 % con gemcitabina–nab-paclitaxel. No hay datos germinales ni somáticos."
+  },
+  "napoli1": {
+   "tum": "Páncreas",
+   "texto": "NAPOLI-1. Páncreas metastásico tratado antes con gemcitabina. Fase 3, abierto, tres brazos. 417 pacientes. Irinotecán liposomal + 5-FU frente a 5-FU y folínico. SG mediana 6.1 frente a 4.2 meses. SG HR 0.67 (IC 95 % 0.49-0.92). SG, liposomal solo HR 0.99 (IC 95 % 0.77-1.28). Con la combinación, grado 3-4: neutropenia 27 %, fatiga 14 %, diarrea 13 %.. Segunda línea con ensayo aleatorizado para quien empezó con gemcitabina.. El brazo combinado se añadió después, por enmienda. No sirve para quien progresa a un triplete con irinotecán."
+  },
+  "polo": {
+   "tum": "Páncreas",
+   "texto": "POLO. Páncreas metastásico con gBRCA1/2, sin progresión tras platino. Fase 3, doble ciego. 154 pacientes. Olaparib frente a Placebo. SLP mediana 7.4 frente a 3.8 meses. SG mediana (final) 19 frente a 19.2 meses. Vivos a 3 años 33.9 frente a 17.8 %. SLP HR 0.53 (IC 95 % 0.35-0.82). SG (final) HR 0.83 (IC 95 % 0.56-1.22). Grado 3 o más: 40 % con olaparib y 23 % con placebo.. Permite descansar de quimioterapia. Obliga a pedir BRCA germinal al diagnóstico.. La SG no mejoró de forma significativa. El control fue placebo, no quimioterapia de mantenimiento.. Exigía al menos 16 semanas de platino en primera línea, sin progresión. El platino se podía retirar por toxicidad pasado ese plazo. No se permitió el cruce a olaparib dentro del ensayo."
+  },
+  "p24": {
+   "tum": "Páncreas",
+   "texto": "PRODIGE 24. Resección macroscópica completa (R0/R1), 18-79 años, 3-12 semanas tras la cirugía. Fase 3, abierto. 493 pacientes. mFOLFIRINOX frente a Gemcitabina. SLE mediana 21.4 frente a 12.8 meses. SG mediana 53.5 frente a 35.5 meses. Vivos a 5 años 43.2 frente a 31.4 %. SLE HR 0.66 (IC 95 % 0.54-0.82). SG HR 0.68 (IC 95 % 0.54-0.85). El resumen a 5 años no detalla la toxicidad.. mFOLFIRINOX es la adyuvancia de referencia en pacientes en buen estado.. Se aleatorizó tras la cirugía: quedan fuera quienes no se recuperaron o progresaron antes. No representa a todo candidato a cirugía."
+  },
+  "preo2": {
+   "tum": "Páncreas",
+   "texto": "PREOPANC-2. PDAC resecable o borderline, ECOG 0-1. Fase 3, abierto, 19 centros holandeses. 375 pacientes. FOLFIRINOX, 8 ciclos frente a Gemcitabina con radioterapia. SG mediana 21.9 frente a 21.3 meses. Diarrea grado 3-4 23 frente a 1 %. Efectos adversos graves 49 frente a 43 %. SG HR 0.88 (IC 95 % 0.69-1.13). Más diarrea grado 3-4 con FOLFIRINOX: 23 % frente a 1 %.. Las dos estrategias son defendibles; la elección depende de tolerancia y experiencia del centro.. No encontrar diferencias no demuestra equivalencia. Mezcla resecables y borderline."
+  },
+  "a0215": {
+   "tum": "Páncreas",
+   "texto": "Alliance A021501. PDAC borderline resecable. Fase 2 aleatorizado. 126 pacientes. mFOLFIRINOX + radioterapia frente a mFOLFIRINOX solo. SG a 18 meses 47.3 frente a 66.7 %. SG mediana 17.1 frente a 29.8 meses. R0 en los 30 primeros 33 frente a 57 %. El resumen no detalla la toxicidad.. mFOLFIRINOX solo queda como esquema de referencia en borderline.. Cada brazo se comparó con un control histórico del 50 %, no entre sí. El brazo con radioterapia se cerró en el análisis intermedio."
+  },
+  "drop": {
+   "tum": "Páncreas",
+   "texto": "DROP. Cáncer de cabeza de páncreas con bilirrubina de 2,3 a 14,6 mg/dL. Aleatorizado, multicéntrico. 202 pacientes. Cirugía en la primera semana frente a Drenaje 4-6 semanas y cirugía. Complicaciones graves 39 frente a 74 %. Complicaciones de la cirugía 37 frente a 47 %. Complicaciones graves RR 0.54 (IC 95 % 0.41-0.71). Complicaciones quirúrgicas RR 0.79 (IC 95 % 0.57-1.11). El drenaje tuvo complicaciones propias en el 46 %.. No drenar por rutina si la cirugía es inmediata.. Compara drenar con operar en una semana. No responde a quien va a recibir quimioterapia preoperatoria, que sí necesita resolver la ictericia."
+  },
+  "raso": {
+   "tum": "Páncreas",
+   "texto": "RASolute 302. Páncreas metastásico ya tratado; 91,8 % con mutación RAS G12. Fase 3, abierto. 500 pacientes. Daraxonrasib frente a Quimioterapia a elección. SG mediana, RAS G12 13.2 frente a 6.6 meses. SLP mediana, RAS G12 7.3 frente a 3.5 meses. Abandono por toxicidad 1.2 frente a 11.2 %. SG, RAS G12 HR 0.4. SLP, RAS G12 HR 0.45. Grado 3 o más: 61,8 % frente a 69,6 %.. Cambia la segunda línea: primera inhibición amplia de RAS con beneficio en SG.. Ensayo abierto. No prueba su uso en primera línea, en mantenimiento ni antes de operar."
+  },
+  "topaz": {
+   "tum": "Vía biliar",
+   "texto": "TOPAZ-1. Vía biliar irresecable, metastásica o recurrente, sin tratamiento previo. Fase 3, doble ciego. 685 pacientes. Durvalumab + CisGem frente a Placebo + CisGem. SG mediana (3 años) 12.9 frente a 11.3 meses. Vivos a 36 meses 14.6 frente a 6.9 %. Respuesta 26.7 frente a 18.7 %. SG (3 años) HR 0.74 (IC 95 % 0.63-0.87). SG (primario) HR 0.8 (IC 95 % 0.66-0.97). SLP HR 0.75 (IC 95 % 0.63-0.89). Grado 3-4: 75,7 % frente a 77,8 %. Sin toxicidad añadida relevante.. Quimioinmunoterapia como primera línea estándar.. La mediana solo gana 1,6 meses. El beneficio está en la cola. El análisis a 3 años es exploratorio."
+  },
+  "kn966": {
+   "tum": "Vía biliar",
+   "texto": "KEYNOTE-966. Vía biliar avanzada, ECOG 0-1, sin tratamiento previo. Fase 3, doble ciego. 1069 pacientes. Pembrolizumab + CisGem frente a Placebo + CisGem. SG mediana 12.7 frente a 10.9 meses. Grado 3-4 relacionados 70 frente a 69 %. SG HR 0.83 (IC 95 % 0.72-0.95). Grado 3-4 relacionados con el tratamiento: 70 % frente a 69 %.. Confirma de forma independiente el beneficio visto en TOPAZ-1.. La gemcitabina no tenía duración máxima, a diferencia de TOPAZ-1. Complica comparar los dos regímenes."
+  },
+  "f302": {
+   "tum": "Vía biliar",
+   "texto": "FIGHT-302. Colangiocarcinoma avanzado con reordenamiento de FGFR2. Fase 3, cerrado antes de tiempo. 167 pacientes. Pemigatinib frente a CisGem. SLP mediana 8.3 frente a 6.8 meses. SG mediana 24.4 frente a 25 meses. Respuesta 47 frente a 15 %. SLP HR 0.58 (IC 95 % 0.39-0.87). Sin señales nuevas de seguridad.. Demuestra más actividad que la quimioterapia, sin cambiar la SG.. El control no llevaba inmunoterapia. Hubo cruce, el cierre fue precoz y la p es nominal.. Se cerró antes de tiempo, porque la inmunoterapia cambió el estándar y dificultó el reclutamiento. El control no llevaba inmunoterapia y podía cruzar a pemigatinib tras progresar. Con pemigatinib, el 84 % interrumpió y el 57 % redujo dosis."
+  },
+  "foenix": {
+   "tum": "Vía biliar",
+   "texto": "FOENIX-CCA2. Colangiocarcinoma intrahepático con fusión o reordenamiento FGFR2, tras al menos una línea. Fase 2, un solo brazo. 103 pacientes. Futibatinib. Respuesta % 42 32 52. SLP mediana 9 frente a undefined meses. Duración de la respuesta 9.7 frente a undefined meses. SG mediana 21.7 frente a undefined meses. Hiperfosfatemia grado 3 en el 30 %. Abandono por toxicidad en el 2 %.. Opción dirigida en segunda línea.. No hay control: la SG de 21,7 meses puede reflejar en parte el mejor pronóstico del subtipo."
+  },
+  "f202": {
+   "tum": "Vía biliar",
+   "texto": "FIGHT-202. Colangiocarcinoma tratado; 107 de 146 con fusión o reordenamiento FGFR2. Fase 2, tres cohortes, sin control. 146 pacientes. Pemigatinib. Respuesta en FGFR2 % 35.5 26.5 45.4. Hiperfosfatemia de cualquier grado en el 60 %. Grado 3 o más, por cualquier causa, en el 64 %.. Primera terapia dirigida a FGFR2 en vía biliar.. Un solo brazo. El dato vale para fusiones y reordenamientos, no para otras alteraciones de FGF/FGFR.. Se cribó de forma centralizada a 1.206 pacientes y solo 86 llegaron a valorarse para entrar. Excluía alteraciones corneales o retinianas relevantes y calcificaciones ectópicas. No tiene grupo comparador."
+  },
+  "herizon": {
+   "tum": "Vía biliar",
+   "texto": "HERIZON-BTC-01. Vía biliar con HER2 amplificado, ECOG 0-1, tras gemcitabina. Fase 2b, un brazo por cohorte. 87 pacientes. Zanidatamab. Respuesta en IHQ 2+/3+ % 41.3 30.4 52.8. Grado 3 relacionado en el 18 %: diarrea 5 % y descenso de FEVI 3 %. Ninguno de grado 4.. Anti-HER2 sin quimioterapia y bien tolerado en segunda línea.. Sin control. El objetivo se midió en 80 pacientes con IHQ 2+ o 3+; solo 7 tenían IHQ 0-1+."
+  },
+  "dpt02": {
+   "tum": "Vía biliar",
+   "texto": "DESTINY-PanTumor02. Siete cohortes con HER2 IHQ 2+/3+, incluida vía biliar, ya tratados. Fase 2, abierto, sin control. 267 pacientes. Trastuzumab deruxtecán. Respuesta, todos % 37.1 31.3 43.2. Respuesta, IHQ 3+ % 61.3 49.4 72.4. SLP mediana, todos 6.9 frente a undefined meses. SLP mediana, IHQ 3+ 11.9 frente a undefined meses. Neumopatía intersticial en el 10,5 %, con tres muertes.. Respalda el uso según expresión de HER2, con independencia del órgano.. Las cifras globales mezclan siete tumores. No traslades el 61,3 % a vía biliar sin mirar su cohorte.. Admitía ECOG 0-1 y la expresión de HER2 medida en el centro. Excluía la enfermedad pulmonar intersticial que hubiera requerido corticoides. Suspendió por toxicidad relacionada el 8,6 % y redujo dosis el 20,2 %. Son datos de todos los tumores."
+  },
+  "clar": {
+   "tum": "Vía biliar",
+   "texto": "ClarIDHy. Colangiocarcinoma con IDH1 mutado, 1-2 líneas previas, ECOG 0-1. Fase 3, doble ciego, con cruce. 185 pacientes. Ivosidenib frente a Placebo. SLP mediana 2.7 frente a 1.4 meses. SG mediana 10.3 frente a 7.5 meses. SLP HR 0.37 (IC 95 % 0.25-0.54). SG HR 0.79 (IC 95 % 0.56-1.12). SG ajustada al cruce HR 0.49 (IC 95 % 0.25-1.24). Ascitis grado 3 o más en el 7 % de cada brazo. Sin muertes relacionadas.. Opción oral bien tolerada, que estabiliza más que reduce.. La revista corrigió en noviembre de 2026 el análisis ajustado al cruce: el IC 95 % pasa de 0,34-0,70 a 0,25-1,24 y ya no excluye el 1. La p menor de 0,001 del artículo original no debe usarse.. ECOG 0-1. En el primer corte, el 57 % del grupo placebo había pasado a ivosidenib. El análisis que corrige ese cruce era exploratorio."
+  },
+  "abc06": {
+   "tum": "Vía biliar",
+   "texto": "ABC-06. Vía biliar en progresión a cisplatino–gemcitabina, ECOG 0-1. Fase 3, abierto. 162 pacientes. FOLFOX + control de síntomas frente a Control de síntomas. SG mediana 6.2 frente a 5.3 meses. Vivos a 6 meses 50.6 frente a 35.5 %. SG HR ajustado 0.69 (IC 95 % 0.5-0.97). Consulta el artículo: aquí solo se recogen los datos de eficacia.. FOLFOX es la segunda línea sin diana molecular.. Menos de un mes de diferencia en la mediana. Es una conversación sobre expectativas, no un automatismo.. ECOG 0-1, sin infección activa ni drenaje biliar insuficiente, y con un máximo de 6 semanas entre la progresión y el inicio. Se hizo en un solo país. Los autores avisan de que no tiene potencia para analizar subgrupos."
+  },
+  "imb": {
+   "tum": "Hepatocarcinoma",
+   "texto": "IMbrave150. Hepatocarcinoma irresecable sin tratamiento sistémico previo. Fase 3, abierto. 501 pacientes. Atezolizumab–bevacizumab frente a Sorafenib. SG mediana 19.2 frente a 13.4 meses. SLP mediana 6.9 frente a 4.3 meses. SG HR 0.66 (IC 95 % 0.52-0.85). SLP HR 0.65 (IC 95 % 0.53-0.81). Grado 3-4 relacionados: 43 % frente a 46 %.. Estableció la inmunoterapia combinada en primera línea.. Son datos actualizados, con análisis post hoc y p descriptiva. El bevacizumab obliga a valorar antes el riesgo de sangrado por varices."
+  },
+  "him": {
+   "tum": "Hepatocarcinoma",
+   "texto": "HIMALAYA. Hepatocarcinoma irresecable sin tratamiento sistémico previo. Fase 3, abierto, tres brazos principales. 1171 pacientes. Tremelimumab–durvalumab (STRIDE) frente a Sorafenib. SG mediana 16.43 frente a 13.77 meses. Vivos a 36 meses 30.7 frente a 20.2 %. Vivos a 48 meses 25.2 frente a 15.1 %. SG HR 0.78 (IC 95 % 0.65-0.93). SG, durvalumab solo HR 0.86 (IC 95 % 0.73-1.03). Grado 3-4: 50,5 % con STRIDE y 52,4 % con sorafenib.. Primera línea sin antiangiogénico: útil cuando preocupa el sangrado.. La SLP no mejoró. El beneficio se ve en los supervivientes a largo plazo, no en la primera TC."
+  },
+  "c9dw": {
+   "tum": "Hepatocarcinoma",
+   "texto": "CheckMate 9DW. Hepatocarcinoma irresecable, Child-Pugh 5-6, ECOG 0-1, sin tratamiento sistémico. Fase 3, abierto. 668 pacientes. Nivolumab–ipilimumab frente a Lenvatinib o sorafenib. SG mediana 23.7 frente a 20.6 meses. Vivos a 36 meses 38 frente a 24 %. SG HR 0.79 (IC 95 % 0.65-0.96). SG, primeros 6 meses HR 1.65 (IC 95 % 1.12-2.43). SG, después HR 0.61 (IC 95 % 0.48-0.77). Grado 3-4 relacionados: 41 % frente a 42 %. Muertes atribuidas: 12 frente a 3.. Opción de inmunoterapia doble con muchos supervivientes a largo plazo.. Las curvas se cruzan: un único HR de 0,79 promedia un perjuicio inicial y un beneficio tardío."
+  },
+  "clarinet": {
+   "tum": "Neuroendocrino",
+   "texto": "CLARINET. NET enteropancreático no funcionante, SSTR positivo, G1-2 con Ki-67 menor del 10 %. Aleatorizado, doble ciego. 204 pacientes. Lanreótida 120 mg frente a Placebo. SLP mediana null frente a 18 meses. Sin progresión a 24 meses 65.1 frente a 33 %. SLP HR 0.47 (IC 95 % 0.3-0.73). Diarrea relacionada: 26 % frente a 9 %.. Respalda el análogo como antitumoral, no solo para el síndrome.. El 96 % no había progresado antes de entrar. No hubo diferencias en SG ni en calidad de vida."
+  },
+  "net1": {
+   "tum": "Neuroendocrino",
+   "texto": "NETTER-1. NET de intestino medio bien diferenciado, SSTR positivo, en progresión con octreótida. Fase 3, abierto. 229 pacientes. 177Lu-DOTATATE + octreótida 30 mg frente a Octreótida 60 mg. Sin progresión a 20 meses 65.2 frente a 10.8 %. Respuesta 18 frente a 3 %. SG mediana (final) 48 frente a 36.3 meses. SG (final) HR 0.84 (IC 95 % 0.6-1.17). Mielodisplasia en 2 de 111 pacientes, con una muerte.. Radioligando como opción preferente en intestino medio con captación.. La SG final no fue significativa, pese a 11,7 meses de diferencia en la mediana.. Exigía progresión con octreotida, Karnofsky de 60 o más y receptores de somatostatina en todas las lesiones diana. Con 14 meses de seguimiento mediano no hubo señal de toxicidad renal. Hubo un caso de cambios compatibles con síndrome mielodisplásico, posiblemente relacionado."
+  },
+  "net2": {
+   "tum": "Neuroendocrino",
+   "texto": "NETTER-2. GEP-NET avanzado de reciente diagnóstico, Ki-67 del 10 al 55 %, SSTR positivo en todas las lesiones. Fase 3, abierto. 226 pacientes. 177Lu-DOTATATE + octreótida 30 mg frente a Octreótida 60 mg. SLP mediana 22.8 frente a 8.5 meses. SLP HR 0.276 (IC 95 % 0.182-0.418). Efectos adversos de cualquier grado: 93 % frente a 95 %. Sin muertes por el fármaco.. Primer ensayo que respalda el radioligando en primera línea en grados altos.. El control fue un análogo a dosis altas, no quimioterapia. No resuelve si empezar por CAPTEM."
+  },
+  "comp": {
+   "tum": "Neuroendocrino",
+   "texto": "COMPETE. GEP-NET G1-2 progresivo, SSTR positivo. Fase 3, abierto. 309 pacientes. 177Lu-edotreotida frente a Everolimus. SLP mediana 23.9 frente a 14.1 meses. Grado 3-4 relacionados 18 frente a 40 %. SLP HR 0.67 (IC 95 % 0.48-0.95). Grado 3-4 relacionados en el 18 % frente al 40 %.. Primera comparación directa con un tratamiento activo: apoya poner el radioligando antes.. El radioligando es edotreotida, no DOTATATE. El resumen no da datos de SG."
+  },
+  "cabi": {
+   "tum": "Neuroendocrino",
+   "texto": "CABINET. NET pancreático o extrapancreático progresivo, tras radioligando, terapia dirigida o ambos. Fase 3, dos cohortes con placebo. 298 pacientes. Cabozantinib 60 mg frente a Placebo. SLP, pancreático 13.8 frente a 4.4 meses. SLP, extrapancreático 8.4 frente a 3.9 meses. Respuesta, pancreático 19 frente a 0 %. SLP, pancreático HR 0.23 (IC 95 % 0.12-0.42). SLP, extrapancreático HR 0.38 (IC 95 % 0.25-0.59). Grado 3 o más: 62-65 % frente a 23-27 % con placebo. Hipertensión, fatiga, diarrea y tromboembolia.. Opción en NET ya tratado, sin depender de la captación.. Compara con placebo: no indica en qué orden usarlo frente a everolimus, sunitinib o CAPTEM.. Admitía ECOG 0-2 y tumores bien o moderadamente diferenciados G1-G3 con progresión en los 12 meses previos. Excluía los carcinomas neuroendocrinos. El 66 % necesitó reducir la dosis de cabozantinib, frente al 10 % con placebo."
+  },
+  "e2211": {
+   "tum": "Neuroendocrino",
+   "texto": "ECOG-ACRIN E2211. NET pancreático avanzado de grado bajo o intermedio, en progresión. Fase 2 aleatorizado. 144 pacientes. Capecitabina–temozolomida frente a Temozolomida. SLP mediana 22.7 frente a 14.4 meses. SG mediana 58.7 frente a 53.8 meses. SLP HR 0.58. SG HR 0.82. El resumen no detalla la toxicidad.. CAPTEM es la quimioterapia de referencia en NET pancreático.. Solo páncreas y solo grados bajo e intermedio: en G3 se extrapola. La SG no difirió (p = 0,42)."
+  },
+  "tele": {
+   "tum": "Neuroendocrino",
+   "texto": "TELESTAR. Síndrome carcinoide con 4 o más deposiciones diarias pese a análogo estable. Fase 3, doble ciego, tres brazos. 135 pacientes. Telotristat 250 mg/8 h frente a Placebo. Respuesta clínica 44 frente a 20 %. Deposiciones menos al día 1.7 frente a 0.9 . Náuseas leves y aumento asintomático de GGT en algunos pacientes.. Añadir a un análogo cuando la diarrea sigue siendo serotoninérgica.. La ventaja media es de 0,81 deposiciones al día. No mide supervivencia ni crecimiento tumoral. La dosis de 500 mg no rindió más."
+  },
+  "rad3": {
+   "tum": "Neuroendocrino",
+   "texto": "RADIANT-3. NET pancreático avanzado de grado bajo o intermedio, con progresión en 12 meses. Fase 3, con placebo y cruce. 410 pacientes. Everolimus 10 mg frente a Placebo. SLP mediana 11 frente a 4.6 meses. Sin progresión a 18 meses 34 frente a 9 %. SLP HR 0.35 (IC 95 % 0.27-0.45). Estomatitis 64 %, exantema 49 %. Grado 3-4: anemia 6 %, hiperglucemia 5 %.. Terapia dirigida validada en NET pancreático.. El placebo podía pasar a everolimus al progresar, lo que dificulta ver diferencias en SG.. Exigía progresión radiológica en los 12 meses previos. El 73 % del grupo placebo pasó a everolimus abierto, lo que dificulta detectar una ganancia de supervivencia. El 13 % suspendió everolimus por toxicidad relacionada, sobre todo neumonitis, fatiga y enfermedad intersticial."
+  },
+  "suni": {
+   "tum": "Neuroendocrino",
+   "texto": "Sunitinib en NET pancreático. NET pancreático bien diferenciado con progresión en 12 meses. Fase 3, doble ciego, detenido antes de tiempo. 171 pacientes. Sunitinib 37,5 mg frente a Placebo. SLP mediana 11.4 frente a 5.5 meses. Respuesta 9.3 frente a 0 %. SLP HR 0.42 (IC 95 % 0.26-0.66). SG (intermedia) HR 0.41 (IC 95 % 0.19-0.89). Diarrea, náuseas, vómitos, astenia y fatiga.. Alternativa a everolimus en NET pancreático.. La interrupción precoz tiende a sobrestimar el efecto. La SG se basa en 30 muertes."
+  },
+  "topic": {
+   "tum": "Neuroendocrino",
+   "texto": "TOPIC-NEC. Carcinoma neuroendocrino digestivo avanzado, 20-75 años, sin quimioterapia previa. Fase 3, abierto, en Japón. 170 pacientes. Irinotecán–cisplatino frente a Etopósido–cisplatino. SG mediana 10.9 frente a 12.5 meses. SLP mediana 5.1 frente a 5.6 meses. Neutropenia febril 12.2 frente a 26.8 %. SG HR 1.04 (IC 95 % 0.79-1.37). SLP HR 1.06 (IC 95 % 0.78-1.45). Neutropenia grado 3-4: 53,7 % con irinotecán y 91,5 % con etopósido.. Los dos esquemas siguen siendo estándar. Con etopósido, G-CSF primario.. La ventaja del etopósido en páncreas (HR 4,10; IC 95 % 1,26-13,31) sale de un subgrupo pequeño."
+  },
+  "bevanec": {
+   "tum": "Neuroendocrino",
+   "texto": "PRODIGE 41-BEVANEC. Carcinoma neuroendocrino digestivo o de origen desconocido, tras platino–etopósido, ECOG 0-2. Fase 2 aleatorizado, no comparativo. 133 pacientes. FOLFIRI + bevacizumab frente a FOLFIRI. SG a 6 meses 53 frente a 60 %. Neutropenia grado 3-4 14 frente a 10 %. Una muerte relacionada, por ictus, en el brazo con bevacizumab.. FOLFIRI es una segunda línea razonable, sin bevacizumab.. No comparativo: cada brazo se juzga por separado. Los intervalos publicados son del 80 %."
+  },
+  "mpact": {
+   "tum": "Páncreas",
+   "texto": "MPACT. Páncreas metastásico, Karnofsky de 70 o más. Aleatorizado. 861 pacientes. Gemcitabina–nab-paclitaxel frente a Gemcitabina. SG mediana 8.5 frente a 6.7 meses. SLP mediana 5.5 frente a 3.7 meses. Respuesta 23 frente a 7 %. SG HR 0.72 (IC 95 % 0.62-0.83). SLP HR 0.69 (IC 95 % 0.58-0.82). Neuropatía grado 3 o más: 17 % frente a 1 %. Neutropenia: 38 % frente a 27 %.. Alternativa al triplete y opción cuando el estado general no es óptimo.. El control fue gemcitabina sola. La mediana gana 1,8 meses.. Exigía Karnofsky de 70 o más y ninguna quimioterapia previa para la enfermedad metastásica. No se permitía el cruce y la segunda línea quedó equilibrada (38 % y 42 %). La neuropatía obligó a retirar nab-paclitaxel en el 8 %. No midió calidad de vida."
+  },
+  "espac4": {
+   "tum": "Páncreas",
+   "texto": "ESPAC-4. Páncreas resecado (R0 o R1), en las 12 semanas siguientes a la cirugía. Fase 3, abierto. 730 pacientes. Gemcitabina–capecitabina frente a Gemcitabina. SG mediana 28 frente a 25.5 meses. SG HR 0.82 (IC 95 % 0.68-0.98). Grado 3-4 en 226 de 359 pacientes con la combinación y en 196 de 366 con gemcitabina.. Adyuvancia de elección cuando el triplete no es posible.. Ganancia modesta. No hay comparación con mFOLFIRINOX."
+  },
+  "norpact": {
+   "tum": "Páncreas",
+   "texto": "NORPACT-1. Tumor resecable de cabeza de páncreas, estado funcional 0-1. Fase 2 aleatorizado, en 12 hospitales nórdicos. 140 pacientes. FOLFIRINOX neoadyuvante frente a Cirugía directa. Vivos a 18 meses 60 frente a 73 %. SG mediana 25.1 frente a 38.5 meses. Resección 82 frente a 89 %. SG HR 1.52 (IC 95 % 1-2.33). Grado 3 o más: 58 % frente a 40 %.. Enfría la neoadyuvancia de rutina en la enfermedad resecable.. Fase 2 y pequeño. El 21 % del brazo experimental no recibió la neoadyuvancia asignada."
+  },
+  "lap07": {
+   "tum": "Páncreas",
+   "texto": "LAP07. Páncreas localmente avanzado, controlado tras 4 meses de quimioterapia. Fase 3, abierto, con dos aleatorizaciones. 269 pacientes. Quimiorradioterapia frente a Seguir con quimioterapia. SG mediana 15.2 frente a 16.5 meses. Progresión local 32 frente a 46 %. SG, radioterapia HR 1.03 (IC 95 % 0.79-1.34). SG, erlotinib HR 1.19 (IC 95 % 0.97-1.45). Sin más toxicidad grado 3-4 con radioterapia, salvo náuseas.. La radioterapia no es un paso obligado. Puede servir para el control local.. La inducción fue con gemcitabina, con o sin erlotinib, no con FOLFIRINOX."
+  },
+  "kn158": {
+   "tum": "Páncreas",
+   "texto": "KEYNOTE-158. Tumores avanzados no colorrectales con MSI alta o dMMR, ya tratados. Fase 2, un solo brazo, 27 tipos de tumor. 233 pacientes. Pembrolizumab. Respuesta % 34.3 28.3 40.8. SLP mediana 4.1 frente a undefined meses. SG mediana 23.5 frente a undefined meses. Grado 3-5 relacionado en el 14,6 %, con una muerte por neumonía.. Obliga a estudiar la reparación del ADN en vía biliar y páncreas avanzados.. Mezcla 27 tumores. La respuesta en páncreas o vía biliar puede ser distinta de la global."
+  },
+  "bilcap": {
+   "tum": "Vía biliar",
+   "texto": "BILCAP. Colangiocarcinoma o vesícula con invasión muscular, resecados. Fase 3, abierto, 44 centros británicos. 447 pacientes. Capecitabina, 8 ciclos frente a Observación. SG mediana 51.1 frente a 36.4 meses. SG, por intención de tratar HR ajustado 0.81 (IC 95 % 0.63-1.04). SG, análisis de sensibilidad HR 0.71 (IC 95 % 0.55-0.92). Con capecitabina, efectos adversos graves en el 21 % (10 % en observación). Mano-pie grado 3 en el 20 %.. Capecitabina es la adyuvancia de referencia en Europa.. El análisis principal no fue significativo (p = 0,097). El estándar se apoya en análisis de sensibilidad y por protocolo."
+  },
+  "acticca": {
+   "tum": "Vía biliar",
+   "texto": "ACTICCA-1. Colangiocarcinoma o vesícula con invasión muscular, resecados. Fase 3, abierto a 8 países. 591 pacientes. Cisplatino–gemcitabina frente a Capecitabina. SLE mediana 25.7 frente a 17.9 meses. SG mediana 58.1 frente a 48.2 meses. Efectos adversos 74.7 frente a 69.5 %. Efectos adversos graves: 130 frente a 113.. Capecitabina sigue siendo el estándar.. Los riesgos no eran proporcionales y no hay HR. El tiempo medio restringido favoreció a la combinación en 2,6 meses de SLE a 3 años, pero el análisis principal no fue significativo (p = 0,097)."
+  },
+  "roar": {
+   "tum": "Vía biliar",
+   "texto": "ROAR. Vía biliar con BRAF V600E, ya tratada, ECOG 0-2. Fase 2, un solo brazo, análisis intermedio. 43 pacientes. Dabrafenib–trametinib. Respuesta, investigador % 51 36 67. Respuesta, independiente % 47 31 62. Fiebre como efecto grave relacionado en el 19 %.. Justifica buscar BRAF V600E en toda vía biliar avanzada.. Solo 43 pacientes y sin control. El intervalo va del 31 al 62 %."
+  },
+  "im050": {
+   "tum": "Hepatocarcinoma",
+   "texto": "IMbrave050. Hepatocarcinoma con alto riesgo de recidiva, tras tratamiento curativo. Fase 3, abierto, análisis actualizado. 668 pacientes. Atezolizumab–bevacizumab frente a Vigilancia activa. Supervivencia libre de recidiva HR 0.9 (IC 95 % 0.72-1.12). SG HR 1.26 (IC 95 % 0.85-1.87). Coherente con la de cada fármaco. El resumen no da cifras.. No se da inmunoterapia adyuvante en hepatocarcinoma.. El primer análisis intermedio fue positivo. La SG sigue inmadura."
+  },
+  "emerald": {
+   "tum": "Hepatocarcinoma",
+   "texto": "EMERALD-1. Hepatocarcinoma irresecable apto para embolización, ECOG 0-1. Fase 3, doble ciego, tres brazos. 616 pacientes. Embolización + durvalumab–bevacizumab frente a Embolización + placebo. SLP mediana 15 frente a 8.2 meses. SLP HR 0.77 (IC 95 % 0.61-0.98). SLP, durvalumab solo HR 0.94 (IC 95 % 0.75-1.19). Hipertensión grado 3-4 en el 6 % con la combinación.. Retrasa la progresión. No cambia el estándar mientras no haya beneficio en SG.. La SG no estaba disponible en esta publicación.. Admitía Child-Pugh A-B7 y ECOG 0-1, con un máximo previsto de cuatro embolizaciones en 16 semanas. Excluía el trombo portal de primer orden o del tronco (Vp3-Vp4) y la embolización previa. En la práctica, el 97-98 % era Child-Pugh A. La aleatorización no se estratificó por centro ni país."
+  },
+  "leap12": {
+   "tum": "Hepatocarcinoma",
+   "texto": "LEAP-012. Hepatocarcinoma irresecable no metastásico, Child-Pugh A, ECOG 0-1. Fase 3, doble ciego. 480 pacientes. Embolización + lenvatinib–pembrolizumab frente a Embolización + placebo. SLP mediana 14.6 frente a 10 meses. Vivos a 24 meses 75 frente a 69 %. Grado 3 o más relacionados 71 frente a 32 %. SLP HR 0.66 (IC 95 % 0.51-0.84). SG HR 0.8 (IC 95 % 0.57-1.11). Grado 3 o más relacionados: 71 % frente a 32 %. Muertes: 4 frente a 1.. Más control a cambio de más toxicidad, sin SG demostrada.. La SG aún no era significativa en este análisis. El artículo tiene una corrección publicada en 2025 que no se ha podido leer aquí."
+  },
+  "reflect": {
+   "tum": "Hepatocarcinoma",
+   "texto": "REFLECT. Hepatocarcinoma irresecable sin tratamiento previo para enfermedad avanzada. Fase 3, abierto, de no inferioridad. 954 pacientes. Lenvatinib frente a Sorafenib. SG mediana 13.6 frente a 12.3 meses. SG HR 0.92 (IC 95 % 0.79-1.06). Hipertensión 42 % con lenvatinib. Mano-pie 52 % con sorafenib.. Dos opciones equivalentes en SG con toxicidades distintas.. Diseñado para no inferioridad: no demuestra que lenvatinib alargue la vida más que sorafenib."
+  },
+  "celestial": {
+   "tum": "Hepatocarcinoma",
+   "texto": "CELESTIAL. Hepatocarcinoma avanzado tras sorafenib, con hasta dos líneas previas. Aleatorizado, con placebo. 707 pacientes. Cabozantinib 60 mg frente a Placebo. SG mediana 10.2 frente a 8 meses. SLP mediana 5.2 frente a 1.9 meses. SG HR 0.76 (IC 95 % 0.63-0.92). SLP HR 0.44 (IC 95 % 0.36-0.52). Grado 3-4: 68 % frente a 36 %. Mano-pie 17 %, hipertensión 16 %.. Opción en segunda o tercera línea sin depender de la AFP.. Es anterior a la inmunoterapia: tras ella se extrapola.. Child-Pugh A, ECOG 0-1, sorafenib previo y hasta dos líneas sistémicas anteriores. Permitía reducir la dosis a 40 y a 20 mg. Recibió tratamiento posterior el 26 % con cabozantinib y el 33 % con placebo."
+  },
+  "reach2": {
+   "tum": "Hepatocarcinoma",
+   "texto": "REACH-2. Hepatocarcinoma tras sorafenib, AFP de 400 ng/mL o más, Child-Pugh A. Fase 3, doble ciego. 292 pacientes. Ramucirumab frente a Placebo. SG mediana 8.5 frente a 7.3 meses. SLP mediana 2.8 frente a 1.6 meses. Respuesta 5 frente a 1 %. SG HR 0.71 (IC 95 % 0.531-0.949). SLP HR 0.452 (IC 95 % 0.339-0.603). Consulta el artículo: aquí solo se recogen los datos de eficacia.. La AFP funciona como criterio de selección.. Ganancia de 1,2 meses en la mediana, solo con AFP de 400 o más."
+  },
+  "nesti": {
+   "tum": "Neuroendocrino",
+   "texto": "Nesti 2023. NET apendicular de 1-2 cm con resección completa, 40 hospitales europeos. Cohorte retrospectiva, no aleatorizada. 278 pacientes. Hemicolectomía derecha frente a Apendicectomía. Mortalidad por cualquier causa HR ajustado 0.88 (IC 95 % 0.36-2.17). No evaluada en el resumen.. Apoya no ampliar la cirugía entre 1 y 2 cm si la resección es completa.. Retrospectivo y con pocos eventos: el intervalo es muy ancho. Aun así, no hubo muertes por el tumor en 13 años de mediana."
+  }
+ },
+ "casosBase": [
+  "Ictericia indolora y masa en cabeza de páncreas",
+  "Lesión en cola de páncreas y metástasis hepáticas",
+  "Masa de 29 mm en cabeza, sin contacto vascular",
+  "Cáncer de páncreas metastásico y mal estado general",
+  "Tumor localmente avanzado de cuerpo de páncreas",
+  "Masa hepática de 11,7 cm, hígado sano",
+  "Cáncer de vesícula hallado en la pieza de colecistectomía",
+  "Ictericia por tumor del hilio hepático",
+  "Colangiocarcinoma en progresión y panel pendiente",
+  "Hepatocarcinoma con invasión portal",
+  "Nódulo de 26 mm en cribado de cirrosis",
+  "Hepatocarcinoma multinodular sin invasión vascular",
+  "Recidiva de hepatocarcinoma tras trasplante",
+  "Diarrea, rubefacción y metástasis hepáticas",
+  "Neoplasia neuroendocrina pancreática G3",
+  "Nódulo pancreático hallado por casualidad",
+  "NET gástrico en una gastroscopia por anemia",
+  "NET en una apendicectomía urgente",
+  "Confusión matutina que mejora al desayunar",
+  "NET pancreático con metástasis hepáticas"
+ ]
+}
