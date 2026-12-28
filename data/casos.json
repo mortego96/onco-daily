@@ -1,15 +1,342 @@
-{"casos":[{"id":"g-2026-12-28","tum":"Hepatocarcinoma","creado":"2026-12-28","quien":"V. L., 67 años, varón","motivo":"Hepatocarcinoma metastásico en un trasplantado renal","ea":"Hallazgo de varias lesiones hepáticas y adenopatías hiliares en una ecografía de control. Está asintomático y camina una hora al día.","ap":"Trasplante renal en 2015, con función estable. Tacrolimus y micofenolato. Hipertensión tratada con amlodipino.","hoIni":"Hepatocarcinoma multifocal con adenopatías metastásicas. Cirrosis por alcohol, Child-Pugh A5.","labs":{"AFP":"210 ng/mL","Bilirrubina total":"0,9 mg/dL","Albúmina":"3,9 g/dL","Plaquetas":"132 ×10⁹/L","Creatinina":"1,3 mg/dL"},"ecog":1,"esquema":"hígado cirrótico, lesiones múltiples","ini":"primera","n":{
-"primera":{"t":"d","h":"Primera línea con un injerto renal","p":"Enfermedad extrahepática confirmada, sin varices de riesgo. El injerto funciona bien desde hace 11 años. El paciente dice que volver a diálisis sería lo peor que le podría pasar. ¿Qué tratamiento propones?","in":{"d":0},"o":[
-{"l":"Lenvatinib, con control estrecho de tensión, proteinuria y función renal","v":3,"d":21,"f":"Evita el riesgo de rechazo de la inmunoterapia. En REFLECT, lenvatinib no fue inferior a sorafenib: SG mediana de 13,6 frente a 12,3 meses. La vigilancia renal es práctica clínica general.","x":"Inicia tratamiento con control semanal de la tensión.","ho":"Lenvatinib en primera línea.","ev":["reflect"],"go":"tension"},
-{"l":"Atezolizumab–bevacizumab, como en cualquier otro paciente","v":0,"d":21,"f":"Es un estándar en primera línea, pero un inhibidor de PD-L1 puede desencadenar el rechazo del injerto. Aquí el paciente ha dicho qué quiere evitar.","x":"Nefrología desaconseja el plan en comité. Se cambia a lenvatinib.","ho":"Lenvatinib en primera línea.","ev":["imb"],"go":"tension"},
-{"l":"Quimioembolización de las lesiones hepáticas mayores","v":1,"d":45,"f":"Trata el hígado, pero deja sin tratar la enfermedad ganglionar. El contraste repetido tampoco ayuda al injerto. Es práctica clínica general.","x":"Buena respuesta local y crecimiento de las adenopatías. Se inicia lenvatinib.","ho":"Quimioembolización y después lenvatinib.","ev":[],"go":"tension"},
-{"l":"Tremelimumab–durvalumab, para evitar el bevacizumab","v":0,"d":21,"f":"Quitar el antiangiogénico no resuelve el problema: la doble inmunoterapia también expone al rechazo del injerto.","x":"Nefrología desaconseja el plan en comité. Se cambia a lenvatinib.","ho":"Lenvatinib en primera línea.","ev":["him"],"go":"tension"}]},
-"tension":{"t":"d","h":"Tensión de 172/104 a las tres semanas","p":"Tres tomas domiciliarias por encima de 170/100, sin cefalea ni síntomas neurológicos. Proteinuria leve y creatinina estable. Sigue con amlodipino a dosis media. ¿Qué haces?","in":{"d":0},"o":[
-{"l":"Interrumpir lenvatinib unos días, ajustar los antihipertensivos y reiniciar al controlarla","v":3,"d":14,"f":"La hipertensión es la toxicidad más previsible: apareció en el 42 % con lenvatinib en REFLECT. Suele permitir seguir si se controla. Coordina el cambio con Nefrología por el tacrolimus.","x":"Tensión de 134/82 a los 10 días. Reinicia con dosis reducida.","ho":"Hipertensión por lenvatinib, controlada.","ev":["reflect"],"go":"progresion"},
-{"l":"Suspender lenvatinib definitivamente y pasar a segunda línea","v":1,"d":30,"f":"Renuncia a un fármaco que aún no se ha podido evaluar por una toxicidad manejable. Es práctica clínica general.","x":"La tensión se normaliza. En comité se decide reintroducirlo.","ho":"Pausa de lenvatinib por hipertensión.","ev":[],"go":"progresion"},
-{"l":"Mantener la dosis y volver a medir la tensión en la revisión de las seis semanas","v":0,"d":42,"f":"Con estas cifras, esperar expone a una crisis hipertensiva y a dañar el injerto. Es práctica clínica general.","x":"Acude a urgencias con cefalea intensa y 205/118.","ho":"Urgencia hipertensiva con lenvatinib.","ev":[],"go":"progresion"}]},
-"progresion":{"t":"d","h":"Progresión con AFP en ascenso","p":"Nuevas lesiones hepáticas. AFP de 950 ng/mL. Child-Pugh A6, ECOG 1, tensión bien controlada y creatinina de 1,4 mg/dL. Quiere seguir tratándose. ¿Qué ofreces?","in":{"d":210,"ho":"Progresión hepática con AFP de 950 ng/mL."},"o":[
-{"l":"Ramucirumab, con vigilancia de tensión y proteinuria","v":3,"d":60,"f":"REACH-2 seleccionó pacientes con AFP de 400 ng/mL o más y Child-Pugh A: SG mediana de 8,5 frente a 7,3 meses. Todos habían recibido sorafenib, así que tras lenvatinib se extrapola.","x":"Enfermedad estable en la primera TC.","ho":"Ramucirumab en segunda línea.","ev":["reach2"],"go":"fin"},
-{"l":"Cabozantinib, con reducción precoz de dosis si hace falta","v":2,"d":60,"f":"CELESTIAL mostró SG mediana de 10,2 frente a 8 meses sin depender de la AFP. La toxicidad grado 3-4 fue del 68 %, y aquí ya hubo hipertensión difícil. También se extrapola tras lenvatinib.","x":"Precisa bajar la dosis al mes por fatiga y diarrea.","ho":"Cabozantinib en segunda línea.","ev":["celestial"],"go":"fin"},
-{"l":"Nivolumab, porque ya no quedan opciones sin riesgo","v":0,"d":30,"f":"Sí quedan opciones sin inmunoterapia. El riesgo de rechazo del injerto sigue siendo el mismo que en primera línea. Es práctica clínica general.","x":"Deterioro de la función del injerto a las cinco semanas.","ho":"Rechazo del injerto renal tras nivolumab.","ev":[],"go":"fin"}]},
-"fin":{"t":"f","p":"En un trasplantado renal, el injerto condiciona toda la secuencia. Hay tratamiento eficaz sin inmunoterapia, y casi toda la dificultad está en manejar la tensión y la función renal."}}}]}
+{
+ "casos": [
+  {
+   "id": "g-2026-12-28",
+   "tum": "Hepatocarcinoma",
+   "creado": "2026-12-28",
+   "quien": "V. L., 67 años, varón",
+   "motivo": "Hepatocarcinoma metastásico en un trasplantado renal",
+   "ea": "Hallazgo de varias lesiones hepáticas y adenopatías hiliares en una ecografía de control. Está asintomático y camina una hora al día.",
+   "ap": "Trasplante renal en 2015, con función estable. Tacrolimus y micofenolato. Hipertensión tratada con amlodipino.",
+   "hoIni": "Hepatocarcinoma multifocal con adenopatías metastásicas. Cirrosis por alcohol, Child-Pugh A5.",
+   "labs": {
+    "AFP": "210 ng/mL",
+    "Bilirrubina total": "0,9 mg/dL",
+    "Albúmina": "3,9 g/dL",
+    "Plaquetas": "132 ×10⁹/L",
+    "Creatinina": "1,3 mg/dL"
+   },
+   "ecog": 1,
+   "esquema": "hígado cirrótico, lesiones múltiples",
+   "ini": "primera",
+   "n": {
+    "primera": {
+     "t": "d",
+     "h": "Primera línea con un injerto renal",
+     "p": "Enfermedad extrahepática confirmada, sin varices de riesgo. El injerto funciona bien desde hace 11 años. El paciente dice que volver a diálisis sería lo peor que le podría pasar. ¿Qué tratamiento propones?",
+     "in": {
+      "d": 0
+     },
+     "o": [
+      {
+       "l": "Lenvatinib, con control estrecho de tensión, proteinuria y función renal",
+       "v": 3,
+       "d": 21,
+       "f": "Evita el riesgo de rechazo de la inmunoterapia. En REFLECT, lenvatinib no fue inferior a sorafenib: SG mediana de 13,6 frente a 12,3 meses. La vigilancia renal es práctica clínica general.",
+       "x": "Inicia tratamiento con control semanal de la tensión.",
+       "ho": "Lenvatinib en primera línea.",
+       "ev": [
+        "reflect"
+       ],
+       "go": "tension"
+      },
+      {
+       "l": "Atezolizumab–bevacizumab, como en cualquier otro paciente",
+       "v": 0,
+       "d": 21,
+       "f": "Es un estándar en primera línea, pero un inhibidor de PD-L1 puede desencadenar el rechazo del injerto. Aquí el paciente ha dicho qué quiere evitar.",
+       "x": "Nefrología desaconseja el plan en comité. Se cambia a lenvatinib.",
+       "ho": "Lenvatinib en primera línea.",
+       "ev": [
+        "imb"
+       ],
+       "go": "tension"
+      },
+      {
+       "l": "Quimioembolización de las lesiones hepáticas mayores",
+       "v": 1,
+       "d": 45,
+       "f": "Trata el hígado, pero deja sin tratar la enfermedad ganglionar. El contraste repetido tampoco ayuda al injerto. Es práctica clínica general.",
+       "x": "Buena respuesta local y crecimiento de las adenopatías. Se inicia lenvatinib.",
+       "ho": "Quimioembolización y después lenvatinib.",
+       "ev": [],
+       "go": "tension"
+      },
+      {
+       "l": "Tremelimumab–durvalumab, para evitar el bevacizumab",
+       "v": 0,
+       "d": 21,
+       "f": "Quitar el antiangiogénico no resuelve el problema: la doble inmunoterapia también expone al rechazo del injerto.",
+       "x": "Nefrología desaconseja el plan en comité. Se cambia a lenvatinib.",
+       "ho": "Lenvatinib en primera línea.",
+       "ev": [
+        "him"
+       ],
+       "go": "tension"
+      }
+     ]
+    },
+    "tension": {
+     "t": "d",
+     "h": "Tensión de 172/104 a las tres semanas",
+     "p": "Tres tomas domiciliarias por encima de 170/100, sin cefalea ni síntomas neurológicos. Proteinuria leve y creatinina estable. Sigue con amlodipino a dosis media. ¿Qué haces?",
+     "in": {
+      "d": 0
+     },
+     "o": [
+      {
+       "l": "Interrumpir lenvatinib unos días, ajustar los antihipertensivos y reiniciar al controlarla",
+       "v": 3,
+       "d": 14,
+       "f": "La hipertensión es la toxicidad más previsible: apareció en el 42 % con lenvatinib en REFLECT. Suele permitir seguir si se controla. Coordina el cambio con Nefrología por el tacrolimus.",
+       "x": "Tensión de 134/82 a los 10 días. Reinicia con dosis reducida.",
+       "ho": "Hipertensión por lenvatinib, controlada.",
+       "ev": [
+        "reflect"
+       ],
+       "go": "progresion"
+      },
+      {
+       "l": "Suspender lenvatinib definitivamente y pasar a segunda línea",
+       "v": 1,
+       "d": 30,
+       "f": "Renuncia a un fármaco que aún no se ha podido evaluar por una toxicidad manejable. Es práctica clínica general.",
+       "x": "La tensión se normaliza. En comité se decide reintroducirlo.",
+       "ho": "Pausa de lenvatinib por hipertensión.",
+       "ev": [],
+       "go": "progresion"
+      },
+      {
+       "l": "Mantener la dosis y volver a medir la tensión en la revisión de las seis semanas",
+       "v": 0,
+       "d": 42,
+       "f": "Con estas cifras, esperar expone a una crisis hipertensiva y a dañar el injerto. Es práctica clínica general.",
+       "x": "Acude a urgencias con cefalea intensa y 205/118.",
+       "ho": "Urgencia hipertensiva con lenvatinib.",
+       "ev": [],
+       "go": "progresion"
+      }
+     ]
+    },
+    "progresion": {
+     "t": "d",
+     "h": "Progresión con AFP en ascenso",
+     "p": "Nuevas lesiones hepáticas. AFP de 950 ng/mL. Child-Pugh A6, ECOG 1, tensión bien controlada y creatinina de 1,4 mg/dL. Quiere seguir tratándose. ¿Qué ofreces?",
+     "in": {
+      "d": 210,
+      "ho": "Progresión hepática con AFP de 950 ng/mL."
+     },
+     "o": [
+      {
+       "l": "Ramucirumab, con vigilancia de tensión y proteinuria",
+       "v": 3,
+       "d": 60,
+       "f": "REACH-2 seleccionó pacientes con AFP de 400 ng/mL o más y Child-Pugh A: SG mediana de 8,5 frente a 7,3 meses. Todos habían recibido sorafenib, así que tras lenvatinib se extrapola.",
+       "x": "Enfermedad estable en la primera TC.",
+       "ho": "Ramucirumab en segunda línea.",
+       "ev": [
+        "reach2"
+       ],
+       "go": "fin"
+      },
+      {
+       "l": "Cabozantinib, con reducción precoz de dosis si hace falta",
+       "v": 2,
+       "d": 60,
+       "f": "CELESTIAL mostró SG mediana de 10,2 frente a 8 meses sin depender de la AFP. La toxicidad grado 3-4 fue del 68 %, y aquí ya hubo hipertensión difícil. También se extrapola tras lenvatinib.",
+       "x": "Precisa bajar la dosis al mes por fatiga y diarrea.",
+       "ho": "Cabozantinib en segunda línea.",
+       "ev": [
+        "celestial"
+       ],
+       "go": "fin"
+      },
+      {
+       "l": "Nivolumab, porque ya no quedan opciones sin riesgo",
+       "v": 0,
+       "d": 30,
+       "f": "Sí quedan opciones sin inmunoterapia. El riesgo de rechazo del injerto sigue siendo el mismo que en primera línea. Es práctica clínica general.",
+       "x": "Deterioro de la función del injerto a las cinco semanas.",
+       "ho": "Rechazo del injerto renal tras nivolumab.",
+       "ev": [],
+       "go": "fin"
+      }
+     ]
+    },
+    "fin": {
+     "t": "f",
+     "p": "En un trasplantado renal, el injerto condiciona toda la secuencia. Hay tratamiento eficaz sin inmunoterapia, y casi toda la dificultad está en manejar la tensión y la función renal."
+    }
+   }
+  },
+  {
+   "id": "g-2026-12-28-2",
+   "tum": "Páncreas",
+   "quien": "J. R., 62 años, varón",
+   "motivo": "Adenocarcinoma de páncreas metastásico",
+   "ea": "Astenia y dolor abdominal epigástrico de dos meses de evolución sin pérdida ponderal significativa.",
+   "ap": "Hipertensión arterial bien controlada. No fumador.",
+   "hoIni": "TAC con masa en cuerpo y cola de páncreas de 35 mm y múltiples lesiones hepáticas sugestivas de metástasis. Biopsia hepática: adenocarcinoma ductal. ECOG 1. Bilirrubina total 0,9 mg/dL.",
+   "labs": {
+    "Bilirrubina": "0,9 mg/dL",
+    "AST": "32 U/L",
+    "ALT": "28 U/L",
+    "FA": "110 U/L",
+    "CA 19-9": "1450 U/mL",
+    "Creatinina": "0,9 mg/dL"
+   },
+   "ecog": 1,
+   "esquema": "páncreas con metástasis hepáticas",
+   "ini": "uno",
+   "n": {
+    "uno": {
+     "t": "d",
+     "h": "Primera línea de tratamiento",
+     "p": "Varón de 62 años con adenocarcinoma de páncreas metastásico, ECOG 1 y función hepática conservada. ¿Qué pauta inicial de quimioterapia elige?",
+     "in": {
+      "d": 0,
+      "ho": "Diagnóstico y estudio de extensión completados."
+     },
+     "o": [
+      {
+       "l": "mFOLFIRINOX",
+       "v": 3,
+       "f": "SG mediana 11.1 frente a 6.8 meses con gemcitabina sola en prode4.",
+       "x": "Iniciamos mFOLFIRINOX. A las 8 semanas el paciente presenta astenia G2 y neuropatía periférica G1.",
+       "d": 56,
+       "ho": "Primer reevaluación tras 4 ciclos.",
+       "ev": [
+        "prode4"
+       ],
+       "go": "dos"
+      },
+      {
+       "l": "Gemcitabina en monoterapia",
+       "v": 1,
+       "f": "Es el brazo control histórico de prode4, con menor supervivencia global.",
+       "x": "Iniciamos gemcitabina. La tolerancia es buena pero el control tumoral es limitado.",
+       "d": 56,
+       "ho": "Reevaluación intermedia.",
+       "ev": [
+        "prode4"
+       ],
+       "go": "dos"
+      },
+      {
+       "l": "Capecitabina sola",
+       "v": 0,
+       "f": "Riesgo evitable frente a los dobletes o tripletes estándar con mayor eficacia demostrada.",
+       "x": "Se pauta capecitabina en monoterapia. El paciente progresa rápidamente.",
+       "d": 56,
+       "ho": "Progresión clínica.",
+       "ev": [],
+       "go": "dos"
+      }
+     ]
+    },
+    "dos": {
+     "t": "d",
+     "h": "Manejo de la toxicidad y determinaciones moleculares",
+     "p": "El paciente continúa tratamiento pero debemos revisar los biomarcadores moleculares obligatorios para planificar la estrategia de mantenimiento.",
+     "in": {
+      "d": 56,
+      "ho": "Revisión de panel molecular pendiente."
+     },
+     "o": [
+      {
+       "l": "Solicitar estudio de mutaciones BRCA1/2 germinales y somáticas",
+       "v": 3,
+       "f": "Obliga a pedir BRCA germinal al diagnóstico según polo.",
+       "x": "El resultado muestra una mutación germinal en BRCA2.",
+       "d": 70,
+       "ho": "Recepción de estudio genético.",
+       "ev": [
+        "polo"
+       ],
+       "go": "tres"
+      },
+      {
+       "l": "No solicitar estudios moleculares y continuar igual",
+       "v": 0,
+       "f": "Ignorar la mutación priva al paciente de opciones de mantenimiento dirigidas.",
+       "x": "Se mantiene el esquema sin indagar en alteraciones accionables.",
+       "d": 70,
+       "ho": "Control clínico rutinario.",
+       "ev": [],
+       "go": "tres"
+      },
+      {
+       "l": "Esperar a la progresión para pedir biomarcadores",
+       "v": 1,
+       "f": "Retrasar el estudio puede impedir ofrecer tratamientos de mantenimiento dirigidos en respuesta.",
+       "x": "Se pospone el estudio molecular a la espera de una futura progresión.",
+       "d": 70,
+       "ho": "Control evolutivo.",
+       "ev": [],
+       "go": "tres"
+      },
+      {
+       "l": "Solicitar únicamente panel de inestabilidad de microsatélites",
+       "v": 2,
+       "f": "Es útil, pero omite la búsqueda de mutaciones en BRCA esenciales para el mantenimiento con olaparib.",
+       "x": "Se detecta MSS pero se desconoce el estatus BRCA.",
+       "d": 70,
+       "ho": "Resultado parcial.",
+       "ev": [],
+       "go": "tres"
+      }
+     ]
+    },
+    "tres": {
+     "t": "d",
+     "h": "Estrategia tras control con platino",
+     "p": "Tras 16 semanas de tratamiento basado en platino, el paciente alcanza estabilidad clínica y radiológica sin progresión. ¿Cuál es la mejor opción de mantenimiento?",
+     "in": {
+      "d": 120,
+      "ho": "Completadas 16 semanas de inducción."
+     },
+     "o": [
+      {
+       "l": "Iniciar mantenimiento con olaparib por mutación en BRCA",
+       "v": 3,
+       "f": "Exigía al menos 16 semanas de platino en primera línea, sin progresión, demostrando SLP mediana 7.4 frente a 3.8 meses (polo).",
+       "x": "Se suspende la quimioterapia con platino y se inicia olaparib con buena tolerancia.",
+       "d": 130,
+       "ho": "Inicio de olaparib de mantenimiento.",
+       "ev": [
+        "polo"
+       ],
+       "go": "fin"
+      },
+      {
+       "l": "Continuar con mFOLFIRINOX indefinidamente",
+       "v": 1,
+       "f": "Mantiene la neurotoxicidad acumulativa innecesariamente cuando existen alternativas de descanso.",
+       "x": "El paciente desarrolla neuropatía grado 3 que obliga a suspender definitivamente la quimioterapia.",
+       "d": 130,
+       "ho": "Toxicidad acumulada.",
+       "ev": [],
+       "go": "fin"
+      },
+      {
+       "l": "Suspender todo tratamiento y observar",
+       "v": 0,
+       "f": "Riesgo evitable de progresión precoz al no consolidar la respuesta obtenida con la inducción.",
+       "x": "El paciente presenta progresión tumoral a las pocas semanas de la suspensión.",
+       "d": 130,
+       "ho": "Progresión temprana.",
+       "ev": [],
+       "go": "fin"
+      }
+     ]
+    },
+    "fin": {
+     "t": "f",
+     "p": "En el adenocarcinoma de páncreas metastásico con mutación en BRCA, el uso de olaparib de mantenimiento tras la inducción con platino permite descansar de la quimioterapia manteniendo el control tumoral."
+    }
+   },
+   "creado": "2026-12-28"
+  }
+ ],
+ "actualizado": "2026-12-28T12:26:01.126Z"
+}
