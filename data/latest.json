@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T12:49:53.715Z",
-  "count": 2,
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T15:50:30.106Z",
+  "count": 3,
   "cards": [
     {
       "tumorType": "Páncreas · adenocarcinoma (PDAC)",
-      "headlineEs": "YTHDF1 promueve la malignidad y modula la inmunidad en el adenocarcinoma de páncreas",
-      "headlineEn": "YTHDF1 promotes malignancy and modulates immunity in pancreatic ductal adenocarcinoma",
+      "headlineEs": "Nanopartículas de galo-cinc bimetálicas superan la quimiorresistencia bacteriana en el PDAC",
+      "headlineEn": "Bimetallic Gallium-Zinc Nanoparticles Overcome Bacterial-Driven Chemoresistance in PDAC",
       "studyType": "Estudio preclínico",
       "trialName": null,
       "n": null,
@@ -18,36 +18,36 @@
       "facts": [
         {
           "icon": "dna",
-          "es": "La proteína de unión a ARN YTHDF1 se encuentra sobreexpresada en PDAC y se asocia con peor supervivencia.",
-          "en": "The RNA-binding protein YTHDF1 is overexpressed in PDAC and associated with poor survival."
+          "es": "La colonización bacteriana intratumoral secuestra el metabolismo glucolítico para potenciar la biosíntesis de pirimidinas y causar resistencia a gemcitabina.",
+          "en": "Intratumoral bacterial colonization hijacks glycolytic metabolism to enhance pyrimidine biosynthesis and cause gemcitabine resistance."
+        },
+        {
+          "icon": "pill",
+          "es": "Las nanopartículas HZGO liberan galio para erradicar bacterias e inactivar RRM2, y cinc para inhibir enzimas glucolíticas.",
+          "en": "HZGO nanoparticles release gallium to eradicate bacteria and inactivate RRM2, and zinc to inhibit glycolytic enzymes."
         },
         {
           "icon": "shield-check",
-          "es": "La ablación de YTHDF1 inhibió la proliferación, invasión y migración celular, reduciendo la resistencia a gemcitabina y cisplatino.",
-          "en": "YTHDF1 ablation inhibited proliferation, invasion, and migration, reducing resistance to gemcitabine and cisplatin."
-        },
-        {
-          "icon": "users",
-          "es": "En modelos murino inmunocompetentes, el silenciamiento de YTHDF1 retrasó el crecimiento tumoral e incrementó la infiltración de linfocitos CD8+.",
-          "en": "In immunocompetent mouse models, YTHDF1 knockdown delayed tumor growth and increased CD8+ T-cell infiltration."
+          "es": "La terapia combinada con HZGO y bloqueo de PD-1 induce memoria inmunológica sistémica y frena la metástasis peritoneal.",
+          "en": "Combination therapy with HZGO and PD-1 blockade induces systemic immune memory and suppresses peritoneal metastasis."
         }
       ],
-      "bottomLineEs": "YTHDF1 impulsa la progresión tumoral y modula el microambiente inmunitario en el PDAC, perfilándose como una potencial diana terapéutica.",
-      "bottomLineEn": "YTHDF1 drives tumor progression and modulates the immune microenvironment in PDAC, emerging as a potential therapeutic target.",
+      "bottomLineEs": "La plataforma bimetálica HZGO interrumpe el eje metabólico bacteria-glucólisis-pirimidina, revirtiendo la quimiorresistencia y potenciando la inmunoterapia en PDAC.",
+      "bottomLineEn": "The HZGO bimetallic platform disrupts the bacteria-glycolysis-pyrimidine metabolic axis, reversing chemoresistance and enhancing immunotherapy in PDAC.",
       "relevance": "Preclínico",
-      "pmid": "43243213",
-      "url": "https://doi.org/10.1016/j.bbamcr.2026.120260",
-      "source": "Biochim Biophys Acta Mol Cell Res",
-      "date": "2026-Dec-26",
+      "pmid": "43242043",
+      "url": "https://doi.org/10.1002/advs.79374",
+      "source": "Adv Sci (Weinh)",
+      "date": "2026-Dec-25",
       "topicId": "pdac"
     },
     {
-      "tumorType": "Vía biliar (BTC)",
-      "headlineEs": "Revisión sistemática sobre neoplasias hepáticas primarias en enfermedades metabólicas hereditarias",
-      "headlineEn": "Systemic review on primary liver neoplasms in inherited metabolic diseases",
-      "studyType": "Revisión sistemática / Systematic review",
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Quimeras fotoeléctricas activadas por radiación superan la radiorresistencia en HCC mediante degradación de SRM",
+      "headlineEn": "Radiation-activatable photoelectric targeting chimeras overcome radioresistance in HCC via SRM degradation",
+      "studyType": "Estudio preclínico",
       "trialName": null,
-      "n": "114",
+      "n": null,
       "primaryMetricLabelEs": null,
       "primaryMetricLabelEn": null,
       "arms": [],
@@ -55,34 +55,72 @@
       "pfs": null,
       "facts": [
         {
-          "icon": "users",
-          "es": "Se incluyeron 114 publicaciones únicas que evalúan neoplasias hepáticas primarias en errores innatos del metabolismo.",
-          "en": "114 unique publications evaluating primary liver neoplasms in inherited metabolic diseases were included."
-        },
-        {
-          "icon": "shield-check",
-          "es": "Asociaciones establecidas en tirosinemia tipo 1, glucogenosis, porfirias hepáticas agudas y hemocromatosis por HFE.",
-          "en": "Established associations in hereditary tyrosinemia type 1, glycogen storage diseases, acute hepatic porphyrias, and HFE-hemochromatosis."
+          "icon": "dna",
+          "es": "Identifica el metabolismo de la espermidina como un punto de control radiorresistente e inmunosupresor.",
+          "en": "Identifies spermidine metabolism as a radiometabolic and immunosuppressive checkpoint."
         },
         {
           "icon": "target",
-          "es": "Identificación de grupos de riesgo emergentes como hipobetalipoproteinemia familiar por APOB y trastornos del espectro Zellweger.",
-          "en": "Identification of emerging risk groups such as APOB-related familial hypobetalipoproteinemia and Zellweger spectrum disorders."
+          "es": "Desarrolla RTPAC, un sistema basado en PROTACs dirigidos a SRM y convertidores fotoeléctricos Au-Pt.",
+          "en": "Develops RTPAC integrating SRM-targeting PROTACs and Au-Pt photoelectric converters."
         },
         {
-          "icon": "alert-triangle",
-          "es": "Señales tumorales raras observadas en déficit de TALDO1, DGUOK, ARG1, acidemias orgánicas y Niemann-Pick C1.",
-          "en": "Rare tumor signals observed in TALDO1, DGUOK, ARG1 deficiencies, organic acidemias, and Niemann-Pick C1."
+          "icon": "shield-check",
+          "es": "La reoxigenación in situ y la depleción de SRM anulan las defensas antioxidantes y la reparación del ADN.",
+          "en": "In situ reoxygenation and SRM depletion abrogate antioxidant defenses and DNA repair."
+        },
+        {
+          "icon": "pill",
+          "es": "Activa la necrosis inmunogénica dependiente de RIPK1 y ZBP1, induciendo rechazo sistémico tumoral.",
+          "en": "Activates RIPK1- and ZBP1-dependent immunogenic necroptosis, driving systemic rejection."
         }
       ],
-      "bottomLineEs": "Los nódulos hepáticos en enfermedades metabólicas no deben asumirse benignos; se requiere vigilancia específica y evaluación de malignidad ante cambios.",
-      "bottomLineEn": "Hepatic nodules in metabolic diseases should not be assumed benign; disease-specific surveillance and malignancy assessment are warranted.",
-      "relevance": "Práctica clínica",
-      "pmid": "43240470",
-      "url": "https://doi.org/10.1016/j.ymgme.2026.110770",
-      "source": "Mol Genet Metab",
-      "date": "2026-Dec-17",
-      "topicId": "biliary"
+      "bottomLineEs": "El bloqueo dual del metabolismo de la espermidina y la mejora fotoeléctrica de la radioterapia supera la radiorresistencia adaptativa en modelos de hepatocarcinoma.",
+      "bottomLineEn": "Dual targeting of spermidine metabolism and photoelectric-enhanced radiotherapy overcomes adaptive radioresistance in HCC models.",
+      "relevance": "Preclínico",
+      "pmid": "43244176",
+      "url": "https://doi.org/10.1002/adma.76213",
+      "source": "Adv Mater",
+      "date": "2026-Dec-27",
+      "topicId": "hcc"
+    },
+    {
+      "tumorType": "Tumores neuroendocrinos (NET)",
+      "headlineEs": "La transformación histológica como plasticidad de linaje en resistencia al cáncer",
+      "headlineEn": "Histological transformation as lineage plasticity in cancer resistance",
+      "studyType": "Revisión / Review",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "La pérdida de TP53 y Rb confiere competencia permisiva para la plasticidad de linaje.",
+          "en": "Loss of TP53 and Rb provides permissive competence for lineage plasticity."
+        },
+        {
+          "icon": "target",
+          "es": "Reguladores convergentes como MYC, SOX y ASCL1 modelan el fenotipo final.",
+          "en": "Convergent regulators like MYC, SOX, and ASCL1 shape the final phenotype."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Se proponen estrategias terapéuticas dirigidas a la regulación epigenética y la inmunidad.",
+          "en": "Therapeutic strategies targeting epigenetic regulation and immunity are discussed."
+        }
+      ],
+      "bottomLineEs": "La transformación histológica hacia fenotipos neuroendocrinos impulsa la resistencia terapéutica, requiriendo marcos integrados para su abordaje.",
+      "bottomLineEn": "Histological transformation toward neuroendocrine phenotypes drives therapeutic resistance, requiring integrated frameworks for interception.",
+      "relevance": "Emergente",
+      "pmid": "43236408",
+      "url": "https://doi.org/10.1093/pcmedi/pbag039",
+      "source": "Precis Clin Med",
+      "date": "2026-Dec",
+      "topicId": "net"
     }
   ]
 }
