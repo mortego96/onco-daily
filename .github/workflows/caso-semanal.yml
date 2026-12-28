@@ -1,0 +1,32 @@
+name: Caso semanal
+on:
+  schedule:
+    - cron: "23 5 * * 1"   # lunes, 05:23 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: caso-semanal
+jobs:
+  caso:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: cp config.js src/config.js && node src/buildCaso.js
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Guardar
+        run: |
+          git config user.name "onco-daily"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/casos.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Caso semanal"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done
+          exit 1
