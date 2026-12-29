@@ -1,8 +1,184 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T16:55:17.567Z",
-  "count": 7,
+  "generatedAt": "2026-12-29T16:59:03.919Z",
+  "count": 11,
   "cards": [
+    {
+      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
+      "headlineEs": "ProAgio potencia la terapia GPH, remodela el estroma e induce inmunomodulación en modelos preclínicos de PDAC",
+      "headlineEn": "ProAgio potentiates GPH therapy, remodels stroma, and induces immunomodulation in preclinical PDAC models",
+      "studyType": "Estudio preclínico",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "resumen": {
+        "contexto": "El adenocarcinoma ductal de páncreas presenta un microambiente tumoral denso, hipóxico e inmunosupresor mediado por integrina alfavbeta3, planteando evaluar si ProAgio puede potenciar el régimen GPH.",
+        "metodo": "Se utilizaron modelos de xenoinjertos derivados de pacientes (PDX) y ortotópicos para evaluar la combinación de ProAgio y gemcitabina, paricalcitol y hidroxicloroquina (GPH).",
+        "resultados": "ProAgio potenció la inhibición del crecimiento mediada por GPH, logrando remodelación de la matriz extracelular, reducción de la fuga vascular, mejoría de la hipoxia y reversión de la transición epitelial-mesenquimal. El perfil inmune demostró un incremento significativo en la infiltración de células T gamma-delta, células T asesinas naturales (NKT), células T efectoras CD4+ y macrófagos tipo M1, junto con la expresión de fibroblastos asociados al cáncer miofibroblásticos (myCAFs).",
+        "limites": "Al tratarse exclusivamente de modelos preclínicos en PDX y modelos ortotópicos, se requiere su validación en ensayos clínicos en humanos."
+      },
+      "facts": [
+        {
+          "icon": "target",
+          "es": "ProAgio es una citotoxina dirigida contra la integrina alfavbeta3 en células endoteliales y CAFs.",
+          "en": "ProAgio is a cytotoxin targeting integrin alphavbeta3 on endothelial cells and CAFs."
+        },
+        {
+          "icon": "dna",
+          "es": "La combinación reduce la hipoxia y revierte la transición epitelial-mesenquimal (EMT).",
+          "en": "The combination reduces hypoxia and reverses epithelial-mesenchymal transition (EMT)."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Aumenta la infiltración de células T efectoras CD4+, NKT, células T gamma-delta y macrófagos M1.",
+          "en": "Increases infiltration of CD4+ effector T cells, NKT cells, gammadelta T cells, and M1 macrophages."
+        }
+      ],
+      "bottomLineEs": "ProAgio combinado con GPH normaliza el estroma y alivia la inmunosupresión en modelos preclínicos de PDAC, justificando su evaluación clínica.",
+      "bottomLineEn": "ProAgio combined with GPH normalizes stroma and alleviates immunosuppression in preclinical PDAC models, warranting clinical evaluation.",
+      "relevance": "Preclínico",
+      "pmid": "43249187",
+      "url": "https://doi.org/10.1016/j.isci.2026.118507",
+      "source": "iScience",
+      "date": "2027-Jan-18",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Vía biliar (BTC)",
+      "headlineEs": "Mecanismos de resistencia a inhibidores de FGFR2 en colangiocarcinoma intrahepático y estrategias emergentes",
+      "headlineEn": "Mechanisms of Resistance to FGFR2 Inhibitors in Intrahepatic Cholangiocarcinoma and Emerging Strategies",
+      "studyType": "Revisión narrativa",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "resumen": {
+        "contexto": "El colangiocarcinoma intrahepático con fusiones o rearreglos de FGFR2 responde a la inhibición selectiva, pero la resistencia adquirida limita el control duradero de la enfermedad.",
+        "metodo": "Revisión narrativa de la evidencia actual sobre la resistencia a inhibidores reversibles e irreversibles de FGFR2, centrándose en el espectro de mutaciones y mecanismos adaptativos.",
+        "resultados": "Las mutaciones secundarias en el dominio quinasa de FGFR2, afectando al gatekeeper (V565), freno molecular (N550, E566) y la bucle de activación, explican la mayoría de la resistencia y surgen de forma policlonal. La reactivación de MAPK y PI3K-AKT-mTOR, la señalización bypass de RTKs y la transición epitelio-mesenquimal contribuyen como mecanismos adaptativos adicionales.",
+        "limites": "Al tratarse de una revisión narrativa, no aporta datos cuantitativos de eficacia comparativa ni nuevas cifras de ensayos clínicos prospectivos."
+      },
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Mutaciones secundarias en FGFR2 en V565, N550 y E566",
+          "en": "Secondary FGFR2 mutations at V565, N550, and E566"
+        },
+        {
+          "icon": "target",
+          "es": "Reactivación de vías MAPK y PI3K-AKT-mTOR como resistencia off-target",
+          "en": "MAPK and PI3K-AKT-mTOR pathway reactivation as off-target resistance"
+        },
+        {
+          "icon": "shield-check",
+          "es": "Papel del ADN tumoral circulante en la detección de resistencia policlonal",
+          "en": "Role of circulating tumor DNA in detecting polyclonal resistance"
+        }
+      ],
+      "bottomLineEs": "La resistencia a inhibidores de FGFR2 en colangiocarcinoma intrahepático es compleja y multifactorial, requiriendo un abordaje basado en mecanismos y monitorizado longitudinalmente.",
+      "bottomLineEn": "Resistance to FGFR2 inhibitors in intrahepatic cholangiocarcinoma is complex and multifactorial, requiring a mechanism-informed, longitudinally monitored approach.",
+      "relevance": "Emergente",
+      "pmid": "43237984",
+      "url": "https://doi.org/10.3390/diseases14120493",
+      "source": "Diseases",
+      "date": "2026-Dec-14",
+      "topicId": "biliary"
+    },
+    {
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Cura funcional de la hepatitis B crónica en la era post-aprobación de bepirovirsen",
+      "headlineEn": "Chronic hepatitis B functional cure in the post-approval era: from bepirovirsen to the road ahead",
+      "studyType": "Revisión narrativa",
+      "trialName": "B-Well 1 / B-Well 2",
+      "n": "250 millones",
+      "primaryMetricLabelEs": "Cura funcional",
+      "primaryMetricLabelEn": "Functional cure",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "resumen": {
+        "contexto": "La infección crónica por el virus de la hepatitis B es una causa principal de cirrosis y carcinoma hepatocelular, donde los análogos de nucleósidos rara vez eliminan el antígeno de superficie.",
+        "metodo": "Esta revisión narrativa examina la base mecanicista y la evidencia clínica de estrategias curativas, evaluando oligonucleótidos antisentido, pequeños ARN de interferencia y moduladores de cápside.",
+        "resultados": "Los ensayos de fase III B-Well 1 y B-Well 2 demostraron una cura funcional en aproximadamente una quinta parte de los pacientes seleccionados tratados con bepirovirsen, lo que motivó las aprobaciones regulatorias en Japón y Estados Unidos en 2026. Se analizan también las barreras virológicas e inmunológicas, los determinantes de la disfunción de linfocitos T y la contribución del ADNccc y el ADN integrado a la antigenemia.",
+        "limites": "Se destaca la limitada generalización de los datos actuales de cura y la necesidad de definir prioridades como regímenes de combinación y selección guiada por biomarcadores."
+      },
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Afecta a aproximadamente 250 millones de personas en todo el mundo.",
+          "en": "Affects approximately 250 million people worldwide."
+        },
+        {
+          "icon": "pill",
+          "es": "Bepirovirsen logró una cura funcional en cerca de una quinta parte de los pacientes seleccionados.",
+          "en": "Bepirovirsen achieved functional cure in approximately one fifth of selected patients."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Japón y Estados Unidos otorgaron la aprobación regulatoria en 2026.",
+          "en": "Japan and the United States granted regulatory approval in 2026."
+        }
+      ],
+      "bottomLineEs": "Bepirovirsen marca el inicio de la era de la cura funcional en la hepatitis B crónica, reduciendo el riesgo a largo plazo de carcinoma hepatocelular.",
+      "bottomLineEn": "Bepirovirsen marks the dawn of the functional cure era in chronic hepatitis B, mitigating the long-term risk of hepatocellular carcinoma.",
+      "relevance": "Práctica clínica",
+      "pmid": "43249924",
+      "url": "https://doi.org/10.3389/fimmu.2026.2044545",
+      "source": "Front Immunol",
+      "date": "2026",
+      "topicId": "hcc"
+    },
+    {
+      "tumorType": "Tumores neuroendocrinos (NET)",
+      "headlineEs": "Tumor de colisión pulmonar entre carcinoide y adenocarcinoma con recidiva neuroendocrina a distancia",
+      "headlineEn": "Pulmonary carcinoid-adenocarcinoma collision tumour with distant recurrence of the neuroendocrine component",
+      "studyType": "Caso clínico",
+      "trialName": null,
+      "n": "1",
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "resumen": {
+        "contexto": "Los tumores de colisión pulmonar con dos neoplasias histológicamente distintas son extremadamente raros, planteando dudas sobre su comportamiento clínico y potencial metastásico.",
+        "metodo": "Se presenta el caso de una mujer de 65 años con un nódulo en lóbulo superior derecho tratada mediante lobectomía y linfadenectomía mediastínica.",
+        "resultados": "La anatomía patológica reveló un tumor de colisión formado por un tumor carcinoide típico contiguo y un adenocarcinoma invasivo predominantemente acinar en estadio IA2, con márgenes y ganglios negativos y sin terapia adyuvante. Meses después, la paciente desarrolló dolor torácico y metástasis a distancia, confirmándose mediante biopsia una lesión costal metastásica correspondiente al componente neuroendocrino.",
+        "limites": "Al tratarse de un único caso clínico, no es posible establecer guías generales de manejo más allá de destacar la necesidad de vigilancia individualizada."
+      },
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Paciente mujer de 65 años con antecedentes de tabaquismo remoto",
+          "en": "65-year-old female patient with a remote smoking history"
+        },
+        {
+          "icon": "target",
+          "es": "Estadificación inicial IA2 con márgenes y ganglios negativos",
+          "en": "Initial stage IA2 with negative margins and lymph nodes"
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "Recidiva a distancia del componente neuroendocrino pese a resección completa",
+          "en": "Distant recurrence of the neuroendocrine component despite complete resection"
+        }
+      ],
+      "bottomLineEs": "Este caso demuestra que el componente neuroendocrino en un tumor de colisión pulmonar puede recidivar a distancia a pesar de una resección completa en estadio precoz.",
+      "bottomLineEn": "This case demonstrates that the neuroendocrine component in a pulmonary collision tumour can recur distally despite complete resection of early-stage disease.",
+      "relevance": "Emergente",
+      "pmid": "43248592",
+      "url": "https://doi.org/10.1002/rcr2.70878",
+      "source": "Respirol Case Rep",
+      "date": "2026-Dec",
+      "topicId": "net"
+    },
     {
       "tumorType": "Páncreas · otros tumores",
       "headlineEs": "Seguridad y precisión de la punción-aspiración con aguja fina guiada por ecoendoscopia del conducto pancreático principal en IPMN",
