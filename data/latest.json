@@ -1,8 +1,120 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T14:42:48.271Z",
-  "count": 5,
+  "generatedAt": "2026-12-29T16:55:17.567Z",
+  "count": 7,
   "cards": [
+    {
+      "tumorType": "Páncreas · otros tumores",
+      "headlineEs": "Seguridad y precisión de la punción-aspiración con aguja fina guiada por ecoendoscopia del conducto pancreático principal en IPMN",
+      "headlineEn": "Safety and accuracy of EUS-guided fine-needle aspiration of the main pancreatic duct in suspected IPMN",
+      "studyType": "Estudio prospectivo de registro",
+      "trialName": null,
+      "n": "60",
+      "primaryMetricLabelEs": "Precisión diagnóstica general",
+      "primaryMetricLabelEn": "Overall diagnostic accuracy",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "resumen": {
+        "contexto": "Existe escasa evidencia sobre la seguridad y precisión de la punción-aspiración con aguja fina guiada por ecoendoscopia (EUS-FNA) del conducto pancreático principal (MPD) ante la sospecha de neoplasia mucinosa papilar intraductal (IPMN).",
+        "metodo": "Se incluyeron 60 pacientes en un registro prospectivo sometidos a EUS-FNA del MPD por sospecha de IPMN, evaluando eventos adversos (AEs) a las 24 horas y 7 días según la clasificación AGREE, y calculando la precisión en pacientes intervenidos quirúrgicamente.",
+        "resultados": "Se registraron eventos adversos en 6 pacientes (10%, IC95% 4.7-20.1), incluyendo 4 casos de dolor (6.7%) y 2 de pancreatitis aguda leve (3.3%), clasificados como grado I en 2 casos y grado II en 4 según AGREE. No se produjeron perforaciones ni hemorragias, y ningún paciente requirió tratamiento intervencionista o ingreso en UCI. La precisión diagnóstica global para la detección de IPMN fue del 78.6% (IC95% 60.5-89.8).",
+        "limites": "Se trata de una serie unicéntrica con un tamaño muestral reducido y sin grupo control comparativo."
+      },
+      "facts": [
+        {
+          "icon": "users",
+          "es": "60 pacientes incluidos en registro prospectivo",
+          "en": "60 patients included in a prospective registry"
+        },
+        {
+          "icon": "shield-check",
+          "es": "Tasa global de eventos adversos del 10% sin complicaciones graves",
+          "en": "Overall adverse event rate of 10% with no severe complications"
+        },
+        {
+          "icon": "target",
+          "es": "Precisión diagnóstica general del 78.6% para IPMN",
+          "en": "Overall diagnostic accuracy of 78.6% for IPMN"
+        }
+      ],
+      "bottomLineEs": "La EUS-FNA del conducto pancreático principal en la sospecha de IPMN muestra una buena precisión diagnóstica con una baja tasa de morbilidad grave, aunque se observaron eventos adversos en el 10% de los pacientes.",
+      "bottomLineEn": "EUS-FNA of the main pancreatic duct in suspected IPMN shows good diagnostic accuracy and a low rate of severe morbidity, despite adverse events occurring in 10% of patients.",
+      "relevance": "Emergente",
+      "pmid": "43248552",
+      "url": "https://doi.org/10.1097/eus.0000000000000240",
+      "source": "Endosc Ultrasound",
+      "date": "2026",
+      "topicId": "panc_other"
+    },
+    {
+      "tumorType": "Tumores neuroendocrinos (NET)",
+      "headlineEs": "Supervivencia y respuesta en tumores neuroendocrinos gástricos metastásicos bien diferenciados tipo III",
+      "headlineEn": "Outcomes in metastatic well-differentiated Type III gastric neuroendocrine tumors",
+      "studyType": "Estudio retrospectivo poblacional",
+      "trialName": null,
+      "n": "18",
+      "primaryMetricLabelEs": "Supervivencia Global (SG)",
+      "primaryMetricLabelEn": "Overall Survival (OS)",
+      "arms": [
+        {
+          "name": "Grado 1 (G1)",
+          "value": "82.5 meses",
+          "months": 82.5,
+          "highlight": true
+        },
+        {
+          "name": "Grado 2 (G2)",
+          "value": "22.9 meses",
+          "months": 22.9,
+          "highlight": false
+        },
+        {
+          "name": "Grado 3 (G3)",
+          "value": "3.9 meses",
+          "months": 3.9,
+          "highlight": false
+        }
+      ],
+      "hr": null,
+      "pfs": "11.7 meses (SLP mediana global)",
+      "resumen": {
+        "contexto": "Los tumores neuroendocrinos gástricos (gNETs) metastásicos bien diferenciados son raros y la evidencia sobre su evolución clínica y respuesta al tratamiento es muy limitada.",
+        "metodo": "Se realizó un estudio retrospectivo basado en población en la Columbia Británica (Canadá) identificando 18 pacientes con gNET metastásico bien diferenciado tipo III evaluados entre 2009 y 2024.",
+        "resultados": "La mediana de supervivencia libre de progresión (SLP) global fue de 11.7 meses, siendo significativamente menor en G3 (2.2 meses) frente a G2 (11.7 meses) y G1 (42.3 meses) con una p=0.048. La mediana de supervivencia global (SG) fue de 18.5 meses, disminuyendo notablemente a menor diferenciación del grado tumoral (82.5 meses en G1, 22.9 meses en G2 y 3.9 meses en G3).",
+        "limites": "El pequeño tamaño muestral y la exposición heterogénea al tratamiento limitan las conclusiones, por lo que los hallazgos son de carácter generador de hipótesis."
+      },
+      "facts": [
+        {
+          "icon": "users",
+          "es": "18 pacientes incluidos con gNETs metastásicos tipo III",
+          "en": "18 patients included with metastatic Type III gNETs"
+        },
+        {
+          "icon": "target",
+          "es": "Mediana de supervivencia global global de 18.5 meses",
+          "en": "Overall median overall survival of 18.5 months"
+        },
+        {
+          "icon": "clock",
+          "es": "SLP de 42.3 meses en G1 frente a 2.2 meses en G3",
+          "en": "PFS of 42.3 months in G1 vs 2.2 months in G3"
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "Comportamiento clínico agresivo y limitado beneficio terapéutico",
+          "en": "Aggressive clinical behavior and limited therapeutic benefit"
+        }
+      ],
+      "bottomLineEs": "Los gNETs metastásicos tipo III bien diferenciados muestran un comportamiento clínico agresivo y menor beneficio de las terapias sistémicas actuales, especialmente en grados G3.",
+      "bottomLineEn": "Metastatic well-differentiated Type III gNETs show aggressive clinical behavior and limited benefit from current systemic therapies, particularly in G3 disease.",
+      "relevance": "Emergente",
+      "pmid": "43250116",
+      "url": "https://doi.org/10.1530/EO-26-0024",
+      "source": "Endocr Oncol",
+      "date": "2026-Dec-26",
+      "topicId": "net"
+    },
     {
       "tumorType": "Páncreas · adenocarcinoma (PDAC)",
       "headlineEs": "Identificación in silico de fitoquímicos derivados de especias como inhibidores de PDK1 en PDAC",
