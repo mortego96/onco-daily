@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T14:42:48.271Z",
+  "count": 5,
+  "cards": [
+    {
+      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
+      "headlineEs": "Identificación in silico de fitoquímicos derivados de especias como inhibidores de PDK1 en PDAC",
+      "headlineEn": "In silico identification of spice-derived phytochemicals as PDK1 inhibitors in PDAC",
+      "studyType": "Estudio in silico / Biología computacional",
+      "trialName": null,
+      "n": "880 fitoquímicos",
+      "primaryMetricLabelEs": "Energía de unión MM-GBSA",
+      "primaryMetricLabelEn": "MM-GBSA binding energy",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": " cribado virtual de 880 fitoquímicos contra la quinasa PDK1 en la vía PI3K/AKT.",
+          "en": "Virtual screening of 880 phytochemicals against PDK1 kinase in the PI3K/AKT pathway."
+        },
+        {
+          "icon": "target",
+          "es": "Priorización de tres candidatos principales: protopina, miltirona y estepholidina.",
+          "en": "Prioritization of three top candidates: protopine, miltirone, and stepholidine."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Energías de unión MM-GBSA favorables comparadas con el inhibidor de referencia BX-912.",
+          "en": "Favorable MM-GBSA binding energies compared to the reference inhibitor BX-912."
+        }
+      ],
+      "bottomLineEs": "El estudio computacional identifica tres fitoquímicos prometedores como inhibidores de PDK1, requiriendo validación in vitro e in vivo.",
+      "en": "Computational study identifies three promising phytochemicals as PDK1 inhibitors, requiring in vitro and in vivo validation.",
+      "relevance": "Preclínico",
+      "pmid": "43250114",
+      "url": "https://doi.org/10.1371/journal.pone.0364785",
+      "source": "PLoS One",
+      "date": "2026",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Páncreas · otros tumores",
+      "headlineEs": "Tres décadas de lesiones quísticas pancreáticas: tendencias en el diagnóstico y manejo de más de 5,000 pacientes",
+      "headlineEn": "Three Decades of Pancreatic Cystic Lesions: Diagnostic and Management Trends in Over 5,000 Patients",
+      "studyType": "Estudio prospectivo de cohorte",
+      "trialName": "TOP-CREATE",
+      "n": "5,436",
+      "primaryMetricLabelEs": "Incidencia acumulada de carcinoma a 5 años",
+      "primaryMetricLabelEn": "5-year cumulative incidence of pancreatic carcinoma",
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Cohorte prospectiva de 5,436 pacientes con lesiones quísticas pancreáticas (1994-2023).",
+          "en": "Prospective cohort of 5,436 patients with pancreatic cystic lesions (1994-2023)."
+        },
+        {
+          "icon": "target",
+          "es": "Mayor detección incidental de tumores quísticos pancreáticos de menor tamaño (< 10 mm).",
+          "en": "Increased incidental detection of smaller pancreatic cystic tumors (< 10 mm)."
+        },
+        {
+          "icon": "shield-check",
+          "es": "El manejo de los IPMN se volvió más conservador, con menor frecuencia de cirugía inicial.",
+          "en": "Management of IPMNs became more conservative, with less frequent initial surgery."
+        }
+      ],
+      "bottomLineEs": "A pesar de una detección más temprana y un manejo más conservador de los IPMN, el riesgo a 5 años de carcinoma pancreático se mantuvo en torno al 3%, y los carcinomas concomitantes avanzados siguen siendo un reto clínico.",
+      "bottomLineEn": "Despite earlier detection and more conservative management of IPMNs, the 5-year risk of pancreatic carcinoma remained around 3%, and advanced concomitant carcinomas remain a clinical challenge.",
+      "relevance": "Práctica clínica",
+      "pmid": "43250143",
+      "url": "https://doi.org/10.14309/ajg.0000000000004291",
+      "source": "Am J Gastroenterol",
+      "date": "2026-Dec-28",
+      "topicId": "panc_other"
+    },
+    {
+      "tumorType": "Vía biliar (BTC)",
+      "headlineEs": "Inmunoterapia perioperatoria en colangiocarcinoma intrahepático: resistencia inmunitaria y biomarcadores",
+      "headlineEn": "Perioperative immunotherapy for intrahepatic cholangiocarcinoma: immune resistance and biomarkers",
+      "studyType": "Revisión narrativa",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "shield-check",
+          "es": "La resistencia inmunitaria incluye exclusión espacial, disfunción en la presentación de antígenos e interacciones mieloides-estromales.",
+          "en": "Immune resistance involves spatial exclusion, dysfunctional antigen presentation, and myeloid-stromal interactions."
+        },
+        {
+          "icon": "target",
+          "es": "El metabolismo de IDH, la remodelación lipídica y la vía CD73-adenosina sustentan estrategias de combinación.",
+          "en": "IDH metabolism, lipid remodeling, and the CD73-adenosine pathway support combination strategies."
+        },
+        {
+          "icon": "dna",
+          "es": "Se requiere distinguir biomarcadores predictivos, pronósticos y farmacodinámicos, incluyendo ADN tumoral circulante.",
+          "en": "Distinction between predictive, prognostic, and pharmacodynamic biomarkers, including ctDNA, is required."
+        }
+      ],
+      "bottomLineEs": "La inmunoterapia perioperatoria en colangiocarcinoma intrahepático muestra señales prometedoras, pero requiere validación prospectiva y caracterización molecular para superar la resistencia y guiar la cirugía.",
+      "bottomLineEn": "Perioperative immunotherapy in intrahepatic cholangiocarcinoma shows promising signals, but requires prospective validation and molecular characterization to overcome resistance and guide surgery.",
+      "relevance": "Emergente",
+      "pmid": "43247498",
+      "url": "https://doi.org/10.3389/fimmu.2026.2054039",
+      "source": "Front Immunol",
+      "date": "2026",
+      "topicId": "biliary"
+    },
+    {
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "La combinación de Fuzheng Huayu y entecavir alivia la fibrosis hepática vía el eje CX3CL1/CX3CR1",
+      "headlineEn": "Fuzheng Huayu and entecavir combination alleviates liver fibrosis via the CX3CL1/CX3CR1 axis",
+      "studyType": "Estudio preclínico y cohorte clínica retrospectiva / Preclinical study and retrospective clinical cohort",
+      "trialName": null,
+      "n": "42",
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Análisis retrospectivo de 42 biopsias hepáticas de pacientes con fibrosis por VHB tratados con ETV o ETV+FZHY.",
+          "en": "Retrospective analysis of 42 liver biopsies from HBV-fibrosis patients treated with ETV or ETV+FZHY."
+        },
+        {
+          "icon": "dna",
+          "es": "El eje CX3CL1/CX3CR1 es fundamental para el efecto antifibrótico, reclutando macrófagos restauradores BMDRMs.",
+          "en": "The CX3CL1/CX3CR1 axis is crucial for the antifibrotic effect, recruiting restorative BMDRMs macrophages."
+        },
+        {
+          "icon": "target",
+          "es": "FZHY promueve la polarización de macrófagos proinflamatorios a fenotipos restauradores e inhibe la activación de HSC.",
+          "en": "FZHY promotes polarization of pro-inflammatory macrophages to restorative phenotypes and inhibits HSC activation."
+        }
+      ],
+      "bottomLineEs": "La terapia combinada de Fuzheng Huayu y entecavir reduce la fibrosis hepática al modular la polarización de macrófagos a través del eje CX3CL1/CX3CR1.",
+      "bottomLineEn": "Combined Fuzheng Huayu and entecavir therapy reduces liver fibrosis by modulating macrophage polarization via the CX3CL1/CX3CR1 axis.",
+      "relevance": "Preclínico",
+      "pmid": "43250032",
+      "url": "https://doi.org/10.1371/journal.pone.0364322",
+      "source": "PLoS One",
+      "date": "2026",
+      "topicId": "hcc"
+    },
+    {
+      "tumorType": "Vías moleculares · KRAS",
+      "headlineEs": "Marco analítico para la terapia dirigida en adenocarcinoma ductal de páncreas",
+      "headlineEn": "Analytical framework for targeted therapy in pancreatic ductal adenocarcinoma",
+      "studyType": "Revisión / Marco analítico",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Validación clínica de la inhibición directa de RAS, incluyendo daraxonrasib y bloqueadores específicos de KRAS G12C y G12D.",
+          "en": "Clinical validation of direct RAS inhibition, including daraxonrasib and allele-specific KRAS G12C and G12D blockers."
+        },
+        {
+          "icon": "target",
+          "es": "Propuesta de cuatro dimensiones analíticas: requerimiento biológico, accesibilidad física, exposición local y efecto farmacodinámico.",
+          "en": "Proposal of four analytical dimensions: biological requirement, physical accessibility, local exposure, and pharmacodynamic effect."
+        },
+        {
+          "icon": "shield-check",
+          "es": "El microambiente desmoplásico y el metabolismo tumoral se integran como determinantes clave de la accesibilidad y exposición.",
+          "en": "The desmoplastic microenvironment and tumor metabolism are integrated as key determinants of accessibility and exposure."
+        }
+      ],
+      "bottomLineEs": "El éxito de la terapia dirigida en PDAC requiere alinear la dependencia tumoral con la accesibilidad física, la exposición farmacológica y la persistencia farmacodinámica frente a la plasticidad celular.",
+      "bottomLineEn": "Successful targeted therapy in PDAC requires aligning tumor dependency with physical accessibility, drug exposure, and pharmacodynamic persistence against cellular plasticity.",
+      "relevance": "Emergente",
+      "pmid": "43248269",
+      "url": "https://doi.org/10.3389/fphar.2026.2050434",
+      "source": "Front Pharmacol",
+      "date": "2026",
+      "topicId": "kras"
+    }
+  ]
+}
