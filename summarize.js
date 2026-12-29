@@ -10,6 +10,7 @@ Tu salida debe ser ÚNICAMENTE un objeto JSON válido, sin markdown, sin texto a
 
 Reglas:
 - Fidelidad absoluta al abstract. No inventes cifras. Si un dato no aparece, usa null.
+- Usa la terminología exacta del abstract y no la sustituyas por conceptos parecidos (p. ej. grado tumoral no es lo mismo que diferenciación; SLP no es SG).
 - Titulares cortos y claros (máx. ~12 palabras).
 - En "arms" pon SOLO la comparación cuantitativa más importante (p. ej. mediana de SG por brazo). Si no hay comparación cuantitativa, deja "arms": [].
 - "hr" en formato "0.58 (IC95% 0.46–0.73)" si el abstract lo da; si no, null.
@@ -42,6 +43,8 @@ Esquema EXACTO:
   "relevance": "Práctica clínica" | "Emergente" | "Preclínico"
 }`;
 
+const ESPERAS = [15, 40, 90]; // segundos entre reintentos
+
 const ENDPOINT = (model) =>
   `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
 
@@ -64,7 +67,7 @@ export async function summarizeArticle(article, topic, opts) {
     `Abstract:\n${article.abstract}\n\n` +
     `Genera la tarjeta JSON usando "${topic.tag}" como tumorType.`;
 
-  const res = await fetch(`${ENDPOINT(model)}?key=${apiKey}`, {
+  const pide = () => fetch(`${ENDPOINT(model)}?key=${apiKey}`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
@@ -77,6 +80,15 @@ export async function summarizeArticle(article, topic, opts) {
       },
     }),
   });
+
+  // Google a veces responde "saturado": espera y reintenta antes de rendirse.
+  let res = await pide();
+  for (const s of ESPERAS) {
+    if (![429, 500, 503].includes(res.status)) break;
+    console.log(`  … Gemini ocupado (${res.status}), reintento en ${s} s`);
+    await new Promise((ok) => setTimeout(ok, s * 1000));
+    res = await pide();
+  }
 
   if (!res.ok) {
     const body = await res.text();
