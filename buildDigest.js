@@ -137,6 +137,13 @@ async function main() {
   }
 
   const date = new Date().toISOString().slice(0, 10);
+  // Si hoy ya había resumen, conserva sus tarjetas detrás de las nuevas.
+  const nuevas = cards.length;
+  try {
+    const previo = JSON.parse(await fs.readFile(path.join(DATA_DIR, `${date}.json`), "utf8"));
+    const ids = new Set(cards.map((c) => c.pmid));
+    cards.push(...previo.cards.filter((c) => !ids.has(c.pmid)));
+  } catch {}
   const digest = { date, generatedAt: new Date().toISOString(), count: cards.length, cards };
 
   await fs.writeFile(path.join(DATA_DIR, "latest.json"), JSON.stringify(digest, null, 2));
@@ -146,7 +153,7 @@ async function main() {
   console.log(`\n=== Digest del ${date}: ${cards.length} tarjeta(s) ===`);
   console.log(`Guardado en ${path.join(DATA_DIR, "latest.json")}`);
 
-  await sendPush(cards);
+  await sendPush(cards.slice(0, nuevas));
 }
 
 // Envía una notificación al móvil vía Expo (si hay token y novedades).

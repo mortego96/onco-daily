@@ -109,7 +109,8 @@ export async function fetchArticles(pmids, opts = {}) {
 
   const res = await fetch(`${EUTILS}/efetch.fcgi?${params}`);
   if (!res.ok) throw new Error(`efetch HTTP ${res.status}`);
-  const xml = await res.text();
+  // Quita cursivas, negritas y super/subíndices: si no, se perdía el texto que llevan dentro.
+  const xml = (await res.text()).replace(/<sup>/g, "^").replace(/<\/?(?:i|b|u|sup|sub)>/g, "");
 
   const doc = parser.parse(xml);
   let articles = doc?.PubmedArticleSet?.PubmedArticle ?? [];

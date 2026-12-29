@@ -14,6 +14,12 @@ Reglas:
 - En "arms" pon SOLO la comparación cuantitativa más importante (p. ej. mediana de SG por brazo). Si no hay comparación cuantitativa, deja "arms": [].
 - "hr" en formato "0.58 (IC95% 0.46–0.73)" si el abstract lo da; si no, null.
 - "facts": 2 a 4 datos clave (población, mecanismo, biomarcador, tolerabilidad). "icon" = nombre de icono Tabler sin prefijo (users, pill, dna, shield-check, target, clock, alert-triangle).
+- "resumen": explicación en español para un oncólogo, entre 130 y 180 palabras EN TOTAL sumando sus cuatro apartados. Frases completas y directas, sin relleno, sin repetir el titular y sin repetir la misma idea en dos apartados:
+  - "contexto": qué problema clínico o biológico aborda y qué pregunta plantea (1-2 frases).
+  - "metodo": diseño, población o modelo, intervención y comparador (1-2 frases).
+  - "resultados": hallazgos principales con sus cifras tal como aparecen en el abstract: magnitud del efecto, IC95%, p, toxicidad (2-4 frases). Es el apartado más largo. En una revisión, sus conclusiones principales.
+  - "limites": cautelas que indique el abstract o que se deduzcan directamente del diseño descrito (1 frase). Si no hay base para ninguna, null.
+  Si el abstract es breve, escribe menos: nunca rellenes con conocimiento externo ni con datos que no estén en el texto.
 - "relevance": "Práctica clínica" (resultado clínico accionable), "Emergente" (fase temprana/señal) o "Preclínico".
 
 Esquema EXACTO:
@@ -29,6 +35,7 @@ Esquema EXACTO:
   "arms": [ { "name": string, "value": string, "months": number|null, "highlight": boolean } ],
   "hr": string|null,
   "pfs": string|null,
+  "resumen": { "contexto": string, "metodo": string, "resultados": string, "limites": string|null },
   "facts": [ { "icon": string, "es": string, "en": string } ],
   "bottomLineEs": string,
   "bottomLineEn": string,
@@ -66,7 +73,7 @@ export async function summarizeArticle(article, topic, opts) {
       generationConfig: {
         responseMimeType: "application/json", // pide JSON limpio
         temperature: 0.3,
-        maxOutputTokens: 2048,
+        maxOutputTokens: 8192, // incluye el razonamiento interno del modelo
       },
     }),
   });
