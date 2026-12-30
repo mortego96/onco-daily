@@ -1,376 +1,113 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T16:59:03.919Z",
-  "count": 11,
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T13:53:30.068Z",
+  "count": 5,
   "cards": [
     {
       "tumorType": "Páncreas · adenocarcinoma (PDAC)",
-      "headlineEs": "ProAgio potencia la terapia GPH, remodela el estroma e induce inmunomodulación en modelos preclínicos de PDAC",
-      "headlineEn": "ProAgio potentiates GPH therapy, remodels stroma, and induces immunomodulation in preclinical PDAC models",
-      "studyType": "Estudio preclínico",
+      "headlineEs": "Revisión sistemática sobre la utilidad de la inteligencia artificial en el análisis tisular preoperatorio de cáncer pancreático y biliar",
+      "headlineEn": "Scoping review on the utility of artificial intelligence in pre-operative tissue analysis of pancreatic and bile duct cancer",
+      "studyType": "Scoping Review",
       "trialName": null,
-      "n": null,
-      "primaryMetricLabelEs": null,
-      "primaryMetricLabelEn": null,
+      "n": "16 estudios",
+      "primaryMetricLabelEs": "Estudios incluidos",
+      "primaryMetricLabelEn": "Included studies",
       "arms": [],
       "hr": null,
       "pfs": null,
       "resumen": {
-        "contexto": "El adenocarcinoma ductal de páncreas presenta un microambiente tumoral denso, hipóxico e inmunosupresor mediado por integrina alfavbeta3, planteando evaluar si ProAgio puede potenciar el régimen GPH.",
-        "metodo": "Se utilizaron modelos de xenoinjertos derivados de pacientes (PDX) y ortotópicos para evaluar la combinación de ProAgio y gemcitabina, paricalcitol y hidroxicloroquina (GPH).",
-        "resultados": "ProAgio potenció la inhibición del crecimiento mediada por GPH, logrando remodelación de la matriz extracelular, reducción de la fuga vascular, mejoría de la hipoxia y reversión de la transición epitelial-mesenquimal. El perfil inmune demostró un incremento significativo en la infiltración de células T gamma-delta, células T asesinas naturales (NKT), células T efectoras CD4+ y macrófagos tipo M1, junto con la expresión de fibroblastos asociados al cáncer miofibroblásticos (myCAFs).",
-        "limites": "Al tratarse exclusivamente de modelos preclínicos en PDX y modelos ortotópicos, se requiere su validación en ensayos clínicos en humanos."
+        "contexto": "La precisión diagnóstica y pronóstica preoperatoria es crítica en el adenocarcinoma ductal de páncreas (PDAC) y el colangiocarcinoma (CCA) debido a la morbimortalidad quirúrgica, planteando la necesidad de evaluar el potencial de la inteligencia artificial (IA).",
+        "metodo": "Se realizó una revisión exploratoria (scoping review) según guías PRISMA mediante búsqueda sistemática en cinco bases de datos de artículos publicados entre 2015 y 2026 que evalúan modelos de IA en tejidos preoperatorios digitalizados.",
+        "resultados": "De 744 registros cribados, 16 estudios cumplieron los criterios de inclusión (14 monocéntricos y 2 multicéntricos). Las redes neuronales convolucionales fueron la arquitectura predominante. El rendimiento de los modelos varió y la metodología de informe fue heterogénea; solo dos estudios realizaron validación diagnóstica externa y cuatro evaluaron el rendimiento conjunto de la IA y la interpretación humana. Ningún estudio evaluó específicamente información pronóstica a partir de muestras pancreatobiliares preoperatorias.",
+        "limites": "La alta heterogeneidad en el reporte de los estudios y la escasez de validación externa limitan la generalización de los hallazgos actuales."
       },
       "facts": [
         {
-          "icon": "target",
-          "es": "ProAgio es una citotoxina dirigida contra la integrina alfavbeta3 en células endoteliales y CAFs.",
-          "en": "ProAgio is a cytotoxin targeting integrin alphavbeta3 on endothelial cells and CAFs."
-        },
-        {
           "icon": "dna",
-          "es": "La combinación reduce la hipoxia y revierte la transición epitelial-mesenquimal (EMT).",
-          "en": "The combination reduces hypoxia and reverses epithelial-mesenchymal transition (EMT)."
+          "es": "Arquitectura predominante: Redes neuronales convolucionales en los estudios analizados.",
+          "en": "Predominant architecture: Convolutional neural networks in analyzed studies."
         },
         {
           "icon": "shield-check",
-          "es": "Aumenta la infiltración de células T efectoras CD4+, NKT, células T gamma-delta y macrófagos M1.",
-          "en": "Increases infiltration of CD4+ effector T cells, NKT cells, gammadelta T cells, and M1 macrophages."
+          "es": "Validación diagnóstica externa realizada únicamente en dos de los dieciséis estudios.",
+          "en": "External diagnostic validation performed in only two of the sixteen studies."
+        },
+        {
+          "icon": "alert-triangle",
+          "es": "Ausencia de evaluación específica sobre la obtención de información pronóstica preoperatoria.",
+          "en": "Lack of specific evaluation on deriving pre-operative prognostic information."
         }
       ],
-      "bottomLineEs": "ProAgio combinado con GPH normaliza el estroma y alivia la inmunosupresión en modelos preclínicos de PDAC, justificando su evaluación clínica.",
-      "bottomLineEn": "ProAgio combined with GPH normalizes stroma and alleviates immunosuppression in preclinical PDAC models, warranting clinical evaluation.",
-      "relevance": "Preclínico",
-      "pmid": "43249187",
-      "url": "https://doi.org/10.1016/j.isci.2026.118507",
-      "source": "iScience",
-      "date": "2027-Jan-18",
+      "bottomLineEs": "La inteligencia artificial muestra potencial preliminar para apoyar la precisión y eficiencia del análisis tisular preoperatorio en sospecha de PDAC y CCA, aunque requiere mayor validación.",
+      "bottomLineEn": "Artificial intelligence shows preliminary potential to support accuracy and efficiency of pre-operative tissue analysis in suspected PDAC and CCA, though further validation is required.",
+      "relevance": "Emergente",
+      "pmid": "43255474",
+      "url": "https://doi.org/10.3389/fmed.2026.1998062",
+      "source": "Front Med (Lausanne)",
+      "date": "2026",
       "topicId": "pdac"
     },
     {
       "tumorType": "Vía biliar (BTC)",
-      "headlineEs": "Mecanismos de resistencia a inhibidores de FGFR2 en colangiocarcinoma intrahepático y estrategias emergentes",
-      "headlineEn": "Mechanisms of Resistance to FGFR2 Inhibitors in Intrahepatic Cholangiocarcinoma and Emerging Strategies",
-      "studyType": "Revisión narrativa",
+      "headlineEs": "Beneficio de supervivencia con la intensificación locorregional en el cáncer de vías biliares recidivante",
+      "headlineEn": "Survival Benefit of Locoregional Intensification in Recurrent Biliary Tract Cancer",
+      "studyType": "Real-World Evidence (Cohorte multicéntrica retrospectiva)",
       "trialName": null,
-      "n": null,
-      "primaryMetricLabelEs": null,
-      "primaryMetricLabelEn": null,
-      "arms": [],
-      "hr": null,
-      "pfs": null,
-      "resumen": {
-        "contexto": "El colangiocarcinoma intrahepático con fusiones o rearreglos de FGFR2 responde a la inhibición selectiva, pero la resistencia adquirida limita el control duradero de la enfermedad.",
-        "metodo": "Revisión narrativa de la evidencia actual sobre la resistencia a inhibidores reversibles e irreversibles de FGFR2, centrándose en el espectro de mutaciones y mecanismos adaptativos.",
-        "resultados": "Las mutaciones secundarias en el dominio quinasa de FGFR2, afectando al gatekeeper (V565), freno molecular (N550, E566) y la bucle de activación, explican la mayoría de la resistencia y surgen de forma policlonal. La reactivación de MAPK y PI3K-AKT-mTOR, la señalización bypass de RTKs y la transición epitelio-mesenquimal contribuyen como mecanismos adaptativos adicionales.",
-        "limites": "Al tratarse de una revisión narrativa, no aporta datos cuantitativos de eficacia comparativa ni nuevas cifras de ensayos clínicos prospectivos."
-      },
-      "facts": [
-        {
-          "icon": "dna",
-          "es": "Mutaciones secundarias en FGFR2 en V565, N550 y E566",
-          "en": "Secondary FGFR2 mutations at V565, N550, and E566"
-        },
-        {
-          "icon": "target",
-          "es": "Reactivación de vías MAPK y PI3K-AKT-mTOR como resistencia off-target",
-          "en": "MAPK and PI3K-AKT-mTOR pathway reactivation as off-target resistance"
-        },
-        {
-          "icon": "shield-check",
-          "es": "Papel del ADN tumoral circulante en la detección de resistencia policlonal",
-          "en": "Role of circulating tumor DNA in detecting polyclonal resistance"
-        }
-      ],
-      "bottomLineEs": "La resistencia a inhibidores de FGFR2 en colangiocarcinoma intrahepático es compleja y multifactorial, requiriendo un abordaje basado en mecanismos y monitorizado longitudinalmente.",
-      "bottomLineEn": "Resistance to FGFR2 inhibitors in intrahepatic cholangiocarcinoma is complex and multifactorial, requiring a mechanism-informed, longitudinally monitored approach.",
-      "relevance": "Emergente",
-      "pmid": "43237984",
-      "url": "https://doi.org/10.3390/diseases14120493",
-      "source": "Diseases",
-      "date": "2026-Dec-14",
-      "topicId": "biliary"
-    },
-    {
-      "tumorType": "Hepatocarcinoma (HCC)",
-      "headlineEs": "Cura funcional de la hepatitis B crónica en la era post-aprobación de bepirovirsen",
-      "headlineEn": "Chronic hepatitis B functional cure in the post-approval era: from bepirovirsen to the road ahead",
-      "studyType": "Revisión narrativa",
-      "trialName": "B-Well 1 / B-Well 2",
-      "n": "250 millones",
-      "primaryMetricLabelEs": "Cura funcional",
-      "primaryMetricLabelEn": "Functional cure",
-      "arms": [],
-      "hr": null,
-      "pfs": null,
-      "resumen": {
-        "contexto": "La infección crónica por el virus de la hepatitis B es una causa principal de cirrosis y carcinoma hepatocelular, donde los análogos de nucleósidos rara vez eliminan el antígeno de superficie.",
-        "metodo": "Esta revisión narrativa examina la base mecanicista y la evidencia clínica de estrategias curativas, evaluando oligonucleótidos antisentido, pequeños ARN de interferencia y moduladores de cápside.",
-        "resultados": "Los ensayos de fase III B-Well 1 y B-Well 2 demostraron una cura funcional en aproximadamente una quinta parte de los pacientes seleccionados tratados con bepirovirsen, lo que motivó las aprobaciones regulatorias en Japón y Estados Unidos en 2026. Se analizan también las barreras virológicas e inmunológicas, los determinantes de la disfunción de linfocitos T y la contribución del ADNccc y el ADN integrado a la antigenemia.",
-        "limites": "Se destaca la limitada generalización de los datos actuales de cura y la necesidad de definir prioridades como regímenes de combinación y selección guiada por biomarcadores."
-      },
-      "facts": [
-        {
-          "icon": "users",
-          "es": "Afecta a aproximadamente 250 millones de personas en todo el mundo.",
-          "en": "Affects approximately 250 million people worldwide."
-        },
-        {
-          "icon": "pill",
-          "es": "Bepirovirsen logró una cura funcional en cerca de una quinta parte de los pacientes seleccionados.",
-          "en": "Bepirovirsen achieved functional cure in approximately one fifth of selected patients."
-        },
-        {
-          "icon": "shield-check",
-          "es": "Japón y Estados Unidos otorgaron la aprobación regulatoria en 2026.",
-          "en": "Japan and the United States granted regulatory approval in 2026."
-        }
-      ],
-      "bottomLineEs": "Bepirovirsen marca el inicio de la era de la cura funcional en la hepatitis B crónica, reduciendo el riesgo a largo plazo de carcinoma hepatocelular.",
-      "bottomLineEn": "Bepirovirsen marks the dawn of the functional cure era in chronic hepatitis B, mitigating the long-term risk of hepatocellular carcinoma.",
-      "relevance": "Práctica clínica",
-      "pmid": "43249924",
-      "url": "https://doi.org/10.3389/fimmu.2026.2044545",
-      "source": "Front Immunol",
-      "date": "2026",
-      "topicId": "hcc"
-    },
-    {
-      "tumorType": "Tumores neuroendocrinos (NET)",
-      "headlineEs": "Tumor de colisión pulmonar entre carcinoide y adenocarcinoma con recidiva neuroendocrina a distancia",
-      "headlineEn": "Pulmonary carcinoid-adenocarcinoma collision tumour with distant recurrence of the neuroendocrine component",
-      "studyType": "Caso clínico",
-      "trialName": null,
-      "n": "1",
-      "primaryMetricLabelEs": null,
-      "primaryMetricLabelEn": null,
-      "arms": [],
-      "hr": null,
-      "pfs": null,
-      "resumen": {
-        "contexto": "Los tumores de colisión pulmonar con dos neoplasias histológicamente distintas son extremadamente raros, planteando dudas sobre su comportamiento clínico y potencial metastásico.",
-        "metodo": "Se presenta el caso de una mujer de 65 años con un nódulo en lóbulo superior derecho tratada mediante lobectomía y linfadenectomía mediastínica.",
-        "resultados": "La anatomía patológica reveló un tumor de colisión formado por un tumor carcinoide típico contiguo y un adenocarcinoma invasivo predominantemente acinar en estadio IA2, con márgenes y ganglios negativos y sin terapia adyuvante. Meses después, la paciente desarrolló dolor torácico y metástasis a distancia, confirmándose mediante biopsia una lesión costal metastásica correspondiente al componente neuroendocrino.",
-        "limites": "Al tratarse de un único caso clínico, no es posible establecer guías generales de manejo más allá de destacar la necesidad de vigilancia individualizada."
-      },
-      "facts": [
-        {
-          "icon": "users",
-          "es": "Paciente mujer de 65 años con antecedentes de tabaquismo remoto",
-          "en": "65-year-old female patient with a remote smoking history"
-        },
-        {
-          "icon": "target",
-          "es": "Estadificación inicial IA2 con márgenes y ganglios negativos",
-          "en": "Initial stage IA2 with negative margins and lymph nodes"
-        },
-        {
-          "icon": "alert-triangle",
-          "es": "Recidiva a distancia del componente neuroendocrino pese a resección completa",
-          "en": "Distant recurrence of the neuroendocrine component despite complete resection"
-        }
-      ],
-      "bottomLineEs": "Este caso demuestra que el componente neuroendocrino en un tumor de colisión pulmonar puede recidivar a distancia a pesar de una resección completa en estadio precoz.",
-      "bottomLineEn": "This case demonstrates that the neuroendocrine component in a pulmonary collision tumour can recur distally despite complete resection of early-stage disease.",
-      "relevance": "Emergente",
-      "pmid": "43248592",
-      "url": "https://doi.org/10.1002/rcr2.70878",
-      "source": "Respirol Case Rep",
-      "date": "2026-Dec",
-      "topicId": "net"
-    },
-    {
-      "tumorType": "Páncreas · otros tumores",
-      "headlineEs": "Seguridad y precisión de la punción-aspiración con aguja fina guiada por ecoendoscopia del conducto pancreático principal en IPMN",
-      "headlineEn": "Safety and accuracy of EUS-guided fine-needle aspiration of the main pancreatic duct in suspected IPMN",
-      "studyType": "Estudio prospectivo de registro",
-      "trialName": null,
-      "n": "60",
-      "primaryMetricLabelEs": "Precisión diagnóstica general",
-      "primaryMetricLabelEn": "Overall diagnostic accuracy",
-      "arms": [],
-      "hr": null,
-      "pfs": null,
-      "resumen": {
-        "contexto": "Existe escasa evidencia sobre la seguridad y precisión de la punción-aspiración con aguja fina guiada por ecoendoscopia (EUS-FNA) del conducto pancreático principal (MPD) ante la sospecha de neoplasia mucinosa papilar intraductal (IPMN).",
-        "metodo": "Se incluyeron 60 pacientes en un registro prospectivo sometidos a EUS-FNA del MPD por sospecha de IPMN, evaluando eventos adversos (AEs) a las 24 horas y 7 días según la clasificación AGREE, y calculando la precisión en pacientes intervenidos quirúrgicamente.",
-        "resultados": "Se registraron eventos adversos en 6 pacientes (10%, IC95% 4.7-20.1), incluyendo 4 casos de dolor (6.7%) y 2 de pancreatitis aguda leve (3.3%), clasificados como grado I en 2 casos y grado II en 4 según AGREE. No se produjeron perforaciones ni hemorragias, y ningún paciente requirió tratamiento intervencionista o ingreso en UCI. La precisión diagnóstica global para la detección de IPMN fue del 78.6% (IC95% 60.5-89.8).",
-        "limites": "Se trata de una serie unicéntrica con un tamaño muestral reducido y sin grupo control comparativo."
-      },
-      "facts": [
-        {
-          "icon": "users",
-          "es": "60 pacientes incluidos en registro prospectivo",
-          "en": "60 patients included in a prospective registry"
-        },
-        {
-          "icon": "shield-check",
-          "es": "Tasa global de eventos adversos del 10% sin complicaciones graves",
-          "en": "Overall adverse event rate of 10% with no severe complications"
-        },
-        {
-          "icon": "target",
-          "es": "Precisión diagnóstica general del 78.6% para IPMN",
-          "en": "Overall diagnostic accuracy of 78.6% for IPMN"
-        }
-      ],
-      "bottomLineEs": "La EUS-FNA del conducto pancreático principal en la sospecha de IPMN muestra una buena precisión diagnóstica con una baja tasa de morbilidad grave, aunque se observaron eventos adversos en el 10% de los pacientes.",
-      "bottomLineEn": "EUS-FNA of the main pancreatic duct in suspected IPMN shows good diagnostic accuracy and a low rate of severe morbidity, despite adverse events occurring in 10% of patients.",
-      "relevance": "Emergente",
-      "pmid": "43248552",
-      "url": "https://doi.org/10.1097/eus.0000000000000240",
-      "source": "Endosc Ultrasound",
-      "date": "2026",
-      "topicId": "panc_other"
-    },
-    {
-      "tumorType": "Tumores neuroendocrinos (NET)",
-      "headlineEs": "Supervivencia y respuesta en tumores neuroendocrinos gástricos metastásicos bien diferenciados tipo III",
-      "headlineEn": "Outcomes in metastatic well-differentiated Type III gastric neuroendocrine tumors",
-      "studyType": "Estudio retrospectivo poblacional",
-      "trialName": null,
-      "n": "18",
-      "primaryMetricLabelEs": "Supervivencia Global (SG)",
-      "primaryMetricLabelEn": "Overall Survival (OS)",
+      "n": "123",
+      "primaryMetricLabelEs": "SLP desde el tratamiento locorregional",
+      "primaryMetricLabelEn": "PFS from locoregional treatment",
       "arms": [
         {
-          "name": "Grado 1 (G1)",
-          "value": "82.5 meses",
-          "months": 82.5,
+          "name": "LRT quirúrgico (Surgical LRT)",
+          "value": "35.8 meses SG (8.0 meses SLP)",
+          "months": 35.8,
           "highlight": true
         },
         {
-          "name": "Grado 2 (G2)",
-          "value": "22.9 meses",
-          "months": 22.9,
-          "highlight": false
-        },
-        {
-          "name": "Grado 3 (G3)",
-          "value": "3.9 meses",
-          "months": 3.9,
+          "name": "LRT no quirúrgico (Non-surgical LRT)",
+          "value": "20.7 meses SG (5.0 meses SLP)",
+          "months": 20.7,
           "highlight": false
         }
       ],
-      "hr": null,
-      "pfs": "11.7 meses (SLP mediana global)",
+      "hr": "0.31 (P = 0.006) para SG",
+      "pfs": "Mediana 7.1 meses (IC95% 5.8-8.4)",
       "resumen": {
-        "contexto": "Los tumores neuroendocrinos gástricos (gNETs) metastásicos bien diferenciados son raros y la evidencia sobre su evolución clínica y respuesta al tratamiento es muy limitada.",
-        "metodo": "Se realizó un estudio retrospectivo basado en población en la Columbia Británica (Canadá) identificando 18 pacientes con gNET metastásico bien diferenciado tipo III evaluados entre 2009 y 2024.",
-        "resultados": "La mediana de supervivencia libre de progresión (SLP) global fue de 11.7 meses, siendo significativamente menor en G3 (2.2 meses) frente a G2 (11.7 meses) y G1 (42.3 meses) con una p=0.048. La mediana de supervivencia global (SG) fue de 18.5 meses, disminuyendo notablemente a menor diferenciación del grado tumoral (82.5 meses en G1, 22.9 meses en G2 y 3.9 meses en G3).",
-        "limites": "El pequeño tamaño muestral y la exposición heterogénea al tratamiento limitan las conclusiones, por lo que los hallazgos son de carácter generador de hipótesis."
+        "contexto": "El tratamiento sistémico es el estándar en el cáncer de vías biliares recidivante (rBTC), pero el papel de los tratamientos locorregionales (LRTs) integrados está mal definido.",
+        "metodo": "Se analizaron retrospectivamente 123 historias clínicas de rBTC de 14 centros italianos (2003-2023) tratados con quimioterapia y LRTs con intención ablativa (quirúrgica o no quirúrgica).",
+        "resultados": "La mediana de SLP y SG para toda la cohorte fue de 7.1 y 26.5 meses, respectivamente. El LRT quirúrgico se asoció con una SG (35.8 vs. 20.7 meses; P = 0.006) y una SLP (8.0 vs. 5.0 meses; P = 0.043) significativamente mayores en comparación con las opciones no quirúrgicas. En el análisis multivariante, la cirugía se mantuvo como predictor independiente de SG (HR 0.31; P = 0.006). Las complicaciones periprocedimentales fueron manejables.",
+        "limites": "Diseño retrospectivo sujeto a sesgos de selección en pacientes con enfermedad oligo-recidivante cuidadosamente seleccionados."
       },
       "facts": [
         {
           "icon": "users",
-          "es": "18 pacientes incluidos con gNETs metastásicos tipo III",
-          "en": "18 patients included with metastatic Type III gNETs"
+          "es": "123 pacientes evaluados en 14 centros italianos entre 2003 y 2023",
+          "en": "123 patients evaluated across 14 Italian centers between 2003 and 2023"
         },
         {
           "icon": "target",
-          "es": "Mediana de supervivencia global global de 18.5 meses",
-          "en": "Overall median overall survival of 18.5 months"
-        },
-        {
-          "icon": "clock",
-          "es": "SLP de 42.3 meses en G1 frente a 2.2 meses en G3",
-          "en": "PFS of 42.3 months in G1 vs 2.2 months in G3"
-        },
-        {
-          "icon": "alert-triangle",
-          "es": "Comportamiento clínico agresivo y limitado beneficio terapéutico",
-          "en": "Aggressive clinical behavior and limited therapeutic benefit"
-        }
-      ],
-      "bottomLineEs": "Los gNETs metastásicos tipo III bien diferenciados muestran un comportamiento clínico agresivo y menor beneficio de las terapias sistémicas actuales, especialmente en grados G3.",
-      "bottomLineEn": "Metastatic well-differentiated Type III gNETs show aggressive clinical behavior and limited benefit from current systemic therapies, particularly in G3 disease.",
-      "relevance": "Emergente",
-      "pmid": "43250116",
-      "url": "https://doi.org/10.1530/EO-26-0024",
-      "source": "Endocr Oncol",
-      "date": "2026-Dec-26",
-      "topicId": "net"
-    },
-    {
-      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
-      "headlineEs": "Identificación in silico de fitoquímicos derivados de especias como inhibidores de PDK1 en PDAC",
-      "headlineEn": "In silico identification of spice-derived phytochemicals as PDK1 inhibitors in PDAC",
-      "studyType": "Estudio in silico / Biología computacional",
-      "trialName": null,
-      "n": "880 fitoquímicos",
-      "primaryMetricLabelEs": "Energía de unión MM-GBSA",
-      "primaryMetricLabelEn": "MM-GBSA binding energy",
-      "arms": [],
-      "hr": null,
-      "pfs": null,
-      "facts": [
-        {
-          "icon": "dna",
-          "es": " cribado virtual de 880 fitoquímicos contra la quinasa PDK1 en la vía PI3K/AKT.",
-          "en": "Virtual screening of 880 phytochemicals against PDK1 kinase in the PI3K/AKT pathway."
-        },
-        {
-          "icon": "target",
-          "es": "Priorización de tres candidatos principales: protopina, miltirona y estepholidina.",
-          "en": "Prioritization of three top candidates: protopine, miltirone, and stepholidine."
+          "es": "Colangiocarcinoma intrahepático como sitio primario más frecuente (64.2%)",
+          "en": "Intrahepatic cholangiocarcinoma as most frequent primary site (64.2%)"
         },
         {
           "icon": "shield-check",
-          "es": "Energías de unión MM-GBSA favorables comparadas con el inhibidor de referencia BX-912.",
-          "en": "Favorable MM-GBSA binding energies compared to the reference inhibitor BX-912."
+          "es": "Cirugía como predictor independiente de mayor supervivencia global (HR 0.31)",
+          "en": "Surgery as independent predictor of longer overall survival (HR 0.31)"
         }
       ],
-      "bottomLineEs": "El estudio computacional identifica tres fitoquímicos prometedores como inhibidores de PDK1, requiriendo validación in vitro e in vivo.",
-      "en": "Computational study identifies three promising phytochemicals as PDK1 inhibitors, requiring in vitro and in vivo validation.",
-      "relevance": "Preclínico",
-      "pmid": "43250114",
-      "url": "https://doi.org/10.1371/journal.pone.0364785",
-      "source": "PLoS One",
-      "date": "2026",
-      "topicId": "pdac"
-    },
-    {
-      "tumorType": "Páncreas · otros tumores",
-      "headlineEs": "Tres décadas de lesiones quísticas pancreáticas: tendencias en el diagnóstico y manejo de más de 5,000 pacientes",
-      "headlineEn": "Three Decades of Pancreatic Cystic Lesions: Diagnostic and Management Trends in Over 5,000 Patients",
-      "studyType": "Estudio prospectivo de cohorte",
-      "trialName": "TOP-CREATE",
-      "n": "5,436",
-      "primaryMetricLabelEs": "Incidencia acumulada de carcinoma a 5 años",
-      "primaryMetricLabelEn": "5-year cumulative incidence of pancreatic carcinoma",
-      "arms": [],
-      "hr": null,
-      "pfs": null,
-      "facts": [
-        {
-          "icon": "users",
-          "es": "Cohorte prospectiva de 5,436 pacientes con lesiones quísticas pancreáticas (1994-2023).",
-          "en": "Prospective cohort of 5,436 patients with pancreatic cystic lesions (1994-2023)."
-        },
-        {
-          "icon": "target",
-          "es": "Mayor detección incidental de tumores quísticos pancreáticos de menor tamaño (< 10 mm).",
-          "en": "Increased incidental detection of smaller pancreatic cystic tumors (< 10 mm)."
-        },
-        {
-          "icon": "shield-check",
-          "es": "El manejo de los IPMN se volvió más conservador, con menor frecuencia de cirugía inicial.",
-          "en": "Management of IPMNs became more conservative, with less frequent initial surgery."
-        }
-      ],
-      "bottomLineEs": "A pesar de una detección más temprana y un manejo más conservador de los IPMN, el riesgo a 5 años de carcinoma pancreático se mantuvo en torno al 3%, y los carcinomas concomitantes avanzados siguen siendo un reto clínico.",
-      "bottomLineEn": "Despite earlier detection and more conservative management of IPMNs, the 5-year risk of pancreatic carcinoma remained around 3%, and advanced concomitant carcinomas remain a clinical challenge.",
+      "bottomLineEs": "La integración de tratamientos locorregionales, especialmente la cirugía, en la secuencia terapéutica del cáncer de vías biliares recidivante se asocia con una supervivencia prolongada y es factible en enfermedad oligo-recidivante seleccionada.",
+      "bottomLineEn": "Integrating locoregional treatments, especially surgery, into the therapeutic sequence of recurrent biliary tract cancer is associated with prolonged survival in selected oligo-recurrent disease.",
       "relevance": "Práctica clínica",
-      "pmid": "43250143",
-      "url": "https://doi.org/10.14309/ajg.0000000000004291",
-      "source": "Am J Gastroenterol",
-      "date": "2026-Dec-28",
-      "topicId": "panc_other"
+      "pmid": "43255792",
+      "url": "https://doi.org/10.14740/wjon2840",
+      "source": "World J Oncol",
+      "date": "2027",
+      "topicId": "biliary"
     },
     {
-      "tumorType": "Vía biliar (BTC)",
-      "headlineEs": "Inmunoterapia perioperatoria en colangiocarcinoma intrahepático: resistencia inmunitaria y biomarcadores",
-      "headlineEn": "Perioperative immunotherapy for intrahepatic cholangiocarcinoma: immune resistance and biomarkers",
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Revisión crítica sobre necesidades no cubiertas más allá de la precisión en cánceres gastrointestinales",
+      "headlineEn": "Critical review on unmet needs beyond precision in gastrointestinal cancers",
       "studyType": "Revisión narrativa",
       "trialName": null,
       "n": null,
@@ -379,106 +116,124 @@
       "arms": [],
       "hr": null,
       "pfs": null,
+      "resumen": {
+        "contexto": "Los avances en perfilado molecular y biopsia líquida han mejorado la resolución biológica en cánceres gastrointestinales, incluido el hepatocarcinoma, pero la precisión no siempre se traduce en decisiones clínicas aplicables.",
+        "metodo": "Se examinan los tumores gastrointestinales y el hepatocarcinoma mediante una revisión narrativa crítica centrada en limitaciones conceptuales y necesidades clínicas no cubiertas.",
+        "resultados": "Se identifican temas recurrentes como la brecha entre la pronosticación precisa y los tratamientos accionables, las limitaciones de los modelos estáticos frente a enfermedades dinámicas y la persistencia de decisiones empíricas a pesar de la información molecular detallada.",
+        "limites": "Al tratarse de una revisión narrativa conceptual, no aporta datos cuantitativos de eficacia ni ensayos clínicos específicos."
+      },
       "facts": [
+        {
+          "icon": "dna",
+          "es": "Incluye análisis de ctDNA y enfermedad residual mínima",
+          "en": "Includes analysis of ctDNA and minimal residual disease"
+        },
+        {
+          "icon": "target",
+          "es": "Aborda la desconexión entre pronóstico preciso y terapias dirigidas",
+          "en": "Addresses the disconnect between precise prognosis and targeted therapies"
+        },
         {
           "icon": "shield-check",
-          "es": "La resistencia inmunitaria incluye exclusión espacial, disfunción en la presentación de antígenos e interacciones mieloides-estromales.",
-          "en": "Immune resistance involves spatial exclusion, dysfunctional antigen presentation, and myeloid-stromal interactions."
-        },
-        {
-          "icon": "target",
-          "es": "El metabolismo de IDH, la remodelación lipídica y la vía CD73-adenosina sustentan estrategias de combinación.",
-          "en": "IDH metabolism, lipid remodeling, and the CD73-adenosine pathway support combination strategies."
-        },
-        {
-          "icon": "dna",
-          "es": "Se requiere distinguir biomarcadores predictivos, pronósticos y farmacodinámicos, incluyendo ADN tumoral circulante.",
-          "en": "Distinction between predictive, prognostic, and pharmacodynamic biomarkers, including ctDNA, is required."
+          "es": "Propone marcos clínicos adaptativos basados en monitorización longitudinal",
+          "en": "Proposes adaptive clinical frameworks based on longitudinal monitoring"
         }
       ],
-      "bottomLineEs": "La inmunoterapia perioperatoria en colangiocarcinoma intrahepático muestra señales prometedoras, pero requiere validación prospectiva y caracterización molecular para superar la resistencia y guiar la cirugía.",
-      "bottomLineEn": "Perioperative immunotherapy in intrahepatic cholangiocarcinoma shows promising signals, but requires prospective validation and molecular characterization to overcome resistance and guide surgery.",
+      "bottomLineEs": "La integración de marcos clínicos adaptativos y monitorización longitudinal es necesaria para superar las limitaciones actuales de la oncología de precisión en hepatocarcinoma y otros tumores gastrointestinales.",
+      "bottomLineEn": "Integrating adaptive clinical frameworks and longitudinal monitoring is necessary to overcome current limitations of precision oncology in HCC and other GI cancers.",
       "relevance": "Emergente",
-      "pmid": "43247498",
-      "url": "https://doi.org/10.3389/fimmu.2026.2054039",
-      "source": "Front Immunol",
-      "date": "2026",
-      "topicId": "biliary"
-    },
-    {
-      "tumorType": "Hepatocarcinoma (HCC)",
-      "headlineEs": "La combinación de Fuzheng Huayu y entecavir alivia la fibrosis hepática vía el eje CX3CL1/CX3CR1",
-      "headlineEn": "Fuzheng Huayu and entecavir combination alleviates liver fibrosis via the CX3CL1/CX3CR1 axis",
-      "studyType": "Estudio preclínico y cohorte clínica retrospectiva / Preclinical study and retrospective clinical cohort",
-      "trialName": null,
-      "n": "42",
-      "primaryMetricLabelEs": null,
-      "primaryMetricLabelEn": null,
-      "arms": [],
-      "hr": null,
-      "pfs": null,
-      "facts": [
-        {
-          "icon": "users",
-          "es": "Análisis retrospectivo de 42 biopsias hepáticas de pacientes con fibrosis por VHB tratados con ETV o ETV+FZHY.",
-          "en": "Retrospective analysis of 42 liver biopsies from HBV-fibrosis patients treated with ETV or ETV+FZHY."
-        },
-        {
-          "icon": "dna",
-          "es": "El eje CX3CL1/CX3CR1 es fundamental para el efecto antifibrótico, reclutando macrófagos restauradores BMDRMs.",
-          "en": "The CX3CL1/CX3CR1 axis is crucial for the antifibrotic effect, recruiting restorative BMDRMs macrophages."
-        },
-        {
-          "icon": "target",
-          "es": "FZHY promueve la polarización de macrófagos proinflamatorios a fenotipos restauradores e inhibe la activación de HSC.",
-          "en": "FZHY promotes polarization of pro-inflammatory macrophages to restorative phenotypes and inhibits HSC activation."
-        }
-      ],
-      "bottomLineEs": "La terapia combinada de Fuzheng Huayu y entecavir reduce la fibrosis hepática al modular la polarización de macrófagos a través del eje CX3CL1/CX3CR1.",
-      "bottomLineEn": "Combined Fuzheng Huayu and entecavir therapy reduces liver fibrosis by modulating macrophage polarization via the CX3CL1/CX3CR1 axis.",
-      "relevance": "Preclínico",
-      "pmid": "43250032",
-      "url": "https://doi.org/10.1371/journal.pone.0364322",
-      "source": "PLoS One",
+      "pmid": "43255773",
+      "url": "https://doi.org/10.37349/etat.2026.1002412",
+      "source": "Explor Target Antitumor Ther",
       "date": "2026",
       "topicId": "hcc"
     },
     {
-      "tumorType": "Vías moleculares · KRAS",
-      "headlineEs": "Marco analítico para la terapia dirigida en adenocarcinoma ductal de páncreas",
-      "headlineEn": "Analytical framework for targeted therapy in pancreatic ductal adenocarcinoma",
-      "studyType": "Revisión / Marco analítico",
+      "tumorType": "Tumores neuroendocrinos (NET)",
+      "headlineEs": "Desarrollo y validación externa de un modelo pronóstico de supervivencia específica en carcinoma neuroendocrino esofágico en adultos mayores",
+      "headlineEn": "Development and external validation of a prognostic cancer-specific survival model in older adults with esophageal neuroendocrine carcinoma",
+      "studyType": "Estudio pronóstico y validación externa",
       "trialName": null,
-      "n": null,
-      "primaryMetricLabelEs": null,
-      "primaryMetricLabelEn": null,
+      "n": "412",
+      "primaryMetricLabelEs": "Índice C (Validación Externa)",
+      "primaryMetricLabelEn": "C-index (External Validation)",
       "arms": [],
-      "hr": null,
+      "hr": "3.67 (IC95% 2.19–6.17)",
       "pfs": null,
+      "resumen": {
+        "contexto": "El carcinoma neuroendocrino esofágico (ENEC) en adultos mayores es raro y agresivo, y carece de herramientas pronósticas validadas externamente que contextualicen el tratamiento.",
+        "metodo": "Se desarrolló un modelo multivariable basado en regresión de Cox utilizando 316 pacientes de la base de datos SEER (divididos en entrenamiento n=221 y prueba n=95) y se validó externamente con una cohorte china independiente de 96 pacientes.",
+        "resultados": "El modelo final incluyó tamaño tumoral, estadio T, radioterapia, quimioterapia y cirugía. El índice C en la validación externa fue de 0.709 (IC95% 0.636-0.770), superando al estadio TNM y a un modelo clínico pretratamiento. El punto de corte estratificó a los pacientes externos en riesgo bajo y alto, mostrando este último mayor mortalidad específica (HR de 3.67; IC95% 2.19-6.17). La calibración de riesgo absoluto externo mostró subestimación sistemática.",
+        "limites": "Las variables de tratamiento son observacionales y la calibración de riesgo absoluto externo fue imperfecta, por lo que no debe interpretarse como una herramienta de selección causal de tratamiento sin recalibración."
+      },
       "facts": [
         {
-          "icon": "dna",
-          "es": "Validación clínica de la inhibición directa de RAS, incluyendo daraxonrasib y bloqueadores específicos de KRAS G12C y G12D.",
-          "en": "Clinical validation of direct RAS inhibition, including daraxonrasib and allele-specific KRAS G12C and G12D blockers."
+          "icon": "users",
+          "es": "Cohorte SEER de entrenamiento y prueba (n=316) y validación externa independiente (n=96).",
+          "en": "SEER training/testing cohort (n=316) and independent external validation cohort (n=96)."
         },
         {
           "icon": "target",
-          "es": "Propuesta de cuatro dimensiones analíticas: requerimiento biológico, accesibilidad física, exposición local y efecto farmacodinámico.",
-          "en": "Proposal of four analytical dimensions: biological requirement, physical accessibility, local exposure, and pharmacodynamic effect."
+          "es": "Modelo de 5 variables: tamaño tumoral, estadio T, radioterapia, quimioterapia y cirugía.",
+          "en": "Five-variable model: tumor size, T stage, radiotherapy, chemotherapy, and surgery."
         },
         {
           "icon": "shield-check",
-          "es": "El microambiente desmoplásico y el metabolismo tumoral se integran como determinantes clave de la accesibilidad y exposición.",
-          "en": "The desmoplastic microenvironment and tumor metabolism are integrated as key determinants of accessibility and exposure."
+          "es": "Índice C de 0.709 en la cohorte de validación externa, mejorando el rendimiento del estadio TNM.",
+          "en": "External validation C-index of 0.709, improving performance over TNM staging."
         }
       ],
-      "bottomLineEs": "El éxito de la terapia dirigida en PDAC requiere alinear la dependencia tumoral con la accesibilidad física, la exposición farmacológica y la persistencia farmacodinámica frente a la plasticidad celular.",
-      "bottomLineEn": "Successful targeted therapy in PDAC requires aligning tumor dependency with physical accessibility, drug exposure, and pharmacodynamic persistence against cellular plasticity.",
+      "bottomLineEs": "El modelo de cinco variables proporciona una estratificación pronóstica de riesgo contextualizada al tratamiento para adultos mayores con ENEC, conservando discriminación en la validación externa, aunque requiere recalibración para el uso de riesgo absoluto.",
+      "bottomLineEn": "The five-variable model provides treatment-contextualized prognostic risk stratification for older adults with ENEC, retaining discrimination upon external validation, though requiring recalibration for absolute risk use.",
       "relevance": "Emergente",
-      "pmid": "43248269",
-      "url": "https://doi.org/10.3389/fphar.2026.2050434",
-      "source": "Front Pharmacol",
+      "pmid": "43255431",
+      "url": "https://doi.org/10.3389/fmed.2026.2025255",
+      "source": "Front Med (Lausanne)",
       "date": "2026",
+      "topicId": "net"
+    },
+    {
+      "tumorType": "Vías moleculares · KRAS",
+      "headlineEs": "La densidad del músculo esquelético predice la supervivencia en adenocarcinoma ductal de páncreas según la expresión de TP53",
+      "headlineEn": "Skeletal muscle density predicts survival in pancreatic ductal adenocarcinoma according to tumor TP53 expression",
+      "studyType": "Estudio de cohorte multiinstitucional",
+      "trialName": null,
+      "n": "1,084",
+      "primaryMetricLabelEs": "Supervivencia libre de enfermedad (DFS)",
+      "primaryMetricLabelEn": "Disease-free survival (DFS)",
+      "arms": [],
+      "hr": "1.32 (IC95% 1.04-1.67)",
+      "pfs": null,
+      "resumen": {
+        "contexto": "El estado del músculo esquelético influye en la supervivencia de los pacientes con cáncer, pero los mecanismos subyacentes siguen poco explorados. Este estudio examinó si la asociación entre el músculo esquelético y la supervivencia difiere según la expresión tumoral de TP53 en pacientes con adenocarcinoma ductal de páncreas (PDAC).",
+        "metodo": "Se analizó una cohorte multiinstitucional de 1,084 pacientes con PDAC resecado, calculando la densidad del músculo esquelético (SMD) y el índice de músculo esquelético (SMI) mediante tomografía computarizada preoperatoria, ajustando por variables de confusión como mutación de KRAS, CDKN2A y SMAD4.",
+        "resultados": "La asociación de la SMD con la supervivencia difirió según el estado de TP53 (P de interacción < .001 para DFS y .003 para OS). Una baja SMD se asoció con una menor DFS en PDAC con TP53 intacto (HR multivariable, 1.32; IC95%, 1.04-1.67), pero no en aquellos con expresión aberrante de TP53 (HR multivariable, 1.00; IC95%, 0.79-1.26). Dicha interacción no se observó para el SMI. La expresión aberrante de TP53 se asoció con un bajo SMI al diagnóstico (OR multivariable, 1.48; IC95%, 1.11-1.98).",
+        "limites": null
+      },
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Cohorte multiinstitucional de 1,084 pacientes con adenocarcinoma ductal de páncreas resecado.",
+          "en": "Multi-institutional cohort of 1,084 patients with resected pancreatic ductal adenocarcinoma."
+        },
+        {
+          "icon": "dna",
+          "es": "El análisis ajustó por factores moleculares clave, incluyendo mutación de KRAS y expresión de SMAD4 y CDKN2A.",
+          "en": "Analysis adjusted for key molecular factors, including KRAS mutation and SMAD4 and CDKN2A expression."
+        },
+        {
+          "icon": "shield-check",
+          "es": "La baja densidad muscular se asoció a peor DFS específicamente en tumores con TP53 intacto.",
+          "en": "Low muscle density was associated with poorer DFS specifically in tumors with intact TP53."
+        }
+      ],
+      "bottomLineEs": "La relación entre la calidad del músculo esquelético y la supervivencia en el adenocarcinoma ductal de páncreas está modulada por el estado de expresión de TP53.",
+      "bottomLineEn": "The relationship between skeletal muscle quality and survival in pancreatic ductal adenocarcinoma is modulated by tumor TP53 expression status.",
+      "relevance": "Emergente",
+      "pmid": "43251575",
+      "url": "https://doi.org/10.1093/jncics/pkag143",
+      "source": "JNCI Cancer Spectr",
+      "date": "2026-Dec-28",
       "topicId": "kras"
     }
   ]
