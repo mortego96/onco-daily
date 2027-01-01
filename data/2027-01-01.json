@@ -1,0 +1,196 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T14:40:55.090Z",
+  "count": 4,
+  "cards": [
+    {
+      "tumorType": "Páncreas · adenocarcinoma (PDAC)",
+      "headlineEs": "Identificación de ejes ceRNA como biomarcadores tisulares para el diagnóstico temprano del PDAC",
+      "headlineEn": "Identification of ceRNA axes as tissue biomarkers for early diagnosis of PDAC",
+      "studyType": "Bioinformática / Análisis integrativo",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "resumen": {
+        "contexto": "El adenocarcinoma ductal de páncreas presenta baja supervivencia por ausencia de biomarcadores diagnósticos tempranos confiables. Este estudio busca identificar y validar ejes de ARN endógeno competitivo (ceRNA) desregulados en fases iniciales.",
+        "metodo": "Se analizaron datasets de tejido de cáncer pancreático mediante bioinformática integrativa para identificar ejes ceRNA centrales. La validación empleó datos transcriptómicos y proteómicos de CPTAC, un dataset independiente de GEO y análisis ROC.",
+        "resultados": "Se identificaron dos lncRNAs (LINC00857, UCA1), tres mRNAs (LAMC2, SLC16A3, FAM83A) y un miRNA (hsa-miR-375) consistentemente alterados. Se confirmaron tres ejes ceRNA putativos (LINC00857/miR-375/LAMC2, LINC00857/miR-375/SLC16A3 y UCA1/miR-375/FAM83A) desregulados desde el estadio I. Las curvas ROC mostraron un sólido rendimiento diagnóstico tisular.",
+        "limites": "Se requiere validación clínica adicional para establecer su utilidad diagnóstica definitiva."
+      },
+      "facts": [
+        {
+          "icon": "dna",
+          "es": "Ejes ceRNA identificados: LINC00857, UCA1, LAMC2, SLC16A3, FAM83A y miR-375.",
+          "en": "Identified ceRNA axes involving LINC00857, UCA1, LAMC2, SLC16A3, FAM83A, and miR-375."
+        },
+        {
+          "icon": "target",
+          "es": "Desregulación confirmada desde los tejidos en estadio I con fuerte rendimiento ROC.",
+          "en": "Dysregulation confirmed in stage I tissues with strong ROC diagnostic performance."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Validación mediante CPTAC transcriptómico/proteómico y datasets independientes de GEO.",
+          "en": "Validation using CPTAC transcriptomic/proteomic data and independent GEO datasets."
+        }
+      ],
+      "bottomLineEs": "Los ejes ceRNA identificados muestran potencial como biomarcadores tisulares para el diagnóstico temprano del PDAC, requiriendo validación clínica.",
+      "bottomLineEn": "The identified ceRNA axes show potential as tissue-based biomarkers for early PDAC diagnosis, requiring clinical validation.",
+      "relevance": "Emergente",
+      "pmid": "43263581",
+      "url": "https://doi.org/10.21873/cgp.20630",
+      "source": "Cancer Genomics Proteomics",
+      "date": "2027",
+      "topicId": "pdac"
+    },
+    {
+      "tumorType": "Vía biliar (BTC)",
+      "headlineEs": "Tendencias demográficas en la supervivencia relativa del cáncer de tracto digestivo superior (SEER 2000-2020)",
+      "headlineEn": "Demographic Trends in Relative Foregut Cancer Survivability: A Retrospective Review (SEER 2000-2020)",
+      "studyType": "Estudio retrospectivo",
+      "trialName": null,
+      "n": null,
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "resumen": {
+        "contexto": "El cáncer de tracto digestivo superior presenta una supervivencia desfavorable, requiriendo investigar la influencia de los factores demográficos en dichos resultados clínicos.",
+        "metodo": "Se recolectaron datos del programa SEER (2000-2020) para evaluar las tasas de supervivencia relativa en pacientes con cáncer de páncreas, estómago, vesícula biliar y hígado/conducto biliar intrahepático, estratificados por sexo, edad, tiempo desde el diagnóstico, estadio tumoral y etnia mediante pruebas t de dos muestras.",
+        "resultados": "En cáncer de páncreas e hígado, los varones menores de 64 años mostraron una menor supervivencia relativa frente a las mujeres (p<0.05). Los varones blancos mayores de 65 años presentaron mayor supervivencia frente a los varones negros en páncreas e hígado, y las mujeres blancas mostraron mayor supervivencia frente a las mujeres negras en cáncer hepático. En general, el sexo masculino y pertenecer a grupos raciales minoritarios se asociaron con menor supervivencia relativa, aunque el estatus socioeconómico bajo y el acceso reducido a la atención médica actúan como posibles factores de confusión.",
+        "limites": "La posible presencia de factores de confusión como el estatus socioeconómico no fue completamente controlada en el análisis."
+      },
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Datos poblacionales del programa SEER del National Cancer Institute entre 2000 y 2020.",
+          "en": "Population data from the National Cancer Institute's SEER Program between 2000 and 2020."
+        },
+        {
+          "icon": "target",
+          "es": "Evaluación de supervivencia relativa estratificada por sexo, edad, estadio y etnia.",
+          "en": "Evaluation of relative survival stratified by sex, age, stage, and ethnicity."
+        },
+        {
+          "icon": "shield-check",
+          "es": "El sexo masculino y las minorías raciales se asociaron con menor supervivencia relativa.",
+          "en": "Male gender and minority racial groups were associated with lower relative survival."
+        }
+      ],
+      "bottomLineEs": "Los factores demográficos como el sexo masculino y la pertenencia a minorías raciales se asocian con una menor supervivencia relativa en neoplasias del tracto digestivo superior, destacando la necesidad de enfatizar la prevención primaria.",
+      "bottomLineEn": "Demographic factors such as male gender and minority racial status are associated with lower relative survival in foregut neoplasms, highlighting the need to emphasize primary prevention.",
+      "relevance": "Emergente",
+      "pmid": "43260671",
+      "url": "https://doi.org/10.7759/cureus.120470",
+      "source": "Cureus",
+      "date": "2026-Nov",
+      "topicId": "biliary"
+    },
+    {
+      "tumorType": "Hepatocarcinoma (HCC)",
+      "headlineEs": "Valor pronóstico del índice inflamatorio-nutricional sistémico en HCC tratados con HAIC, inmunoterapia y terapia dirigida",
+      "headlineEn": "Prognostic value of systemic inflammation-nutrition indices in HCC treated with HAIC, immunotherapy, and targeted therapy",
+      "studyType": "Estudio de cohortes retrospectivo",
+      "trialName": null,
+      "n": "132",
+      "primaryMetricLabelEs": "Mediana de Supervivencia Libre de Progresión (PFS)",
+      "primaryMetricLabelEn": "Median Progression-Free Survival (PFS)",
+      "arms": [
+        {
+          "name": "Grupo de bajo riesgo (Low-risk)",
+          "value": "9.6 meses",
+          "months": 9.6,
+          "highlight": true
+        },
+        {
+          "name": "Grupo de alto riesgo (High-risk)",
+          "value": "4.0 meses",
+          "months": 4,
+          "highlight": false
+        }
+      ],
+      "hr": "0.922 (IC95% 0.886-0.959) para PFS",
+      "pfs": "9.6 vs 4.0 meses (P < 0.05)",
+      "resumen": {
+        "contexto": "Faltan biomarcadores accesibles para la estratificación temprana del riesgo en pacientes con hepatocarcinoma intermedio o avanzado tratados con quimioterapia por infusión arterial hepática (HAIC) combinada con inmunoterapia y terapia dirigida, desconociéndose además sus trayectorias longitudinales.",
+        "metodo": "Se evaluó una cohorte retrospectiva monocéntrica de 134 pacientes (132 en la cohorte de análisis), midiendo índices de inflamación y nutrición en tres momentos temporales mediante modelos mixtos lineales y de Cox.",
+        "resultados": "Los cinco índices mostraron trayectorias distintas y el índice pronóstico nutricional (PNI) en T2 fue el factor pronóstico independiente más consistente, asociado tanto a la PFS (HR 0.922, IC95% 0.886-0.959, P < 0.001) como a la supervivencia global u OS (HR 0.947, IC95% 0.908-0.988, P = 0.012). Los grupos de riesgo bajo frente a alto difirieron significativamente en mediana de PFS (9.6 vs 4.0 meses), mediana de OS (24.5 vs 13.3 meses) y tasa de respuesta objetiva u ORR (68.2% vs 45.5%).",
+        "limites": "Se trata de un estudio retrospectivo monocéntrico con un tamaño muestral limitado que requiere validación externa."
+      },
+      "facts": [
+        {
+          "icon": "users",
+          "es": "132 pacientes evaluados en la cohorte de análisis tras HAIC, inmunoterapia y terapia dirigida",
+          "en": "132 patients evaluated in the analysis cohort after HAIC, immunotherapy, and targeted therapy"
+        },
+        {
+          "icon": "target",
+          "es": "El PNI antes del segundo ciclo de HAIC demostró ser el factor pronóstico independiente más consistente",
+          "en": "Pre-second HAIC cycle PNI proved to be the most consistent independent prognostic factor"
+        },
+        {
+          "icon": "shield-check",
+          "es": "El modelo combinado alcanzó un índice C corregido por optimismo de 0.653",
+          "en": "The combined model achieved an optimism-corrected C-index of 0.653"
+        }
+      ],
+      "bottomLineEs": "El PNI dinámico durante el tratamiento con HAIC, inmunoterapia y terapia dirigida permite una estratificación temprana y pronóstica útil en el hepatocarcinoma.",
+      "bottomLineEn": "Dynamic PNI during HAIC, immunotherapy, and targeted therapy enables early and useful prognostic stratification in HCC.",
+      "relevance": "Emergente",
+      "pmid": "43264083",
+      "url": "https://doi.org/10.3389/fonc.2026.2022712",
+      "source": "Front Oncol",
+      "date": "2026",
+      "topicId": "hcc"
+    },
+    {
+      "tumorType": "Tumores neuroendocrinos (NET)",
+      "headlineEs": "Captación incidental de 18F-PSMA en tumor neuroendocrino rectal durante estadificación de cáncer de próstata",
+      "headlineEn": "Incidental 18F-PSMA uptake in a rectal neuroendocrine tumor during prostate cancer staging",
+      "studyType": "Caso clínico",
+      "trialName": null,
+      "n": "1",
+      "primaryMetricLabelEs": null,
+      "primaryMetricLabelEn": null,
+      "arms": [],
+      "hr": null,
+      "pfs": null,
+      "resumen": {
+        "contexto": "Los pacientes con antecedentes oncológicos múltiples pueden presentar hallazgos incidentales complejos en pruebas de imagen molecular como la PET/CT con 18F-PSMA.",
+        "metodo": "Se presenta el caso de un varón de 55 años con antecedentes de cáncer de próstata evaluado mediante 18F-PSMA PET/CT para respuesta terapéutica, complementado con colonoscopia y disección submucosa endoscópica.",
+        "resultados": "La imagen reveló un nódulo intraluminal en el recto medio con aumento focal de la captación de 18F-PSMA. La histopatología postoperatoria confirmó un tumor neuroendocrino grado 1 (NET G1). Asimismo, una lesión osteoblástica en el húmero derecho mostró avidez por 18F-PSMA indicando actividad tumoral viable, mientras que el lecho prostático y otras metástasis óseas no mostraron captación significativa.",
+        "limites": "Al tratarse de un único caso clínico, su aplicabilidad general para el diagnóstico o manejo sistemático de los tumores neuroendocrinos mediante 18F-PSMA es limitada."
+      },
+      "facts": [
+        {
+          "icon": "users",
+          "es": "Varón de 55 años con antecedentes de cáncer de próstata",
+          "en": "55-year-old male with a history of prostate cancer"
+        },
+        {
+          "icon": "target",
+          "es": "Nódulo rectal diagnosticado histológicamente como NET G1",
+          "en": "Rectal nodule histologically diagnosed as NET G1"
+        },
+        {
+          "icon": "dna",
+          "es": "Demostración de avidez por 18F-PSMA en NET rectal y metástasis ósea",
+          "en": "Demonstration of 18F-PSMA avidity in rectal NET and bone metastasis"
+        }
+      ],
+      "bottomLineEs": "El 18F-PSMA PET/CT puede mostrar captación incidental en tumores neuroendocrinos rectales, lo que debe considerarse en el diagnóstico diferencial de pacientes evaluados por patología prostática.",
+      "bottomLineEn": "18F-PSMA PET/CT can show incidental uptake in rectal neuroendocrine tumors, which should be considered in the differential diagnosis of patients evaluated for prostate pathology.",
+      "relevance": "Emergente",
+      "pmid": "43253275",
+      "url": "https://doi.org/10.1097/RLU.0000000000006813",
+      "source": "Clin Nucl Med",
+      "date": "2026-Dec-22",
+      "topicId": "net"
+    }
+  ]
+}

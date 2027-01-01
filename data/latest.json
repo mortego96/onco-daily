@@ -1,70 +1,13 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T14:01:43.046Z",
-  "count": 6,
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T14:40:55.090Z",
+  "count": 4,
   "cards": [
     {
       "tumorType": "Páncreas · adenocarcinoma (PDAC)",
-      "headlineEs": "La recurrencia pulmonar exclusiva tras resección de PDAC predice una supervivencia prolongada",
-      "headlineEn": "Lung-first recurrence after PDAC resection predicts prolonged survival",
-      "studyType": "Estudio de cohorte retrospectivo",
-      "trialName": null,
-      "n": "451",
-      "primaryMetricLabelEs": "Supervivencia global post-progresión",
-      "primaryMetricLabelEn": "Postprogression overall survival",
-      "arms": [
-        {
-          "name": "Recurrencia pulmonar exclusiva (Lung-first)",
-          "value": "24.7 meses",
-          "months": 24.7,
-          "highlight": true
-        },
-        {
-          "name": "Recurrencia no pulmonar o múltiple",
-          "value": "10.3 meses",
-          "months": 10.3,
-          "highlight": false
-        }
-      ],
-      "hr": "4.25 (IC95% 2.22-8.14)",
-      "pfs": "18.1 vs 8.96 meses (P < .001)",
-      "resumen": {
-        "contexto": "El adenocarcinoma ductal de páncreas metastásico se considera uniformemente letal, pero el sitio anatómico de metástasis podría reflejar una biología tumoral distinta.",
-        "metodo": "Se evaluó una cohorte retrospectiva monocéntrica de pacientes con adenocarcinoma ductal de páncreas localizado que completaron terapia neoadyuvante y pancreatectomía con intención curativa, estratificándolos según el sitio de su primera recurrencia metacrónica.",
-        "resultados": "De 451 pacientes, 103 (23%) recurrieron primero en el pulmón y 348 (77%) en sitios no pulmonares o múltiples. La recurrencia pulmonar inicial se asoció con mayor supervivencia libre de progresión (mediana, 18.1 frente a 8.96 meses; P < .001), mayor supervivencia global post-progresión (24.7 frente a 10.3 meses; P < .001) y mayor supervivencia global desde el diagnóstico (51.4 frente a 24.0 meses para recurrencia hepática inicial). La progresión más allá del pulmón incrementó el riesgo de muerte (cociente de riesgos instantáneos, 4.25; intervalo de confianza del 95%, 2.22-8.14), manteniéndose la recurrencia pulmonar inicial como el predictor independiente más fuerte.",
-        "limites": "Diseño retrospectivo monocéntrico sujeto a sesgos inherentes a la selección de pacientes y tratamientos de rescate."
-      },
-      "facts": [
-        {
-          "icon": "users",
-          "es": "451 pacientes con adenocarcinoma ductal de páncreas resecado tras terapia neoadyuvante.",
-          "en": "451 patients with resected pancreatic ductal adenocarcinoma following neoadjuvant therapy."
-        },
-        {
-          "icon": "target",
-          "es": "23% presentaron recurrencia inicial en el pulmón.",
-          "en": "23% experienced lung-first recurrence."
-        },
-        {
-          "icon": "shield-check",
-          "es": "La metastasectomía pulmonar terapéutica se realizó en 20 pacientes (19%) con recurrencia pulmonar inicial.",
-          "en": "Therapeutic pulmonary metastasectomy was performed in 20 patients (19%) with lung-first recurrence."
-        }
-      ],
-      "bottomLineEs": "El sitio de la primera recurrencia es un determinante pronóstico independiente en el adenocarcinoma ductal de páncreas resecado, identificando la afectación pulmonar inicial un fenotipo biológicamente favorable.",
-      "bottomLineEn": "The first site of recurrence is an independent prognostic determinant in resected pancreatic ductal adenocarcinoma, identifying a biologically favorable phenotype.",
-      "relevance": "Práctica clínica",
-      "pmid": "43258506",
-      "url": "https://doi.org/10.1016/j.surg.2026.110854",
-      "source": "Surgery",
-      "date": "2026-Nov-26",
-      "topicId": "pdac"
-    },
-    {
-      "tumorType": "Páncreas · otros tumores",
-      "headlineEs": "Avances multidisciplinares en el manejo de infecciones complejas de extremidades y salvamento",
-      "headlineEn": "Multidisciplinary advances in the management of complex limb infections and salvage",
-      "studyType": "Revisión temática y recopilación de casos",
+      "headlineEs": "Identificación de ejes ceRNA como biomarcadores tisulares para el diagnóstico temprano del PDAC",
+      "headlineEn": "Identification of ceRNA axes as tissue biomarkers for early diagnosis of PDAC",
+      "studyType": "Bioinformática / Análisis integrativo",
       "trialName": null,
       "n": null,
       "primaryMetricLabelEs": null,
@@ -73,230 +16,181 @@
       "hr": null,
       "pfs": null,
       "resumen": {
-        "contexto": "Las infecciones complejas de las extremidades abarcan desde osteomielitis crónica y pie diabético hasta fascitis necrosante y patógenos raros, planteando retos diagnósticos y terapéuticos.",
-        "metodo": "Se examina una colección temática que recopila avances en razonamiento diagnóstico, control de fuente quirúrgica, reconstrucción, salvamento de extremidades, biomateriales y tratamientos orientados por precisión.",
-        "resultados": "Las contribuciones ilustran una transición evolutiva hacia estrategias multidisciplinares, preservadoras de la función y orientadas a la precisión. Se discuten múltiples casos clínicos, revisiones bibliométricas e innovaciones como parches de hidrogel y estudios transcriptómicos.",
-        "limites": null
+        "contexto": "El adenocarcinoma ductal de páncreas presenta baja supervivencia por ausencia de biomarcadores diagnósticos tempranos confiables. Este estudio busca identificar y validar ejes de ARN endógeno competitivo (ceRNA) desregulados en fases iniciales.",
+        "metodo": "Se analizaron datasets de tejido de cáncer pancreático mediante bioinformática integrativa para identificar ejes ceRNA centrales. La validación empleó datos transcriptómicos y proteómicos de CPTAC, un dataset independiente de GEO y análisis ROC.",
+        "resultados": "Se identificaron dos lncRNAs (LINC00857, UCA1), tres mRNAs (LAMC2, SLC16A3, FAM83A) y un miRNA (hsa-miR-375) consistentemente alterados. Se confirmaron tres ejes ceRNA putativos (LINC00857/miR-375/LAMC2, LINC00857/miR-375/SLC16A3 y UCA1/miR-375/FAM83A) desregulados desde el estadio I. Las curvas ROC mostraron un sólido rendimiento diagnóstico tisular.",
+        "limites": "Se requiere validación clínica adicional para establecer su utilidad diagnóstica definitiva."
       },
       "facts": [
         {
-          "icon": "shield-check",
-          "es": "Enfoque en salvamento de extremidades y preservación funcional.",
-          "en": "Focus on limb salvage and functional preservation."
-        },
-        {
           "icon": "dna",
-          "es": "Integración de tratamientos orientados por precisión y biomateriales.",
-          "en": "Integration of precision-oriented treatments and biomaterials."
+          "es": "Ejes ceRNA identificados: LINC00857, UCA1, LAMC2, SLC16A3, FAM83A y miR-375.",
+          "en": "Identified ceRNA axes involving LINC00857, UCA1, LAMC2, SLC16A3, FAM83A, and miR-375."
         },
         {
-          "icon": "users",
-          "es": "Abordaje multidisciplinar para infecciones complejas.",
-          "en": "Multidisciplinary approach for complex infections."
+          "icon": "target",
+          "es": "Desregulación confirmada desde los tejidos en estadio I con fuerte rendimiento ROC.",
+          "en": "Dysregulation confirmed in stage I tissues with strong ROC diagnostic performance."
+        },
+        {
+          "icon": "shield-check",
+          "es": "Validación mediante CPTAC transcriptómico/proteómico y datasets independientes de GEO.",
+          "en": "Validation using CPTAC transcriptomic/proteomic data and independent GEO datasets."
         }
       ],
-      "bottomLineEs": "La colección destaca la evolución hacia estrategias multidisciplinares y de precisión para el manejo de infecciones complejas en extremidades.",
-      "bottomLineEn": "The collection highlights the evolution towards multidisciplinary and precision strategies for managing complex limb infections.",
+      "bottomLineEs": "Los ejes ceRNA identificados muestran potencial como biomarcadores tisulares para el diagnóstico temprano del PDAC, requiriendo validación clínica.",
+      "bottomLineEn": "The identified ceRNA axes show potential as tissue-based biomarkers for early PDAC diagnosis, requiring clinical validation.",
       "relevance": "Emergente",
-      "pmid": "43257437",
-      "url": "https://doi.org/10.3791/75922",
-      "source": "J Vis Exp",
-      "date": "2026-Dec-8",
-      "topicId": "panc_other"
+      "pmid": "43263581",
+      "url": "https://doi.org/10.21873/cgp.20630",
+      "source": "Cancer Genomics Proteomics",
+      "date": "2027",
+      "topicId": "pdac"
     },
     {
       "tumorType": "Vía biliar (BTC)",
-      "headlineEs": "Flujo de trabajo para la estabilización de catéteres en braquiterapia HDR endobiliar",
-      "headlineEn": "Catheter stabilization workflow for endobiliary HDR brachytherapy",
-      "studyType": "Estudio técnico y descriptivo",
+      "headlineEs": "Tendencias demográficas en la supervivencia relativa del cáncer de tracto digestivo superior (SEER 2000-2020)",
+      "headlineEn": "Demographic Trends in Relative Foregut Cancer Survivability: A Retrospective Review (SEER 2000-2020)",
+      "studyType": "Estudio retrospectivo",
       "trialName": null,
-      "n": "≥50",
+      "n": null,
       "primaryMetricLabelEs": null,
       "primaryMetricLabelEn": null,
       "arms": [],
       "hr": null,
       "pfs": null,
       "resumen": {
-        "contexto": "El colangiocarcinoma extrahepático irresecable requiere técnicas locales precisas como la braquiterapia endobiliar de alta tasa de dosis (HDR), pero su aplicación técnica exige mantener el drenaje biliar y asegurar la estabilidad del catéter.",
-        "metodo": "Se describe un flujo de trabajo que utiliza una jeringa modificada de 2 mL como adaptador entre el catéter de drenaje interno-externo y la tubuladura, permitiendo la exteriorización separada del catéter HDR a través de una pequeña abertura lateral.",
-        "resultados": "Este método se ha aplicado en al menos 50 casos en la institución, permitiendo mantener el conjunto estabilizado durante tres fracciones diarias consecutivas. La verificación de la longitud exteriorizada proporciona un control simple de reproducibilidad interfracto, mientras que la separación de vías preserva el drenaje biliar y previene la contaminación del catéter.",
-        "limites": "Se trata de una descripción de la técnica institucional sin datos comparativos de eficacia clínica o supervivencia."
+        "contexto": "El cáncer de tracto digestivo superior presenta una supervivencia desfavorable, requiriendo investigar la influencia de los factores demográficos en dichos resultados clínicos.",
+        "metodo": "Se recolectaron datos del programa SEER (2000-2020) para evaluar las tasas de supervivencia relativa en pacientes con cáncer de páncreas, estómago, vesícula biliar y hígado/conducto biliar intrahepático, estratificados por sexo, edad, tiempo desde el diagnóstico, estadio tumoral y etnia mediante pruebas t de dos muestras.",
+        "resultados": "En cáncer de páncreas e hígado, los varones menores de 64 años mostraron una menor supervivencia relativa frente a las mujeres (p<0.05). Los varones blancos mayores de 65 años presentaron mayor supervivencia frente a los varones negros en páncreas e hígado, y las mujeres blancas mostraron mayor supervivencia frente a las mujeres negras en cáncer hepático. En general, el sexo masculino y pertenecer a grupos raciales minoritarios se asociaron con menor supervivencia relativa, aunque el estatus socioeconómico bajo y el acceso reducido a la atención médica actúan como posibles factores de confusión.",
+        "limites": "La posible presencia de factores de confusión como el estatus socioeconómico no fue completamente controlada en el análisis."
       },
       "facts": [
         {
           "icon": "users",
-          "es": "Experiencia en al menos 50 casos clínicos en la institución",
-          "en": "Experience in at least 50 clinical cases at the institution"
+          "es": "Datos poblacionales del programa SEER del National Cancer Institute entre 2000 y 2020.",
+          "en": "Population data from the National Cancer Institute's SEER Program between 2000 and 2020."
         },
         {
           "icon": "target",
-          "es": "Permite preservar el drenaje biliar simultáneo durante el tratamiento",
-          "en": "Allows preservation of simultaneous biliary drainage during treatment"
+          "es": "Evaluación de supervivencia relativa estratificada por sexo, edad, estadio y etnia.",
+          "en": "Evaluation of relative survival stratified by sex, age, stage, and ethnicity."
         },
         {
           "icon": "shield-check",
-          "es": "Emplea materiales accesibles sin necesidad de dispositivos dedicados",
-          "en": "Uses accessible materials without requiring dedicated fixation devices"
+          "es": "El sexo masculino y las minorías raciales se asociaron con menor supervivencia relativa.",
+          "en": "Male gender and minority racial groups were associated with lower relative survival."
         }
       ],
-      "bottomLineEs": "Un flujo de trabajo reproducible y de bajo costo integra la estabilización del catéter HDR endobiliar, la preservación del drenaje biliar y la verificación interfracto.",
-      "bottomLineEn": "A reproducible and inexpensive workflow integrates endobiliary HDR catheter stabilization, biliary drainage preservation, and interfraction verification.",
+      "bottomLineEs": "Los factores demográficos como el sexo masculino y la pertenencia a minorías raciales se asocian con una menor supervivencia relativa en neoplasias del tracto digestivo superior, destacando la necesidad de enfatizar la prevención primaria.",
+      "bottomLineEn": "Demographic factors such as male gender and minority racial status are associated with lower relative survival in foregut neoplasms, highlighting the need to emphasize primary prevention.",
       "relevance": "Emergente",
-      "pmid": "43259062",
-      "url": "https://doi.org/10.1016/j.brachy.2026.11.012",
-      "source": "Brachytherapy",
-      "date": "2026-Dec-30",
+      "pmid": "43260671",
+      "url": "https://doi.org/10.7759/cureus.120470",
+      "source": "Cureus",
+      "date": "2026-Nov",
       "topicId": "biliary"
     },
     {
       "tumorType": "Hepatocarcinoma (HCC)",
-      "headlineEs": "Análisis exhaustivo de genes relacionados con la ferroptosis en el cáncer de hígado",
-      "headlineEn": "Comprehensive analysis of ferroptosis-related genes in liver cancer",
-      "studyType": "Análisis bioinformático",
+      "headlineEs": "Valor pronóstico del índice inflamatorio-nutricional sistémico en HCC tratados con HAIC, inmunoterapia y terapia dirigida",
+      "headlineEn": "Prognostic value of systemic inflammation-nutrition indices in HCC treated with HAIC, immunotherapy, and targeted therapy",
+      "studyType": "Estudio de cohortes retrospectivo",
       "trialName": null,
-      "n": null,
-      "primaryMetricLabelEs": "Área bajo la curva (AUC)",
-      "primaryMetricLabelEn": "Area Under the Curve (AUC)",
-      "arms": [],
-      "hr": null,
-      "pfs": null,
+      "n": "132",
+      "primaryMetricLabelEs": "Mediana de Supervivencia Libre de Progresión (PFS)",
+      "primaryMetricLabelEn": "Median Progression-Free Survival (PFS)",
+      "arms": [
+        {
+          "name": "Grupo de bajo riesgo (Low-risk)",
+          "value": "9.6 meses",
+          "months": 9.6,
+          "highlight": true
+        },
+        {
+          "name": "Grupo de alto riesgo (High-risk)",
+          "value": "4.0 meses",
+          "months": 4,
+          "highlight": false
+        }
+      ],
+      "hr": "0.922 (IC95% 0.886-0.959) para PFS",
+      "pfs": "9.6 vs 4.0 meses (P < 0.05)",
       "resumen": {
-        "contexto": "El estudio investiga el papel y la significación prognóstica de los genes relacionados con la ferroptosis en el carcinoma hepatocelular para identificar biomarcadores y dianas terapéuticas.",
-        "metodo": "Se emplearon técnicas bioinformáticas que incluyeron análisis de expresión diferencial, enriquecimiento funcional GO y KEGG, agrupamiento por consenso y análisis de regresión de Cox.",
-        "resultados": "Se identificaron 886 genes diferencialmente expresados, de los cuales 35 se asociaron con la ferroptosis. El modelo de regresión de Cox demostró que genes como EZH2, KIF20A, NDRG1, PPARG y MAPKAPK2 se asociaron con un peor pronóstico con P < 0.001, alcanzando un área bajo la curva de 0.78 para la predicción de riesgo. El agrupamiento por consenso dividió a los pacientes en dos subgrupos con diferencias significativas en supervivencia con un log-rank P < 0.001, evidenciando además alteraciones significativas en el microambiente inmunitario.",
-        "limites": "El estudio se basó en un marco computacional robusto sin validación experimental directa para confirmar las observaciones y su potencial translacional."
+        "contexto": "Faltan biomarcadores accesibles para la estratificación temprana del riesgo en pacientes con hepatocarcinoma intermedio o avanzado tratados con quimioterapia por infusión arterial hepática (HAIC) combinada con inmunoterapia y terapia dirigida, desconociéndose además sus trayectorias longitudinales.",
+        "metodo": "Se evaluó una cohorte retrospectiva monocéntrica de 134 pacientes (132 en la cohorte de análisis), midiendo índices de inflamación y nutrición en tres momentos temporales mediante modelos mixtos lineales y de Cox.",
+        "resultados": "Los cinco índices mostraron trayectorias distintas y el índice pronóstico nutricional (PNI) en T2 fue el factor pronóstico independiente más consistente, asociado tanto a la PFS (HR 0.922, IC95% 0.886-0.959, P < 0.001) como a la supervivencia global u OS (HR 0.947, IC95% 0.908-0.988, P = 0.012). Los grupos de riesgo bajo frente a alto difirieron significativamente en mediana de PFS (9.6 vs 4.0 meses), mediana de OS (24.5 vs 13.3 meses) y tasa de respuesta objetiva u ORR (68.2% vs 45.5%).",
+        "limites": "Se trata de un estudio retrospectivo monocéntrico con un tamaño muestral limitado que requiere validación externa."
       },
       "facts": [
         {
-          "icon": "dna",
-          "es": "Identificación de 35 genes de ferroptosis diferencialmente expresados en HCC.",
-          "en": "Identification of 35 ferroptosis genes differentially expressed in HCC."
+          "icon": "users",
+          "es": "132 pacientes evaluados en la cohorte de análisis tras HAIC, inmunoterapia y terapia dirigida",
+          "en": "132 patients evaluated in the analysis cohort after HAIC, immunotherapy, and targeted therapy"
         },
         {
           "icon": "target",
-          "es": "Genes clave como EZH2 y NDRG1 asociados con peor pronóstico y resistencia.",
-          "en": "Key genes such as EZH2 and NDRG1 associated with poorer prognosis and resistance."
+          "es": "El PNI antes del segundo ciclo de HAIC demostró ser el factor pronóstico independiente más consistente",
+          "en": "Pre-second HAIC cycle PNI proved to be the most consistent independent prognostic factor"
         },
         {
           "icon": "shield-check",
-          "es": "Modelo predictivo con un área bajo la curva (AUC) de 0.78.",
-          "en": "Predictive model achieving an area under the curve (AUC) of 0.78."
+          "es": "El modelo combinado alcanzó un índice C corregido por optimismo de 0.653",
+          "en": "The combined model achieved an optimism-corrected C-index of 0.653"
         }
       ],
-      "bottomLineEs": "Los genes relacionados con la ferroptosis, en particular EZH2, KIF20A, NDRG1, PPARG y MAPKAPK2, se asocian con un pronóstico desfavorable en el carcinoma hepatocelular y modulan el microambiente inmunitario.",
-      "bottomLineEn": "Ferroptosis-related genes, particularly EZH2, KIF20A, NDRG1, PPARG, and MAPKAPK2, are associated with poor prognosis in hepatocellular carcinoma and modulate the immune microenvironment.",
+      "bottomLineEs": "El PNI dinámico durante el tratamiento con HAIC, inmunoterapia y terapia dirigida permite una estratificación temprana y pronóstica útil en el hepatocarcinoma.",
+      "bottomLineEn": "Dynamic PNI during HAIC, immunotherapy, and targeted therapy enables early and useful prognostic stratification in HCC.",
       "relevance": "Emergente",
-      "pmid": "43259289",
-      "url": "https://doi.org/10.2174/0115665240382155251126080335",
-      "source": "Curr Mol Med",
+      "pmid": "43264083",
+      "url": "https://doi.org/10.3389/fonc.2026.2022712",
+      "source": "Front Oncol",
       "date": "2026",
       "topicId": "hcc"
     },
     {
       "tumorType": "Tumores neuroendocrinos (NET)",
-      "headlineEs": "Evolución de las estrategias teranósticas más allá de la PRRT dirigida a SSTR convencional",
-      "headlineEn": "Theranostic strategies evolving beyond conventional SSTR-directed PRRT in neuroendocrine neoplasms",
-      "studyType": "Revisión / Perspectiva",
+      "headlineEs": "Captación incidental de 18F-PSMA en tumor neuroendocrino rectal durante estadificación de cáncer de próstata",
+      "headlineEn": "Incidental 18F-PSMA uptake in a rectal neuroendocrine tumor during prostate cancer staging",
+      "studyType": "Caso clínico",
       "trialName": null,
-      "n": null,
+      "n": "1",
       "primaryMetricLabelEs": null,
       "primaryMetricLabelEn": null,
       "arms": [],
       "hr": null,
       "pfs": null,
       "resumen": {
-        "contexto": "El tratamiento de las neoplasias neuroendocrinas avanza más allá de la terapia con radionúclidos receptores de péptidos dirigida a receptores de somatostatina (SSTR) convencional.",
-        "metodo": "Se analiza el panorama actual de ensayos clínicos de fase 3, nuevas agencias dirigidas a SSTR y estrategias de intensificación terapéutica.",
-        "resultados": "Se evalúa el posicionamiento temprano de [177Lu]Lu-DOTATATE en tumores gastroenteropancreáticos bien diferenciados de alto grado, junto con el desarrollo clínico tardío de [177Lu]Lu-edotreotide. Además, se exploran combinaciones sistémicas, radioterapia interna selectiva hepática, emisores alfa y dianas emergentes como la proteína de activación de fibroblastos para enfermedad heterogénea o resistente.",
-        "limites": "Al tratarse de una revisión y perspectiva general, no se aportan datos numéricos específicos de eficacia ni análisis de toxicidad cuantitativos."
-      },
-      "facts": [
-        {
-          "icon": "target",
-          "es": "Ampliación más allá de [177Lu]Lu-DOTATATE con [177Lu]Lu-edotreotide y nuevos emisores alfa.",
-          "en": "Expansion beyond [177Lu]Lu-DOTATATE with [177Lu]Lu-edotreotide and novel alpha-emitters."
-        },
-        {
-          "icon": "pill",
-          "es": "Exploración de combinaciones sistémicas y terapias hepáticas dirigidas junto con PRRT.",
-          "en": "Exploration of systemic combinations and liver-directed therapies alongside PRRT."
-        },
-        {
-          "icon": "dna",
-          "es": "Nuevas dianas como la proteína de activación de fibroblastos para tumores SSTR-bajos.",
-          "en": "Novel targets such as fibroblast activation protein for SSTR-low tumors."
-        }
-      ],
-      "bottomLineEs": "El campo teranóstico de las neoplasias neuroendocrinas transiciona hacia una selección de pacientes adaptada a dianas, fenotipado multitraza y secuenciación racional.",
-      "bottomLineEn": "The theranostic field in neuroendocrine neoplasms transitions toward target-adapted patient selection and rational sequencing.",
-      "relevance": "Emergente",
-      "pmid": "43254552",
-      "url": "https://doi.org/10.2967/jnumed.126.273491",
-      "source": "J Nucl Med",
-      "date": "2026-Dec-29",
-      "topicId": "net"
-    },
-    {
-      "tumorType": "Vías moleculares · KRAS",
-      "headlineEs": "El índice de masa corporal elevado se asocia a una mayor supervivencia global con inmunoterapia en el colangiocarcinoma intrahepático avanzado.",
-      "headlineEn": "High body mass index is associated with improved overall survival with immunotherapy in advanced intrahepatic cholangiocarcinoma.",
-      "studyType": "Estudio de cohorte retrospectivo multicéntrico",
-      "trialName": null,
-      "n": "900",
-      "primaryMetricLabelEs": "Mediana de Supervivencia Global (mOS)",
-      "primaryMetricLabelEn": "Median Overall Survival (mOS)",
-      "arms": [
-        {
-          "name": "Cohorte MDACC: con obesidad vs sin obesidad (ICI)",
-          "value": "31.6 meses vs 19.2 meses",
-          "months": 31.6,
-          "highlight": true
-        },
-        {
-          "name": "Cohorte italiana: con sobrepeso vs sin sobrepeso (ICI)",
-          "value": "33 meses vs 12 meses",
-          "months": 33,
-          "highlight": false
-        }
-      ],
-      "hr": "0.68 (IC95% 0.42-0.85)",
-      "pfs": null,
-      "resumen": {
-        "contexto": "Se desconoce si la asociación positiva entre un índice de masa corporal (IMC) elevado y la eficacia de los inhibidores de puntos de control inmunitario (ICI) en tumores sólidos se extiende al colangiocarcinoma intrahepático avanzado (iCCA), y si la distribución de grasa aporta información pronóstica adicional.",
-        "metodo": "Estudio de cohorte retrospectivo multicéntrico que incluyó 900 pacientes con iCCA avanzado de una cohorte estadounidense (MDACC) y una independiente italiana, evaluando el IMC, parámetros de composición corporal por tomografía computarizada, alteraciones genómicas y el microambiente tumoral.",
-        "resultados": "Los pacientes con obesidad tratados con ICI en la cohorte MDACC presentaron una mOS significativamente mayor de 31.6 meses frente a 19.2 meses sin obesidad (P=.005). En la cohorte italiana, los pacientes con sobrepeso alcanzaron una mOS de 33 meses frente a 12 meses sin sobrepeso (P=.02). La obesidad se asoció de forma independiente con una mejor supervivencia global (HR, 0.68 [IC95% 0.42-0.85]; P=.04). Los tumores con alto IMC mostraron menor frecuencia de alteraciones en FGFR2 (OR, 0.67) y KRAS (OR, 0.57), mayor frecuencia en CDKN2A, CDKN2B, PBRM1 y NRAS, y un microambiente rico en células inmunitarias pero funcionalmente alterado. Una mayor ratio de grasa visceral a subcutánea se asoció a peor supervivencia global (HR, 1.32 [IC95% 1.01-1.71]; P=.04).",
-        "limites": "La naturaleza retrospectiva del estudio requiere validación prospectiva de las métricas de IMC y distribución de grasa como biomarcadores."
+        "contexto": "Los pacientes con antecedentes oncológicos múltiples pueden presentar hallazgos incidentales complejos en pruebas de imagen molecular como la PET/CT con 18F-PSMA.",
+        "metodo": "Se presenta el caso de un varón de 55 años con antecedentes de cáncer de próstata evaluado mediante 18F-PSMA PET/CT para respuesta terapéutica, complementado con colonoscopia y disección submucosa endoscópica.",
+        "resultados": "La imagen reveló un nódulo intraluminal en el recto medio con aumento focal de la captación de 18F-PSMA. La histopatología postoperatoria confirmó un tumor neuroendocrino grado 1 (NET G1). Asimismo, una lesión osteoblástica en el húmero derecho mostró avidez por 18F-PSMA indicando actividad tumoral viable, mientras que el lecho prostático y otras metástasis óseas no mostraron captación significativa.",
+        "limites": "Al tratarse de un único caso clínico, su aplicabilidad general para el diagnóstico o manejo sistemático de los tumores neuroendocrinos mediante 18F-PSMA es limitada."
       },
       "facts": [
         {
           "icon": "users",
-          "es": "900 pacientes analizados en cohortes independientes de EE. UU. e Italia.",
-          "en": "900 patients analyzed across independent US and Italian cohorts."
+          "es": "Varón de 55 años con antecedentes de cáncer de próstata",
+          "en": "55-year-old male with a history of prostate cancer"
         },
         {
           "icon": "target",
-          "es": "La obesidad se asoció de forma independiente con una mejora en la supervivencia global con inmunoterapia (HR, 0.68).",
-          "en": "Obesity was independently associated with improved overall survival with immunotherapy (HR, 0.68)."
+          "es": "Nódulo rectal diagnosticado histológicamente como NET G1",
+          "en": "Rectal nodule histologically diagnosed as NET G1"
         },
         {
           "icon": "dna",
-          "es": "Los tumores con alto IMC presentaron menor frecuencia de mutaciones en KRAS y FGFR2.",
-          "en": "High-BMI tumors showed lower frequency of KRAS and FGFR2 mutations."
-        },
-        {
-          "icon": "shield-check",
-          "es": "Una mayor proporción de grasa visceral se asoció con peores resultados de supervivencia.",
-          "en": "Higher visceral fat ratio was associated with worse survival outcomes."
+          "es": "Demostración de avidez por 18F-PSMA en NET rectal y metástasis ósea",
+          "en": "Demonstration of 18F-PSMA avidity in rectal NET and bone metastasis"
         }
       ],
-      "bottomLineEs": "El IMC elevado y la distribución de grasa corporal se configuran como factores pronósticos y potenciales biomarcadores predictivos de la inmunoterapia en el colangiocarcinoma intrahepático avanzado.",
-      "bottomLineEn": "High BMI and body fat distribution emerge as prognostic factors and potential predictive biomarkers for immunotherapy in advanced intrahepatic cholangiocarcinoma.",
+      "bottomLineEs": "El 18F-PSMA PET/CT puede mostrar captación incidental en tumores neuroendocrinos rectales, lo que debe considerarse en el diagnóstico diferencial de pacientes evaluados por patología prostática.",
+      "bottomLineEn": "18F-PSMA PET/CT can show incidental uptake in rectal neuroendocrine tumors, which should be considered in the differential diagnosis of patients evaluated for prostate pathology.",
       "relevance": "Emergente",
-      "pmid": "43257604",
-      "url": "https://doi.org/10.1001/jamaoncol.2026.5587",
-      "source": "JAMA Oncol",
-      "date": "2026-Dec-30",
-      "topicId": "kras"
+      "pmid": "43253275",
+      "url": "https://doi.org/10.1097/RLU.0000000000006813",
+      "source": "Clin Nucl Med",
+      "date": "2026-Dec-22",
+      "topicId": "net"
     }
   ]
 }
